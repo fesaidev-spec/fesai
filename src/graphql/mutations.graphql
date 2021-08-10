@@ -1,0 +1,40 @@
+# this is an auto generated file. This will be overwritten
+mutation CreateSinal(
+  $input: CreateSinalInput!
+  $condition: ModelSinalConditionInput
+) {
+  createSinal(input: $input, condition: $condition) {
+    id
+    name
+    videos
+    avatar
+    createdAt
+    updatedAt
+  }
+}
+mutation UpdateSinal(
+  $input: UpdateSinalInput!
+  $condition: ModelSinalConditionInput
+) {
+  updateSinal(input: $input, condition: $condition) {
+    id
+    name
+    videos
+    avatar
+    createdAt
+    updatedAt
+  }
+}
+mutation DeleteSinal(
+  $input: DeleteSinalInput!
+  $condition: ModelSinalConditionInput
+) {
+  deleteSinal(input: $input, condition: $condition) {
+    id
+    name
+    videos
+    avatar
+    createdAt
+    updatedAt
+  }
+}

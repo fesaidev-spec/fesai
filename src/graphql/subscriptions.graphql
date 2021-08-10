@@ -1,0 +1,31 @@
+# this is an auto generated file. This will be overwritten
+subscription OnCreateSinal {
+  onCreateSinal {
+    id
+    name
+    videos
+    avatar
+    createdAt
+    updatedAt
+  }
+}
+subscription OnUpdateSinal {
+  onUpdateSinal {
+    id
+    name
+    videos
+    avatar
+    createdAt
+    updatedAt
+  }
+}
+subscription OnDeleteSinal {
+  onDeleteSinal {
+    id
+    name
+    videos
+    avatar
+    createdAt
+    updatedAt
+  }
+}

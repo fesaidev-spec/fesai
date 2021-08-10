@@ -1,0 +1,6 @@
+type Sinal @model {
+  id: ID!
+  name: String!
+  videos: String!
+  avatar: String!
+}

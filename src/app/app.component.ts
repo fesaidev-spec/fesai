@@ -1,32 +1,30 @@
 import { Component, OnInit } from '@angular/core';
-import { FormBuilder, FormGroup, Validators } from '@angular/forms';
 import { APIService } from './API.service';
 import { Sinal } from '../types/sinal';
 
 @Component({
   selector: 'app-root',
   templateUrl: './app.component.html',
-  styleUrls: ['./app.component.css']
+  styleUrls: ['./app.component.scss']
 })
 
 export class AppComponent implements OnInit {
-  title = 'amplify-angular-app';
-  sinais: Array<Sinal> = [];
+  sinais: Array<Sinal> | any = [];
 
-  constructor(private api: APIService) {
-    this.sinais = [];
-  }
+  constructor(private api: APIService) {}
 
   async ngOnInit() {
+    this.onCreate()
   }
 
   public onCreate() {
+
     this.api.ListSinals().then(event => {
       console.log(event.items);
-      this.sinais = event.items?.values;
+      this.sinais = event.items
     })
     .catch(e => {
-      console.log('error creating restaurant...', e);
+      console.log('error listing sinais...', e);
     });
   }
 }

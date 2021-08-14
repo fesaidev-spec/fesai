@@ -63,3 +63,5 @@ amplify-build-config.json
 amplify-gradle-config.json
 amplifytools.xcconfig
 .secret-*
+package-lock.json
+.vscode/settings.json

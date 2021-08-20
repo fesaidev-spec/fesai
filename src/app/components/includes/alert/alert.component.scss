@@ -1,0 +1,10 @@
+@import "/src/assets/sass/main.scss";
+
+.f-alert {
+  @include f-large;
+  .alert {
+    font-size: 16px;
+    font-weight: $font-weight-regular;
+    text-align: center;
+  }
+}

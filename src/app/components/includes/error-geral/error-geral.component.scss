@@ -1,0 +1,65 @@
+@import "/src/assets/sass/main.scss";
+
+.f-error401 {
+  .f-error__alert {
+    color: $color-blue;
+    font-size: 64px;
+  }
+
+  .f-error__card {
+    background-color: transparent;
+    border: none;
+
+    @include d(s) {
+      padding: 25px 0;
+    }
+
+    .f-error__img {
+      width: 60%;
+      height: 100%;
+      display: flex;
+      align-self: center;
+      padding: 30px 0;
+
+      @include d(l) {
+        width: 60%;
+        height: 100%;
+        display: flex;
+        align-self: center;
+      }
+
+      @include d(s) {
+        height: 50%;
+      }
+    }
+
+    .f-error__text {
+      .f-error-link {
+        color: $color-blue;
+        line-height: 32px;
+      }
+
+      .f-click {
+        font-size: 18px;
+        text-decoration: underline;
+      }
+
+      .f-error__txt__pt-br {
+        @include f-language__pt-br;
+        font-weight: $font-weight-regular;
+        padding: 30px 0;
+        line-height: 46px;
+      }
+
+      .f-error__txt__en {
+        @include f-language__en;
+        padding: 30px 0;
+      }
+    }
+
+    .f-error__button {
+      @include f-button;
+      width: 150px;
+    }
+  }
+}

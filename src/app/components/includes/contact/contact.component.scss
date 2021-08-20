@@ -1,0 +1,52 @@
+@import "src/assets/sass/main.scss";
+
+.f-contact {
+  // padding: 60px 0;
+  margin: 60px 0;
+  @include d(s) {
+    padding: 0 16px;
+    margin-bottom: 4rem;
+  }
+  .f-contact__format {
+    .f-contact__main {
+      color: $color-blue;
+      font-weight: $font-weight-bold;
+      font-size: 46px;
+      padding: 20px 0;
+    }
+    .f-contact__grid {
+      @include d(s) {
+        display: grid;
+      }
+    }
+    .f-contact__title {
+      color: $color-blue;
+      font-weight: $font-weight-bold;
+      font-size: 30px;
+    }
+    .f-contact__text {
+      p {
+        color: $color-gray;
+        padding-top: 10px;
+        line-height: 34px;
+        @include d(s) {
+          padding-bottom: 40px;
+        }
+      }
+      .email {
+        color: $color-black;
+        font-weight: $font-weight-bold;
+      }
+    }
+    .f-contact__icons {
+      max-width: 100%;
+      margin: 10px 0;
+      span {
+        padding-right: 20px;
+      }
+      .f-contact__icons__svg {
+        width: 25px;
+      }
+    }
+  }
+}

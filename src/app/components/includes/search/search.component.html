@@ -1,0 +1,28 @@
+<section id="search" class="f-search">
+    <div class="container">
+        <div class="row">
+            <div class="form-group f-search__group">
+                <span class="input-group-text border-0 bg-transparent">
+                    <img class="f-icon__search" src="/assets/images/search.svg" alt="Search">
+                </span>
+                <div class="input-group center">
+                    <input [(ngModel)]="typedSinal" (ngModelChange)="searchEvent(typedSinal)" (focus)="onFocus($event)"
+                        type="search" class="form-control f-search__input" placeholder="Está procurando um sinal?"
+                        aria-describedby="basic-addon1">
+                </div>
+            </div>
+            <article class="f-search__back">
+                <a (click)="toBack()" *ngIf="hideTitle" style="cursor: pointer;">
+                    <img class="f-search__icon-arrow" src="/assets/images/arrow-left.svg" alt="Arrow Left" />
+                    <span class="f-back__texto">VOLTAR</span>
+                </a>
+            </article>
+            <app-alert [paramsAlerta]="this.alert"></app-alert>
+            <span class="f-search__title__main" *ngIf="!hideTitle">
+                <span>NOVIDADES DE SINAL</span>
+            </span>
+        </div>
+    </div>
+</section>
+
+<app-card-sinais [paramsCard]="autoCompleteList"></app-card-sinais>

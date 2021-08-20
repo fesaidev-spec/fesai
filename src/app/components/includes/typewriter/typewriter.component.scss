@@ -1,0 +1,101 @@
+@import "/src/assets/sass/main.scss";
+
+.f-typewriter {
+  @include d(s) {
+    padding-top: 10px;
+  }
+  .f-type__span {
+    color: $color-blue;
+    font-weight: $font-weight-bold;
+    font-size: 36px;
+    line-height: $font-line-height-large;
+    @include d(m) {
+      font-size: 32px;
+      line-height: $font-line-height-big;
+    }
+    @include d(t) {
+      font-size: 22px;
+      line-height: $font-line-height-regular;
+    }
+    @include d(s) {
+      font-size: 22px;
+      line-height: $font-line-height-regular;
+    }
+    .f-type__txt__orange {
+      color: $color-orange;
+      font-weight: $font-weight-bold;
+      font-size: 36px;
+      line-height: $font-line-height-large;
+      @include d(m) {
+        font-size: 32px;
+        line-height: $font-line-height-big;
+      }
+      @include d(t) {
+        font-size: 22px;
+        line-height: $font-line-height-regular;
+      }
+      @include d(s) {
+        font-size: 22px;
+        line-height: $font-line-height-regular;
+      }
+    }
+  }
+}
+
+.blinking-cursor {
+  -webkit-animation: 1s blink step-end infinite;
+  -moz-animation: 1s blink step-end infinite;
+  -ms-animation: 1s blink step-end infinite;
+  -o-animation: 1s blink step-end infinite;
+  animation: 1s blink step-end infinite;
+}
+
+@keyframes blink {
+  from,
+  to {
+    color: transparent;
+  }
+  50% {
+    color: $color-orange;
+  }
+}
+
+@-moz-keyframes blink {
+  from,
+  to {
+    color: transparent;
+  }
+  50% {
+    color: $color-orange;
+  }
+}
+
+@-webkit-keyframes blink {
+  from,
+  to {
+    color: transparent;
+  }
+  50% {
+    color: $color-orange;
+  }
+}
+
+@-ms-keyframes blink {
+  from,
+  to {
+    color: transparent;
+  }
+  50% {
+    color: $color-orange;
+  }
+}
+
+@-o-keyframes blink {
+  from,
+  to {
+    color: transparent;
+  }
+  50% {
+    color: $color-orange;
+  }
+}

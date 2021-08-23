@@ -1,6 +1,5 @@
 import { Component, ElementRef, Input, OnInit, ViewChild } from '@angular/core';
 import { ActivatedRoute, Router } from '@angular/router';
-import { Video } from 'src/app/models/video.model';
 import base64 from 'src/app/utils/base64.utils';
 
 @Component({
@@ -9,23 +8,23 @@ import base64 from 'src/app/utils/base64.utils';
   styleUrls: ['./modal-sinal.component.scss']
 })
 export class ModalSinalComponent implements OnInit {
-  setas: boolean;
-  n: number;
-  share: string;
-  id: string;
-  nome: string;
-  videos: Video[];
-  decodedVideo: any;
+  setas: boolean = false;
+  n: number = 0;
+  share: string = '';
+  id: string = '';
+  name: string = '';
+  videos: string[] = [];
+  videoURL: string | null = null;
   status = "Copiar";
   toggle = true;
   svgPlay = false;
   isDisabledPrev = false;
   isDisabledNext = false;
 
-  @ViewChild('videoSinal') videoSinal: ElementRef;
+  @ViewChild('videoSinal') videoSinal!: ElementRef;
 
-  @Input() set conjUrl(videos: any) {
-    if (videos) {
+  @Input() set conjUrl(videos: string[]) {
+    if (videos.length) {
       this.videos = videos;
       this.setas = (this.videos.length > 1) ? true : false;
       this.urlStream(0);
@@ -35,24 +34,24 @@ export class ModalSinalComponent implements OnInit {
   constructor(private route: ActivatedRoute, private router: Router) { }
 
   ngOnInit(): void {
-    this.route.params.subscribe(parametros => {
-      if (parametros['id']) {
-        try {
-          const videoDecoded = base64.videoDecoded(parametros['id']);
-          if (base64.isBase64Matcher(videoDecoded.cod)) {
-            this.id = videoDecoded.id
-            this.nome = videoDecoded.name;
+    this.route.params.subscribe(parametro => {
+      if (parametro['id']) {
+        try { 
+          if (base64.isBase64Matcher(parametro['id'])) {
+            let decodedValue = base64.decoded(parametro['id']);
+            this.videoURL = decodedValue.url;
+            this.name = decodedValue.name;
           } else {
             this.router.navigateByUrl('404');
           }
         } catch (error) {
-          this.router.navigateByUrl('404/');
+          this.router.navigateByUrl('404');
         }
       }
     });
   }
 
-  copyUrl(urlElement) {
+  copyUrl(urlElement: any) {
     this.status = 'Copiado';
     this.toggle = false;
     urlElement.select();
@@ -65,21 +64,21 @@ export class ModalSinalComponent implements OnInit {
   }
 
   urlStream(n: number) {
-    this.decodedVideo = base64.videoDecoded(this.videos[n].url);
+    this.videoURL = base64.decoded(this.videos[n]).url;
     this.svgPlay = false;
     //NEXT
     !this.videos[n + 1] ? this.isDisabledNext = true : this.isDisabledNext = false;
     //PREV
     n <= 0 ? this.isDisabledPrev = true : this.isDisabledPrev = false;
     const video = this.videoSinal.nativeElement;
-    video.src = this.decodedVideo.id;
+    video.src = this.videoURL;
     video.muted = true;
     video.currentTime = 0;
     video.play();
     this.n = n;
 
     //Compartilhar//
-    this.share = document.location.host + '/modal/' + this.videos[n].url;
+    this.share = document.location.host + '/modal/' + this.videos[n];
 
   }
 

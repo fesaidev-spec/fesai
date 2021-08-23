@@ -1,8 +1,7 @@
 import { Component, OnInit } from "@angular/core";
-import { Video } from "src/app/models/video.model";
 import base64 from "src/app/utils/base64.utils";
 import { APIService } from "src/app/services/API.service";
-import { Sinal } from "src/types/sinal";
+import type { Sinal } from "src/app/models/sinal";
 
 @Component({
   selector: "app-home",
@@ -18,7 +17,14 @@ export class HomeComponent implements OnInit {
   constructor(private api: APIService) {}
 
   ngOnInit(): void {
-    this.getListSinals();
+    this.onGetData();
+  }
+  
+  private onGetData(): void {
+    if (localStorage.length)
+      this.sinais = JSON.parse(localStorage.getItem('sinais') || '{}');
+    else
+      this.getListSinals();
   }
 
   private getListSinals(): void {
@@ -36,16 +42,17 @@ export class HomeComponent implements OnInit {
   private addSinaisInLocalStorage(sinais: Sinal[]): void {
     if (sinais) {
       let data: any[] = [];
-      sinais.map( sinal => {
-        const avatarUrl = { url: base64.encoded(sinal.avatar), alt: sinal.avatar };
-        const videosData: Video[] = [];
-        sinal.videos.map( video => {
-          videosData.push({ url: base64.encoded(video, sinal.name) })
+      sinais.map(sinal => {
+        const id = sinal.id;
+        const name = sinal.name;
+        const avatar = base64.encoded({ name: name, url: sinal.avatar });
+        const videos: any[] = [];
+        sinal.videos.map(video => {
+          videos.push(base64.encoded({ name: name, url: video}));
         })
-        data.push({ id: sinal.id, name: sinal.name, avatar: avatarUrl, videos: videosData, categorias: sinal, updatedAt: sinal.updatedAt });
+        data.push({ id: id, name: name, avatar: avatar, videos: videos})
       })
-      this.sinais = data;
-      localStorage.setItem('sinais', JSON.stringify(this.sinais));
+      localStorage.setItem('sinais', JSON.stringify(data));
     }
   }
 

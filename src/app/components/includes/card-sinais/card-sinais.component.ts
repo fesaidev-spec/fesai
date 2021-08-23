@@ -1,6 +1,5 @@
-import { Component, EventEmitter, Input, Output } from '@angular/core';
-import { Sinal } from 'src/app/models/sinal.model';
-import { Video } from 'src/app/models/video.model';
+import { Component, Input } from '@angular/core';
+import { Sinal } from 'src/app/models/sinal'
 import base64 from 'src/app/utils/base64.utils';
 
 @Component({
@@ -9,19 +8,25 @@ import base64 from 'src/app/utils/base64.utils';
   styleUrls: ['./card-sinais.component.scss']
 })
 export class CardSinaisComponent{
-  sinais: Sinal[];
-  videos: Video[];
+  sinais: Sinal[] = [];
+  videos: string[] = [];
 
   @Input() set paramsCard(sinais: Sinal[]) {
-    if (sinais) {
-      let sinaisCopy = JSON.parse(JSON.stringify(sinais));
-      sinaisCopy.filter(element => element.avatar.url = base64.avatarDecoded(element.avatar.url));
-      const sortedSinais = sinaisCopy.sort((a,b) => new Date(b.updatedAt).getTime() - new Date(a.updatedAt).getTime());
-      this.sinais = sortedSinais;
+    if (sinais.length) {
+      this.sinais = this.getFilteredSortedSinais(sinais);;
     }
   }
 
-  videoStream(videos: Video[]){
+  private getFilteredSortedSinais(sinais: Sinal[]): any {
+    const sinaisFilter = sinais.filter( (item: any) => item.avatar = base64.decoded(item.avatar).url);
+    return this.sortedSinais(sinaisFilter);
+  }
+
+  private sortedSinais(filteredSinais: any): any {
+    return filteredSinais.sort((a: any, b: any) => new Date(b.updatedAt).getTime() - new Date(a.updatedAt).getTime());
+  }
+
+  videoStream(videos: string[] ) {
     this.videos = videos;
   }
 

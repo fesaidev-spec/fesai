@@ -1,27 +1,20 @@
-import { environment } from "src/environments/environment";
 import { uuid } from "./uuid.utils";
-
 export default class {
 
-    static encoded(value: string, name?: string) {
-        return typeof name === 'undefined' ? btoa(uuid.long() + "," + value) : btoa(value + "," + name + "," + uuid.short());
+    static encoded(value: {name: string, url: string}): string {
+        return btoa(value.name + "," + value.url + "," + uuid.short());
     }
 
-    static avatarDecoded(value: string): string {
-        return environment.videosAPI + atob(value).split(',')[1];;
-    }
-
-    static videoDecoded(value: string): any  {
-        const filename = atob(value).split(',')[0];
-        const sinalName = atob(value).split(',')[1];
-        const base64 = atob(value).split(',')[2];
-        return { id: environment.videosAPI + filename, name: sinalName, cod: base64 }
+    static decoded(value: string): {name: string, url: string} {
+        return { name: atob(value).split(',')[0], url: atob(value).split(',')[1]}
     }
 
     static isBase64Matcher(value: string) {
-        const base64Matcher = new RegExp("^(?:[A-Za-z0-9+/]{4})*(?:[A-Za-z0-9+/]{2}==|[A-Za-z0-9+/]{3}=|[A-Za-z0-9+/]{4})$");
-        return base64Matcher.test(value);
-
+        const base64Matcher = new RegExp("^(?:[A-Za-z0-9+/]{4})*(?:[A-Za-z0-9+/]{2}==|[A-Za-z0-9+/]{3}=)?$");
+        var base64 = /^([A-Za-z0-9+/]{4})*([A-Za-z0-9+/]{4}|[A-Za-z0-9+/]{3}=|[A-Za-z0-9+/]{2}==)$/;
+        const test1 = base64.test(value)
+        const test2 = base64Matcher.test(value);
+        console.log(`test1: ${test1}\ntest2: ${test2}`)
+        return test2;
     }
-    
 }

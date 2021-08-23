@@ -1,5 +1,5 @@
 import { Component, EventEmitter, Input, Output } from "@angular/core";
-import { Sinal } from 'src/app/models/sinal.model';
+import { Sinal } from 'src/app/models/sinal';
 
 @Component({
   selector: "app-search",
@@ -8,9 +8,9 @@ import { Sinal } from 'src/app/models/sinal.model';
 })
 
 export class SearchComponent {
-  autoCompleteList: Sinal[];
-  sinais: Sinal[];
-  typedSinal: string;
+  autoCompleteList: Sinal[] = [];
+  sinais: Sinal[] = [];
+  typedSinal: string = "";
   alert: any;
   hideTitle = false;
   redirURL = 'https://forms.gle/J154cKazAhkWpGK59';
@@ -28,7 +28,7 @@ export class SearchComponent {
   }
 
   getSignalsFilters(text: string) {
-    return this.sinais.filter((sinal) => sinal.Nome.toLowerCase().indexOf(text.toLowerCase()) !== -1);
+    return this.sinais.filter((sinal) => sinal.name.toLowerCase().indexOf(text.toLowerCase()) !== -1);
   }
 
   toBack(){
@@ -55,10 +55,6 @@ export class SearchComponent {
   getMessage(qtdSinais: number, name: string) {
     return qtdSinais >= 2 ? `Encontrado ${qtdSinais} sinais: ${name}` : `Encontrado 1 sinal: ${name}`;
   }
-
-  // showAlertDanger() {
-  //   this.alert = { message: "Faltou um sinal? Acesse Google Forms: " + this.redirURL + ".", type: "danger" };
-  // }
 
   showAlertDanger() {
     this.alert = { message: "Faltou um sinal? Acesse Google Forms: ", url: this.redirURL, type: "danger" };

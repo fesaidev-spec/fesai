@@ -65,3 +65,5 @@ amplifytools.xcconfig
 .secret-*
 package-lock.json
 .vscode/settings.json
+.vscode/launch.json
+.gitignore

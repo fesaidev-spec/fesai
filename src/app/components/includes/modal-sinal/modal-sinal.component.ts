@@ -1,6 +1,7 @@
 import { Component, ElementRef, Input, OnInit, ViewChild } from '@angular/core';
 import { ActivatedRoute, Router } from '@angular/router';
 import base64 from 'src/app/utils/base64.utils';
+import { HighlightSpanKind } from 'typescript';
 
 @Component({
   selector: 'app-modal-sinal',
@@ -11,10 +12,11 @@ export class ModalSinalComponent implements OnInit {
   setas: boolean = false;
   n: number = 0;
   share: string = '';
-  id: string = '';
+  id: boolean = false;
   name: string = '';
   videos: string[] = [];
   videoURL: string | null = null;
+  decodedVideo: any;
   status = "Copiar";
   toggle = true;
   svgPlay = false;
@@ -37,7 +39,8 @@ export class ModalSinalComponent implements OnInit {
     this.route.params.subscribe(parametro => {
       if (parametro['id']) {
         try { 
-          if (base64.isBase64Matcher(parametro['id'])) {
+          if (base64.decoded(parametro['id'])) {
+            this.id = true;
             let decodedValue = base64.decoded(parametro['id']);
             this.videoURL = decodedValue.url;
             this.name = decodedValue.name;
@@ -64,14 +67,14 @@ export class ModalSinalComponent implements OnInit {
   }
 
   urlStream(n: number) {
-    this.videoURL = base64.decoded(this.videos[n]).url;
+    this.decodedVideo = base64.decoded(this.videos[n]).url;
     this.svgPlay = false;
     //NEXT
     !this.videos[n + 1] ? this.isDisabledNext = true : this.isDisabledNext = false;
     //PREV
     n <= 0 ? this.isDisabledPrev = true : this.isDisabledPrev = false;
     const video = this.videoSinal.nativeElement;
-    video.src = this.videoURL;
+    video.src = this.decodedVideo;
     video.muted = true;
     video.currentTime = 0;
     video.play();

@@ -31,10 +31,10 @@ export class HomeComponent implements OnInit {
     this.isLoading = true;
     this.api.ListSinals().then(event => {
       this.sinais = event.items;
+      this.addSinaisInLocalStorage(this.sinais);
     }).catch(error => {
       this.isErrorAPI = error
     }).finally( () => {
-      this.addSinaisInLocalStorage(this.sinais);
       this.isLoading = false;
     })
   }
@@ -53,6 +53,7 @@ export class HomeComponent implements OnInit {
         data.push({ id: id, name: name, avatar: avatar, videos: videos})
       })
       localStorage.setItem('sinais', JSON.stringify(data));
+      this.sinais = JSON.parse(localStorage.getItem('sinais') || '{}');
     }
   }
 

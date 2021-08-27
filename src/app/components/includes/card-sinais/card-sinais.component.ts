@@ -12,9 +12,7 @@ export class CardSinaisComponent{
   videos: string[] = [];
 
   @Input() set paramsCard(sinais: Sinal[]) {
-    if (sinais.length) {
-      this.sinais = this.getFilteredSortedSinais(sinais);;
-    }
+    this.sinais = this.getFilteredSortedSinais(sinais);;
   }
 
   private getFilteredSortedSinais(sinais: Sinal[]): any {

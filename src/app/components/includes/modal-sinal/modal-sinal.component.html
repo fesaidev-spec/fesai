@@ -37,7 +37,7 @@
 
                                 <img src="assets/images/loading.svg" class="load" />
                                 <video #videoSinal autoplay (click)="onPlay()" (pause)="onPause()">
-                                    <source *ngIf="videoURL" src="videoURL"
+                                    <source *ngIf="decodedVideo" src="decodedVideo"
                                         type='video/mp4; codecs="avc1.42E01E, mp4a.40.2"'>
                                 </video>
 

@@ -10,8 +10,8 @@ const routes: Routes = [
   { path: 'home', component: HomeComponent },
   { path: 'sobre', component: FesaiComponent },
   { path: 'contato', component: FesaiComponent },
-  { path: 'modal/:id', component: ModalSinalComponent },
-  { path: '**', component: Error404Component },
+  { path: 'modal/:id', component: ModalSinalComponent, pathMatch: 'full' },
+  { path: '**', component: Error404Component }
 ];
 
 @NgModule({

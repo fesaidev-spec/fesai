@@ -1,0 +1,6 @@
+<app-spinner *ngIf="isLoading && !isErrorAPI"></app-spinner>
+<div *ngIf="!isLoading && !isErrorAPI">
+    <app-jumbotron *ngIf="!hideComponent"></app-jumbotron>
+    <app-search (inputEventChange)="onInputEvent($event)" [sinaisData]="sinais"></app-search>
+</div>
+<app-error-geral *ngIf="!isLoading && isErrorAPI"></app-error-geral>

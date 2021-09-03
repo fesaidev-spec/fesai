@@ -1,0 +1,135 @@
+@import "/src/assets/sass/main.scss";
+
+.f-header {
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.15);
+  width: 100%;
+  height: 60px;
+  position: fixed;
+  background-color: $bg-color-white;
+  z-index: 2;
+  .f-header__nav {
+    width: 100vw;
+    height: 60px;
+    display: flex;
+    font-weight: $font-weight-regular;
+    transition: 0.2s ease-in-out;
+    z-index: 10;
+    padding: 0;
+    @include f-geral__hamb {
+      position: fixed;
+      z-index: 10;
+    }
+    .f-header__main {
+      height: 60px;
+      .f-header__logo {
+        width: 130px;
+        height: 50px;
+      }
+      @include d(s){
+        padding: 4px 24px;
+      }
+    }
+    .f-header__btn div {
+      width: 30px;
+      height: 3px;
+      background: $bg-color-blue;
+      margin: 5px;
+      transition: all 0.3s ease;
+    }
+    .f-header__btn {
+      display: none;
+      @include f-geral__hamb {
+        display: block;
+        position: absolute;
+        cursor: pointer;
+        right: 5%;
+        top: 50%;
+        transform: translate(-5%, -50%);
+        z-index: 11;
+        transition: all 0.7s ease;
+      }
+    }
+    .f-header__links {
+      display: flex;
+      list-style: none;
+      align-items: center;
+      text-transform: uppercase;
+      margin: 0;
+      @include f-geral__hamb {
+        position: fixed;
+        background: $bg-color-white;
+        height: 100vh;
+        width: 100%;
+        flex-direction: column;
+        justify-content: center;
+        clip-path: circle(50px at 90% -20%);
+        transition: all 0.5s ease-out;
+        pointer-events: none;
+        align-items: center;
+      }
+      li {
+        position: relative;
+        @include f-geral__hamb {
+          color: $color-white;
+          opacity: 0;
+          margin: 2rem;
+        }
+      }
+      li a {
+        text-decoration: none;
+        font-weight: $font-weight-bold;
+        margin: 0 1.7vw;
+        color: $color-blue;
+        font-family: sans-serif;
+        @include f-geral__hamb {
+          color: $color-white;
+        }
+        &:hover {
+          color: $color-orange;
+        }
+        &::before {
+          content: "";
+          display: block;
+          height: 3px;
+          width: 0%;
+          top: 25px;
+          background-color: $bg-color-orange;
+          position: absolute;
+          transition: all ease-in-out 250ms;
+          margin: 0 0 0 10%;
+        }
+        &:hover::before {
+          width: 80%;
+        }
+      }
+      li.fade {
+        @include d(s);
+        opacity: 1;
+      }
+    }
+    .f-header__links.open {
+      clip-path: circle(1000px at 90% -10%);
+      pointer-events: all;
+      background: $bg-color-blue;
+      @include f-geral__hamb {
+        overflow: hidden;
+        z-index: 10;
+      }
+    }
+  }
+
+  /*Animating Hamburger Icon on Click*/
+  .toggle #line1 {
+    transform: rotate(-45deg) translate(-5px, 6px);
+    background-color: $bg-color-white;
+  }
+  .toggle #line2 {
+    transition: all 0.7s ease;
+    width: 0;
+    background-color: $bg-color-white;
+  }
+  .toggle #line3 {
+    transform: rotate(45deg) translate(-5px, -6px);
+    background-color: $bg-color-white;
+  }
+}

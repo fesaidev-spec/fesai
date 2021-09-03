@@ -1,9 +1,5 @@
-<div *ngFor="let sinal of sinais">
-  <div class="card" style="width: 18rem;">
-    <img class="card-img-top" src="{{sinal.avatar}}" alt="Card image cap" height="180" width="286">
-    <div class="card-body">
-      <h5 class="card-title">{{ sinal.name }}</h5>
-      <a href="{{sinal.videos}}" class="btn btn-primary">Abra video</a>
-    </div>
-  </div>
+<app-header></app-header>
+<div class="f-app">
+    <router-outlet></router-outlet>
 </div>
+<app-footer></app-footer>

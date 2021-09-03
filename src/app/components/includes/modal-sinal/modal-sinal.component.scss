@@ -1,0 +1,182 @@
+@import "/src/assets/sass/main.scss";
+.f-modal {
+  .f-modal__video__url {
+    margin-top: 2rem;
+    margin-bottom: 4rem;
+    @include d(s) {
+      padding: 0 16px;
+    }
+    video {
+      max-width: 560px;
+      max-height: 460px;
+      outline: none;
+      @include d(s) {
+        max-width: 100%;
+      }
+    }
+    button {
+      @include f-button;
+      position: relative;
+      top: 2rem;
+      @include f-large;
+      margin-bottom: 2rem;
+    }
+    .card-body {
+      padding: 30px;
+      text-align: left;
+      width: 460px;
+      @include d(s) {
+        @include f-large;
+      }
+    }
+    .f-modal__word {
+      font-weight: $font-weight-bold;
+      font-size: 20px;
+    }
+  }
+
+  .modal-dialog {
+    margin-top: 2rem;
+    padding: 0;
+    @include d(s) {
+      padding: 0 16px;
+    }
+    .modal-content {
+      padding: 0;
+      .f-modal__close {
+        @include f-large();
+        button {
+          padding: 10px 0;
+          outline: none;
+        }
+        img {
+          color: $color-white;
+          width: 24px;
+          height: 24px;
+        }
+      }
+      .f-modal__video {
+        padding: 0;
+        height: 100%;
+        background: $bg-color-black;
+        @include f-large();
+        .play {
+          width: 25%;
+          margin: auto;
+          position: absolute;
+          z-index: 2;
+          @include d(s) {
+            width: 25%;
+          }
+        }
+        video {
+          z-index: 0;
+        }
+      }
+      .f-modal__btn {
+        position: absolute;
+        height: 40px;
+        width: 40px;
+        border-radius: 50%;
+        margin: auto;
+        outline: none;
+      }
+      .f-modal__prev {
+        @extend .f-modal__btn;
+        left: -10%;
+        padding-left: 8px;
+        &:active {
+          background: $color-blue;
+        }
+        @include d(s) {
+          left: 0;
+        }
+        @include d(t) {
+          left: -10%;
+        }
+      }
+      .f-modal__next {
+        @extend .f-modal__btn;
+        right: -10%;
+        &:active {
+          background: $color-blue;
+        }
+        @include d(s) {
+          right: 0;
+        }
+        @include d(t) {
+          right: -10%;
+        }
+      }
+      .f-modal__info {
+        @include f-large();
+        margin: auto;
+        top: 0px;
+        height: 2.5rem;
+        background: $bg-color-white;
+        padding: 0;
+        .share {
+          display: inline-block;
+          padding: 4px 10px;
+        }
+        button {
+          @include f-large;
+          background: $bg-color-white;
+          outline: none;
+          &:link {
+            border: none !important;
+            box-shadow: none !important;
+          }
+        }
+      }
+      .f-modal__collapse {
+        @include f-large();
+        margin: auto;
+        background: $bg-color-white;
+        border-top: 4px solid $color-blue;
+        input {
+          width: 95%;
+          background-color: $bg-color-gray-light;
+          margin: 20px auto;
+        }
+        button {
+          @include f-button;
+          width: 95%;
+          margin: 12px auto;
+          outline: none;
+        }
+        .blue {
+          background: $bg-color-blue;
+          color: $color-white;
+        }
+        .green {
+          background: $bg-color-green;
+          color: $color-white;
+        }
+      }
+      .f-modal__ind {
+        @include f-large();
+        list-style-type: none;
+        width: 95%;
+        height: 0;
+        display: flex;
+        position: relative;
+        margin-top: -16px;
+        li {
+          width: 10px;
+          height: 10px;
+          background: $bg-color-white;
+          border-radius: 50%;
+          margin: 0 10px;
+          &:hover {
+            background: $bg-color-blue;
+          }
+        }
+      }
+      .load {
+        position: absolute;
+        z-index: 0;
+      }
+    }
+  }
+}

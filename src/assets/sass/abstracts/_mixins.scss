@@ -1,0 +1,122 @@
+@mixin f-fesai {
+  color: $color-blue;
+  font-weight: $font-weight-bold;
+}
+
+@mixin f-title {
+  color: $color-blue;
+  font-size: 46px;
+  font-weight: $font-weight-bold;
+}
+
+@mixin f-text {
+  font-size: 16px;
+  line-height: $font-line-height-regular;
+  text-align: justify;
+}
+
+@mixin f-list {
+  color: $color-blue;
+  font-weight: $font-line-height-bold;
+}
+
+@mixin f-button {
+  background-color: $bg-color-blue;
+  color: $color-white;
+  font-size: 16px;
+  text-transform: uppercase;
+  box-shadow: none;
+  max-width: 480px;
+  height: 48px;
+}
+
+@mixin f-large {
+  width: 100%;
+}
+
+@mixin f-language__pt-br {
+  font-family: $font-family-Mond;
+  font-weight: $font-weight-bold;
+  color: $color-blue;
+  font-size: 24px;
+}
+
+@mixin f-language__en {
+  font-family: $font-family-Mond;
+  color: $color-blue;
+  font-size: 16px;
+}
+
+@mixin section {
+  margin-top: 4rem;
+}
+
+@mixin separador {
+  &::before {
+    content: "\2022";
+    color: $color-blue;
+    font-size: 30px;
+    display: inline-block;
+    padding-right: 5px;
+    vertical-align: middle;
+  }
+}
+
+$l-device: 1200px;
+$m-device: 992px;
+$t-device: 768px;
+$s-device: 767.98px;
+
+// @media (min-width: 1200px)
+@mixin d($size) {
+  @if $size == l {
+    // LARGE
+    @media screen and (min-width: #{$l-device}) {
+      @content;
+    }
+  }
+  // @media (min-width: 992px) and (max-width: 1199.780px)
+  @else if $size == m {
+    // MEDIO
+    @media screen and (min-width: #{$m-device}) and (max-width: #{$l-device - 1}) {
+      @content;
+    }
+  }
+  // @media (min-width: 768px) and (max-width: 991.98px)
+  @else if $size == t {
+    // TABLET
+    @media screen and (min-width: #{$t-device}) and (max-width: #{$m-device - 1}) {
+      @content;
+    }
+  }
+  // @media screen and (max-width: 767.98px)
+  @else if $size == s {
+    // MOBILE
+    @media screen and (max-width: #{$s-device}) {
+      @content;
+    }
+  }
+}
+
+@mixin f-geral__hamb {
+  @media (max-width: 800px) {
+    @content;
+    li:nth-child(1) {
+      transition: all 0.3s ease 0.2s;
+    }
+    li:nth-child(2) {
+      transition: all 0.3s ease 0.4s;
+    }
+    li:nth-child(3) {
+      transition: all 0.3s ease 0.6s;
+    }
+    li:nth-child(4) {
+      transition: all 0.3s ease 0.9s;
+      margin: 0;
+    }
+    li:nth-child(5) {
+      transition: all 0.3s ease 1s;
+      margin: 0;
+    }
+  }
+}

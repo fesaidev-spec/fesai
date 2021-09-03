@@ -1,0 +1,18 @@
+@import "/src/assets/sass/main.scss";
+
+.f-manu {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+
+  height: 85vh;
+  p {
+    font-size: 24px;
+    padding: 2rem;
+    span {
+      font-weight: 600;
+      color: $color-orange;
+    }
+  }
+}

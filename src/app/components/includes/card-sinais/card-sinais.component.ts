@@ -12,12 +12,7 @@ export class CardSinaisComponent{
   videos: string[] = [];
 
   @Input() set paramsCard(sinais: Sinal[]) {
-    this.sinais = this.getFilteredSortedSinais(sinais);;
-  }
-
-  private getFilteredSortedSinais(sinais: Sinal[]): any {
-    const sinaisFilter = sinais.filter( (item: any) => item.avatar = base64.decoded(item.avatar).url);
-    return this.sortedSinais(sinaisFilter);
+    this.sinais = this.sortedSinais(sinais);
   }
 
   private sortedSinais(filteredSinais: any): any {

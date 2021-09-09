@@ -67,7 +67,7 @@ export class ModalSinalComponent implements OnInit {
   }
 
   urlStream(n: number) {
-    this.decodedVideo = base64.decoded(this.videos[n]).url;
+    this.decodedVideo = this.videos[n];
     this.svgPlay = false;
     //NEXT
     !this.videos[n + 1] ? this.isDisabledNext = true : this.isDisabledNext = false;
@@ -81,7 +81,7 @@ export class ModalSinalComponent implements OnInit {
     this.n = n;
 
     //Compartilhar//
-    this.share = document.location.host + '/modal/' + this.videos[n];
+    this.share = document.location.host + '/modal/' + base64.encoded({name: this.name, url: this.videos[n]});
 
   }
 

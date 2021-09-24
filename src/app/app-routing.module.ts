@@ -7,8 +7,8 @@ import { HomeComponent } from './pages/home/home.component';
 import { ManutencaoComponent } from './components/includes/manutencao/manutencao.component';
 
 const routes: Routes = [
-  { path: '', redirectTo: 'manutencao', pathMatch: 'full' },
-  { path: 'manutencao', component: ManutencaoComponent},
+  { path: '', redirectTo: 'home', pathMatch: 'full' },
+  //{ path: 'manutencao', component: ManutencaoComponent},
   { path: 'home', component: HomeComponent },
   { path: 'sobre', component: FesaiComponent },
   { path: 'contato', component: FesaiComponent },

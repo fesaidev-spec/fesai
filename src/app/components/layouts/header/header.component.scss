@@ -11,6 +11,7 @@
     width: 100vw;
     height: 60px;
     display: flex;
+    justify-content: space-between;
     font-weight: $font-weight-regular;
     transition: 0.2s ease-in-out;
     z-index: 10;

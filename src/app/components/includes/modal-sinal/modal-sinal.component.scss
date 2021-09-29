@@ -1,7 +1,7 @@
 @import "/src/assets/sass/main.scss";
 .f-modal {
   .f-modal__tela {
-    overflow: unset;
+    overflow: hidden;
   }
   .f-modal__video__url {
     margin-top: 2rem;

@@ -1,7 +1,5 @@
 import { Component, ElementRef, Input, OnInit, ViewChild } from '@angular/core';
-import { ActivatedRoute, Router } from '@angular/router';
-import base64 from 'src/app/utils/base64.utils';
-import { HighlightSpanKind } from 'typescript';
+import { Router } from '@angular/router';
 
 @Component({
   selector: 'app-modal-sinal',
@@ -16,7 +14,6 @@ export class ModalSinalComponent implements OnInit {
   name: string = '';
   videos: string[] = [];
   videoURL: string | null = null;
-  decodedVideo: any;
   status = "Copiar";
   toggle = true;
   svgPlay = false;
@@ -30,40 +27,18 @@ export class ModalSinalComponent implements OnInit {
       this.videos = videos;
       this.setas = (this.videos.length > 1) ? true : false;
       this.urlStream(0);
-      console.log(this.urlStream);
-      
     }
   }
 
-  constructor(private route: ActivatedRoute, private router: Router) { }
+  constructor(private router: Router) { }
 
-  ngOnInit(): void {
-    this.route.params.subscribe(parametro => {
-      if (parametro['id']) {
-        try { 
-          if (base64.decoded(parametro['id'])) {
-            this.id = true;
-            let decodedValue = base64.decoded(parametro['id']);
-            this.videoURL = decodedValue.url;
-            this.name = decodedValue.name;
-          } else {
-            this.router.navigateByUrl('404');
-          }
-        } catch (error) {
-          this.router.navigateByUrl('404');
-        }
-      }
-    });
-  }
+  ngOnInit(): void { }
 
   copyUrl(urlElement: any) {
     this.status = 'Copiado';
     this.toggle = false;
     urlElement.select();
-    document.execCommand("copy");
     urlElement.setSelectionRange(0, 0);
-    console.log(urlElement);
-    
     setTimeout(() => {
       this.toggle = true;
       this.status = 'Copiar';
@@ -71,31 +46,30 @@ export class ModalSinalComponent implements OnInit {
   }
 
   urlStream(n: number) {
-    this.decodedVideo = this.videos[n];
     this.svgPlay = false;
-    //NEXT
-    !this.videos[n + 1] ? this.isDisabledNext = true : this.isDisabledNext = false;
-    //PREV
-    n <= 0 ? this.isDisabledPrev = true : this.isDisabledPrev = false;
-    const video = this.videoSinal.nativeElement;
-    video.src = this.decodedVideo;
-    video.muted = true;
-    video.currentTime = 0;
-    video.play();
-    this.n = n;
+    this.videoNext(n+1);
+    this.videoPrev(n-1);
+    const videoElement = this.videoSinal.nativeElement;
+    videoElement.src = this.videos[n];
+    videoElement.muted = true;
+    videoElement.currentTime = 0;
+    videoElement.play();
+    this.shareLink(n);
+  }
 
-    //Compartilhar//
-    this.share = document.location.host + "/share?" + (video.src).split('/')[4];
-    console.log(this.videoURL);
-    console.log(this.videoSinal);
-    console.log(this.videos);
-    console.log(this.videos[n]);
-    console.log(video.src);
-    
-    
-    
+  shareLink(index: number) {
+    const src = this.videos[index]
+    this.share = document.location.host + "/share?" + (src).split('/')[4];
+  }
 
+  videoNext(index: number) {
+    console.log('next', index);
+    !this.videos[index] ? this.isDisabledNext = true : this.isDisabledNext = false;
+  }
 
+  videoPrev(index: number) {
+    console.log('prev', index);
+    index <= 0 ? this.isDisabledPrev = true : this.isDisabledPrev = false;
   }
 
   onPlay() {

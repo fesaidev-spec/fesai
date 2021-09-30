@@ -1,6 +1,6 @@
 <section class="f-modal">
   <div class="container">
-    <div class="row" *ngIf="this.videoURL">
+    <div class="row" *ngIf="this.urlAWS">
       <div
         class="
           card
@@ -11,7 +11,7 @@
         "
       >
         <video #videoSinal controls autoplay loop>
-          <source src="{{ this.videoURL }}" />
+          <source src="{{ this.urlAWS }}" />
         </video>
         <div class="card-body">
           <p>Nome do Sinal</p>

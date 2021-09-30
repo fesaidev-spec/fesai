@@ -37,17 +37,17 @@
 
                                 <img src="assets/images/loading.svg" class="load" />
                                 <video #videoSinal autoplay (click)="onPlay()" (pause)="onPause()">
-                                    <source *ngIf="decodedVideo" src="decodedVideo"
+                                    <source *ngIf="this.videos[this.n]" src="decodedVideo"
                                         type='video/mp4; codecs="avc1.42E01E, mp4a.40.2"'>
                                 </video>
 
                                 <button class="f-modal__prev justify-content-center f-modal__btn border-0 shadow-none"
-                                    (click)="urlStream(this.n-1)" *ngIf="this.setas" role="button" data-slide="prev"
+                                    (click)="urlStream(this.n)" *ngIf="this.setas" role="button" data-slide="prev"
                                     [disabled]="isDisabledPrev">
                                     <img src="assets/images/prev.svg">
                                 </button>
                                 <button class="f-modal__next justify-content-center f-modal__btn border-0 shadow-none"
-                                    (click)="urlStream(this.n+1)" *ngIf="this.setas" role="button" data-slide="next"
+                                    (click)="urlStream(this.n)" *ngIf="this.setas" role="button" data-slide="next"
                                     [disabled]="isDisabledNext">
                                     <img src="assets/images/next.svg">
                                 </button>

@@ -30,6 +30,8 @@ export class ModalSinalComponent implements OnInit {
       this.videos = videos;
       this.setas = (this.videos.length > 1) ? true : false;
       this.urlStream(0);
+      console.log(this.urlStream);
+      
     }
   }
 
@@ -60,6 +62,8 @@ export class ModalSinalComponent implements OnInit {
     urlElement.select();
     document.execCommand("copy");
     urlElement.setSelectionRange(0, 0);
+    console.log(urlElement);
+    
     setTimeout(() => {
       this.toggle = true;
       this.status = 'Copiar';
@@ -81,7 +85,16 @@ export class ModalSinalComponent implements OnInit {
     this.n = n;
 
     //Compartilhar//
-    this.share = document.location.host + '/modal/' + base64.encoded({name: this.name, url: this.videos[n]});
+    this.share = document.location.host + "/share?" + (video.src).split('/')[4];
+    console.log(this.videoURL);
+    console.log(this.videoSinal);
+    console.log(this.videos);
+    console.log(this.videos[n]);
+    console.log(video.src);
+    
+    
+    
+
 
   }
 

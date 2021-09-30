@@ -8,12 +8,10 @@ import { Router } from '@angular/router';
 })
 export class ModalSinalComponent implements OnInit {
   setas: boolean = false;
-  n: number = 0;
+  indexGlobal: number = 0;
   share: string = '';
-  id: boolean = false;
-  name: string = '';
   videos: string[] = [];
-  videoURL: string | null = null;
+  videoSource: String | undefined;
   status = "Copiar";
   toggle = true;
   svgPlay = false;
@@ -32,13 +30,15 @@ export class ModalSinalComponent implements OnInit {
 
   constructor(private router: Router) { }
 
-  ngOnInit(): void { }
+  ngOnInit(): void {  }
 
   copyUrl(urlElement: any) {
     this.status = 'Copiado';
     this.toggle = false;
     urlElement.select();
+    document.execCommand("copy")
     urlElement.setSelectionRange(0, 0);
+    console.log(urlElement);
     setTimeout(() => {
       this.toggle = true;
       this.status = 'Copiar';
@@ -46,15 +46,21 @@ export class ModalSinalComponent implements OnInit {
   }
 
   urlStream(n: number) {
+    this.indexGlobal = n;
+    this.videoSource = this.videos[n];
     this.svgPlay = false;
-    this.videoNext(n+1);
-    this.videoPrev(n-1);
+    this.videoElement();
+    this.videoNext(n);
+    this.videoPrev(n);
+    this.shareLink(n);
+  }
+
+  videoElement() {
     const videoElement = this.videoSinal.nativeElement;
-    videoElement.src = this.videos[n];
+    videoElement.src = this.videoSource;
     videoElement.muted = true;
     videoElement.currentTime = 0;
     videoElement.play();
-    this.shareLink(n);
   }
 
   shareLink(index: number) {
@@ -64,7 +70,7 @@ export class ModalSinalComponent implements OnInit {
 
   videoNext(index: number) {
     console.log('next', index);
-    !this.videos[index] ? this.isDisabledNext = true : this.isDisabledNext = false;
+    !this.videos[index + 1] ? this.isDisabledNext = true : this.isDisabledNext = false;
   }
 
   videoPrev(index: number) {

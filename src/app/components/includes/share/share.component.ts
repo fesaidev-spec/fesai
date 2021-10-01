@@ -6,13 +6,14 @@ import { Component, OnInit } from '@angular/core';
   styleUrls: ['./share.component.scss']
 })
 export class ShareComponent implements OnInit {
-  urlAWS: string | null = null;
+  urlSharing: string | null = null;
+  defaultBucket = "https://fesai-dev-bucket.s3.amazonaws.com/Sinais/";
 
   constructor() { }
 
   ngOnInit(): void {
     const queryString = window.location.search;
-    this.urlAWS = "https://fesai-dev-bucket.s3.amazonaws.com/Sinais/"+(queryString.split('?')[1]).split('=')[0];
+    this.urlSharing = this.defaultBucket + (queryString.split('?')[1]).split('=')[0];
   }
 
 }

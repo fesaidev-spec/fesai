@@ -1,10 +1,34 @@
 <section class="f-modal">
   <div class="container">
 
-    <div class="row">
-      <div class="modal fade p-0 f-modal__tela" id="videoModal" tabindex="-1" role="dialog"
-        aria-labelledby="exampleModalLongTitle" aria-hidden="true">
-        <div class="modal-dialog" role="document">
+        <!-- TELA DE VÍDEO -- URL -->
+        <div class="row" *ngIf="this.videoURL">
+            <div class="card align-items-center border-0 bg-transparent f-modal__video__url">
+                <video #videoSinal controls autoplay loop>
+                    <source src={{this.videoURL}}>
+                </video>
+                <div class="card-body">
+                    <p>Nome do Sinal</p>
+                    <p class="f-modal__word">{{ this.name }}</p>
+                </div>
+                <button (click)="toHome()" type="button" class="btn shadow-none">Ver mais sinais</button>
+            </div>
+        </div>
+
+        <div class="row" *ngIf="!this.id">
+            <div class="modal fade" id="videoModal" tabindex="-1" role="dialog"
+                aria-labelledby="exampleModalLongTitle" aria-hidden="true">
+                <div class="modal-dialog" role="document">
+
+                  <div class="modal-content border-0 bg-transparent justify-content-center">
+
+                      <!-- CLOSE -->
+                      <div class="f-modal__close align-self-center text-end border-0 shadow-none">
+                          <button type="button" class="border-0 bg-transparent shadow-none" data-dismiss="modal"
+                              aria-label="Close">
+                              <img src="assets/images/close.svg" />
+                          </button>
+                      </div>
 
           <div class="modal-content border-0 bg-transparent justify-content-center">
 

@@ -1,5 +1,6 @@
 import { Component, ElementRef, Input, OnInit, ViewChild } from '@angular/core';
 import { Router } from '@angular/router';
+import { ClipboardService } from 'ngx-clipboard';
 
 @Component({
   selector: 'app-modal-sinal',
@@ -12,7 +13,7 @@ export class ModalSinalComponent implements OnInit {
   share: string = '';
   videos: string[] = [];
   videoSource: String | undefined;
-  status = "Copiar";
+  status = "Compartilhar";
   toggle = true;
   svgPlay = false;
   isDisabledPrev = false;
@@ -28,20 +29,20 @@ export class ModalSinalComponent implements OnInit {
     }
   }
 
-  constructor(private router: Router) { }
+  constructor(private router: Router, private clipboardApi: ClipboardService) { }
 
   ngOnInit(): void {  }
 
   copyUrl(urlElement: any) {
-    this.status = 'Copiado';
+    console.log(urlElement);
+    this.status = 'Link copiado';
     this.toggle = false;
     urlElement.select();
     document.execCommand("copy")
     urlElement.setSelectionRange(0, 0);
-    console.log(urlElement);
     setTimeout(() => {
       this.toggle = true;
-      this.status = 'Copiar';
+      this.status = 'Compartilhar';
     }, 2500);
   }
 
@@ -65,16 +66,19 @@ export class ModalSinalComponent implements OnInit {
 
   shareLink(index: number) {
     const src = this.videos[index]
-    this.share = document.location.host + "/share?" + (src).split('/')[4];
+    this.share = document.location.host + "/share?sinalario=" + (src).split('/')[4];
+  }
+
+  copyText() {
+    console.log('teste');
+    this.clipboardApi.copyFromContent('www.googe.com.br')
   }
 
   videoNext(index: number) {
-    console.log('next', index);
     !this.videos[index + 1] ? this.isDisabledNext = true : this.isDisabledNext = false;
   }
 
   videoPrev(index: number) {
-    console.log('prev', index);
     index <= 0 ? this.isDisabledPrev = true : this.isDisabledPrev = false;
   }
 

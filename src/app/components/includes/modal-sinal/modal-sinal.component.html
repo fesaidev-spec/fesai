@@ -47,33 +47,17 @@
             </div>
 
             <!-- Info -->
-            <!-- <article class="f-modal__info navbar border-0 d-flex justify-content-center">
-              <button class="navbar-toggler shadow-none border-0" (click)="copyText()"><img
-                  src="assets/images/share.svg"><span class="share">Compartilhar</span></button>
-              <input type="text" #formInputText value="{{this.share}}" />
-              <button [ngxClipboard]="formInputText">Copy Data</button>
-            </article> -->
-
             <article class="f-modal__info navbar border-0 d-flex justify-content-center">
               <button type="button"
-                class="navbar-toggler shadow-none border-0 btn btn-lg btn-block shadow-none"
-                (click)="copyUrl(this.share)" [ngClass]="{'blue': toggle, 'green': !toggle}">
+                class="navbar-toggler shadow-none border-0 btn-lg btn-block shadow-none"
+                (click)="copyUrl(this.share)" [ngClass]="{'white': toggle, 'green': !toggle}">
                 <img src="assets/images/share.svg"><span class="share">{{ status }}</span>
               </button>
             </article>
-            <!-- <div class="f-modal__collapse collapse" disabled id="navbarToggleExternalContent">
-              <div class="form-group">
-                <input class="form-control border-0 shadow-none" id="inputText" type="text" readonly
-                  value="{{this.share}}" placeholder="{{this.share}}" #url>
-                <button type="button" class="btn btn-lg btn-block text-uppercase shadow-none" (click)="copyUrl(url)"
-                  [ngClass]="{'blue': toggle, 'green': !toggle}">{{ status
-                  }}</button>
-              </div>
-            </div> -->
-
           </div>
         </div>
       </div>
     </div>
   </div>
 </section>
+

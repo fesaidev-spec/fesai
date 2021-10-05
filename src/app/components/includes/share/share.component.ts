@@ -17,8 +17,6 @@ export class ShareComponent implements OnInit {
     this.activatedRoute.queryParams.subscribe(params => {
       const sinalario = params['sinalario'];
       this.urlSharing = this.defaultBucket + sinalario;
-      // this.nome = (sinalario.split('.')[0]).replace('_', ' ').toUpperCase();
-      // console.log(this.nome);
     })
   }
 

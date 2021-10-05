@@ -111,53 +111,6 @@
           right: -10%;
         }
       }
-      .f-modal__info {
-        @include f-large();
-        margin: auto;
-        top: 0px;
-        height: 2.5rem;
-        background: $bg-color-white;
-        padding: 0;
-        .share {
-          display: inline-block;
-          padding: 4px 10px;
-        }
-        button {
-          @include f-large;
-          background: $bg-color-white;
-          outline: none;
-          &:link {
-            border: none !important;
-            box-shadow: none !important;
-          }
-        }
-      }
-      .f-modal__collapse {
-        @include f-large();
-        margin: auto;
-        background: $bg-color-white;
-        border-top: 4px solid $color-blue;
-        text-align: center;
-        input {
-          width: 95%;
-          background-color: $bg-color-gray-light;
-          margin: 20px auto;
-        }
-        button {
-          @include f-button;
-          width: 95%;
-          margin: 12px auto;
-          outline: none;
-        }
-        .blue {
-          background: $bg-color-blue;
-          color: $color-white;
-        }
-        .green {
-          background: $bg-color-green;
-          color: $color-white;
-        }
-      }
       .f-modal__ind {
         @include f-large();
         list-style-type: none;
@@ -175,6 +128,28 @@
           &:hover {
             background: $bg-color-blue;
           }
+        }
+      }
+      .f-modal__info {
+        @include f-large();
+        margin: auto;
+        top: 0px;
+        padding: 0;
+        .share {
+          display: inline-block;
+          padding: 4px 10px;
+        }
+        .white {
+          color: $color-black;
+          background: $bg-color-white;
+        }
+        .green {
+          color: $color-white;
+          background: $bg-color-green;
+        }
+        button {
+          @include f-large;
+          border-radius: 0;
         }
       }
       .load {

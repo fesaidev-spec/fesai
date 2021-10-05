@@ -1,88 +1,62 @@
 <section class="f-modal">
-    <div class="container">
+  <div class="container">
 
-        <!-- TELA DE VÍDEO -- URL -->
-        <div class="row" *ngIf="this.videoURL">
-            <div class="card align-items-center border-0 bg-transparent f-modal__video__url">
-                <video #videoSinal controls autoplay loop>
-                    <source src={{this.videoURL}}>
+    <div class="row">
+      <div class="modal fade p-0 f-modal__tela" id="videoModal" tabindex="-1" role="dialog"
+        aria-labelledby="exampleModalLongTitle" aria-hidden="true">
+        <div class="modal-dialog" role="document">
+
+          <div class="modal-content border-0 bg-transparent justify-content-center">
+
+            <!-- CLOSE -->
+            <div class="f-modal__close align-self-center text-right border-0 shadow-none">
+              <button type="button" class="border-0 bg-transparent shadow-none" data-dismiss="modal" aria-label="Close">
+                <img src="assets/images/close.svg" />
+              </button>
+            </div>
+
+            <!-- TELA DE VIDEO -->
+            <div class="f-modal__video container">
+              <div class="row justify-content-center align-items-center">
+                <img src="assets/images/play.svg" class="play" (click)="onPlay()" *ngIf="this.svgPlay">
+
+                <img src="assets/images/loading.svg" class="load" />
+                <video #videoSinal autoplay (click)="onPlay()" (pause)="onPause()">
+                  <source *ngIf="videoSource" src="videoSource" type='video/mp4; codecs="avc1.42E01E, mp4a.40.2"'>
                 </video>
-                <div class="card-body">
-                    <p>Nome do Sinal</p>
-                    <p class="f-modal__word">{{ this.name }}</p>
-                </div>
-                <button (click)="toHome()" type="button" class="btn shadow-none">Ver mais sinais</button>
+                <button class="f-modal__prev justify-content-center f-modal__btn border-0 shadow-none"
+                  (click)="urlStream(this.indexGlobal-1)" *ngIf="this.setas" role="button" data-slide="prev"
+                  [disabled]="isDisabledPrev">
+                  <img src="assets/images/prev.svg">
+                </button>
+                <button class="f-modal__next justify-content-center f-modal__btn border-0 shadow-none"
+                  (click)="urlStream(this.indexGlobal+1)" *ngIf="this.setas" role="button" data-slide="next"
+                  [disabled]="isDisabledNext">
+                  <img src="assets/images/next.svg">
+                </button>
+
+                <!-- Indicadores -->
+              </div>
+              <ol class="f-modal__ind justify-content-center" *ngIf="this.setas">
+                <span *ngFor="let video of videos; let i = index">
+                  <li data-target="#indicador" (click)="urlStream(i)"
+                    [ngStyle]="{'background-color': this.indexGlobal === i ? '#0060AC' : '#FFFFFF'}"></li>
+                </span>
+              </ol>
             </div>
+
+            <!-- Info -->
+            <article class="f-modal__info navbar border-0 d-flex justify-content-center">
+              <button type="button"
+                class="navbar-toggler shadow-none border-0 btn-lg btn-block shadow-none"
+                (click)="copyUrl(this.share)" [ngClass]="{'white': toggle, 'green': !toggle}">
+                <img src="assets/images/share.svg"><span class="share">{{ status }}</span>
+              </button>
+            </article>
+          </div>
         </div>
-
-        <div class="row" *ngIf="!this.id">
-            <div class="modal fade p-0 f-modal__tela" id="videoModal" tabindex="-1" role="dialog"
-                aria-labelledby="exampleModalLongTitle" aria-hidden="true">
-                <div class="modal-dialog" role="document">
-
-                    <div class="modal-content border-0 bg-transparent justify-content-center">
-
-                        <!-- CLOSE -->
-                        <div class="f-modal__close align-self-center text-right border-0 shadow-none">
-                            <button type="button" class="border-0 bg-transparent shadow-none" data-dismiss="modal"
-                                aria-label="Close">
-                                <img src="assets/images/close.svg" />
-                            </button>
-                        </div>
-
-                        <!-- TELA DE VIDEO -->
-                        <div class="f-modal__video container">
-                            <div class="row justify-content-center align-items-center">
-                                <img src="assets/images/play.svg" class="play" (click)="onPlay()" *ngIf="this.svgPlay">
-
-                                <img src="assets/images/loading.svg" class="load" />
-                                <video #videoSinal autoplay (click)="onPlay()" (pause)="onPause()">
-                                    <source *ngIf="decodedVideo" src="decodedVideo"
-                                        type='video/mp4; codecs="avc1.42E01E, mp4a.40.2"'>
-                                </video>
-
-                                <button class="f-modal__prev justify-content-center f-modal__btn border-0 shadow-none"
-                                    (click)="urlStream(this.n-1)" *ngIf="this.setas" role="button" data-slide="prev"
-                                    [disabled]="isDisabledPrev">
-                                    <img src="assets/images/prev.svg">
-                                </button>
-                                <button class="f-modal__next justify-content-center f-modal__btn border-0 shadow-none"
-                                    (click)="urlStream(this.n+1)" *ngIf="this.setas" role="button" data-slide="next"
-                                    [disabled]="isDisabledNext">
-                                    <img src="assets/images/next.svg">
-                                </button>
-
-                                <!-- Indicadores -->
-                            </div>
-                            <ol class="f-modal__ind justify-content-center" *ngIf="this.setas">
-                                <span *ngFor="let video of videos; let i = index">
-                                    <li data-target="#indicador" (click)="urlStream(i)"
-                                        [ngStyle]="{'background-color': this.n === i ? '#0060AC' : '#FFFFFF'}"></li>
-                                </span>
-                            </ol>
-                        </div>
-
-                        <!-- Info -->
-                        <article class="f-modal__info navbar border-0 d-flex justify-content-center">
-                            <button class="navbar-toggler shadow-none border-0" data-toggle="collapse"
-                                data-target="#navbarToggleExternalContent" href="#"
-                                aria-controls="navbarToggleExternalContent" aria-label="Toggle navigation">
-                                <img src="assets/images/share.svg"><span class="share">Compartilhar</span>
-                            </button>
-                        </article>
-                        <div class="f-modal__collapse collapse" disabled id="navbarToggleExternalContent">
-                            <div class="form-group">
-                                <input class="form-control border-0 shadow-none" id="inputText" type="text" readonly
-                                    value="{{this.share}}" placeholder="{{this.share}}" #url>
-                                <button type="button" class="btn btn-lg btn-block text-uppercase shadow-none"
-                                    (click)="copyUrl(url)" [ngClass]="{'blue': toggle, 'green': !toggle}">{{ status
-                                    }}</button>
-                            </div>
-                        </div>
-
-                    </div>
-                </div>
-            </div>
-        </div>
+      </div>
     </div>
+  </div>
 </section>
+

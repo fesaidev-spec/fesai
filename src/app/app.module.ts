@@ -25,6 +25,7 @@ import { TypewriterComponent } from './components/includes/typewriter/typewriter
 import { JumbotronComponent } from './components/includes/jumbotron/jumbotron.component';
 import { ErrorGeralComponent } from './components/includes/error-geral/error-geral.component';
 import { ShareComponent } from './components/includes/share/share.component';
+import { ClipboardModule } from 'ngx-clipboard';
 
 @NgModule({
   declarations: [
@@ -52,6 +53,7 @@ import { ShareComponent } from './components/includes/share/share.component';
     AmplifyUIAngularModule,
     HttpClientModule,
     FormsModule,
+    ClipboardModule
   ],
   providers: [],
   bootstrap: [AppComponent]

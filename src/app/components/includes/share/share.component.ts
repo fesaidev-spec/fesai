@@ -1,4 +1,5 @@
 import { Component, OnInit } from '@angular/core';
+import { ActivatedRoute, Router } from '@angular/router';
 
 @Component({
   selector: 'app-share',
@@ -6,18 +7,21 @@ import { Component, OnInit } from '@angular/core';
   styleUrls: ['./share.component.scss']
 })
 export class ShareComponent implements OnInit {
-  videoURL: string | null = null;
+  urlSharing: string | null = null;
+  defaultBucket = "https://fesai-dev-bucket.s3.amazonaws.com/Sinais/";
+  nome: string = '';
 
-
-  constructor() { }
+  constructor(private activatedRoute: ActivatedRoute, private router: Router) { }
 
   ngOnInit(): void {
-    const queryString = window.location.search;
-    this.videoURL = "https://fesai-dev-bucket.s3.amazonaws.com/Sinais/"+(queryString.split('?')[1]).split('=')[0];
-    console.log(queryString.split('?')[1]);
-    console.log(queryString);
-    
-    
+    this.activatedRoute.queryParams.subscribe(params => {
+      const sinalario = params['sinalario'];
+      this.urlSharing = this.defaultBucket + sinalario;
+    })
+  }
+
+  toHome() {
+    this.router.navigateByUrl('home');
   }
 
 }

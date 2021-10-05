@@ -24,7 +24,6 @@
                 <video #videoSinal autoplay (click)="onPlay()" (pause)="onPause()">
                   <source *ngIf="videoSource" src="videoSource" type='video/mp4; codecs="avc1.42E01E, mp4a.40.2"'>
                 </video>
-
                 <button class="f-modal__prev justify-content-center f-modal__btn border-0 shadow-none"
                   (click)="urlStream(this.indexGlobal-1)" *ngIf="this.setas" role="button" data-slide="prev"
                   [disabled]="isDisabledPrev">

@@ -33,17 +33,21 @@ export class ModalSinalComponent implements OnInit {
 
   ngOnInit(): void {  }
 
-  copyUrl(urlElement: any) {
-    console.log(urlElement);
-    this.status = 'Link copiado';
-    this.toggle = false;
-    urlElement.select();
-    document.execCommand("copy")
-    urlElement.setSelectionRange(0, 0);
-    setTimeout(() => {
-      this.toggle = true;
-      this.status = 'Compartilhar';
-    }, 2500);
+  // copyUrl(urlElement: any) {
+  //   console.log(urlElement);
+  //   this.status = 'Link copiado';
+  //   this.toggle = false;
+  //   urlElement.select();
+  //   document.execCommand("copy")
+  //   urlElement.setSelectionRange(0, 0);
+  //   setTimeout(() => {
+  //     this.toggle = true;
+  //     this.status = 'Compartilhar';
+  //   }, 2500);
+  // }
+
+  copyUrl(url: string) {
+    navigator.clipboard.writeText(url);
   }
 
   urlStream(n: number) {

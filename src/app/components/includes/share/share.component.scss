@@ -1,0 +1,24 @@
+@import "/src/assets/sass/main.scss";
+
+.f-modal__video__url {
+    margin-top: 2rem;
+    margin-bottom: 4rem;
+    @include d(s) {
+      padding: 0 16px;
+    }
+    video {
+      max-width: 560px;
+      max-height: 460px;
+      outline: none;
+      @include d(s) {
+        max-width: 100%;
+      }
+    }
+    button {
+      @include f-button;
+      position: relative;
+      top: 2rem;
+      @include f-large;
+      margin-bottom: 2rem;
+    }
+  }

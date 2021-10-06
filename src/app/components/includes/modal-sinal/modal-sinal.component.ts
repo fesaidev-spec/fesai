@@ -66,11 +66,7 @@ export class ModalSinalComponent implements OnInit {
     this.share =
       document.location.host + '/share?sinalario=' + src.split('/')[4];
   }
-
-  copyText() {
-    this.clipboardApi.copyFromContent('www.googe.com.br');
-  }
-
+  
   videoNext(index: number) {
     !this.videos[index + 1]
       ? (this.isDisabledNext = true)

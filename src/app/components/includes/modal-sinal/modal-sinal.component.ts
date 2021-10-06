@@ -1,6 +1,5 @@
 import { Component, ElementRef, Input, OnInit, ViewChild } from '@angular/core';
 import { Router } from '@angular/router';
-import { ClipboardService } from 'ngx-clipboard';
 
 @Component({
   selector: 'app-modal-sinal',
@@ -29,7 +28,7 @@ export class ModalSinalComponent implements OnInit {
     }
   }
 
-  constructor(private router: Router, private clipboardApi: ClipboardService) {}
+  constructor(private router: Router) {}
 
   ngOnInit(): void {}
 

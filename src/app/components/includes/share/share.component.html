@@ -1,0 +1,27 @@
+<section class="f-modal">
+  <div class="container">
+    <div class="row" *ngIf="this.urlSharing">
+      <div class="
+          card
+          align-items-center
+          border-0
+          bg-transparent
+          f-modal__video__url
+        ">
+        <video #videoSinal controls autoplay loop>
+          <source src="{{ this.urlSharing }}" />
+        </video>
+        <!-- <div class="card-body">
+          <p>Nome do Sinal</p>
+          <p class="f-modal__word">{{ this.nome }}</p>
+        </div> -->
+        <button (click)="toHome()" type="button" class="btn shadow-none">
+          Ver mais sinais
+        </button>
+        <!-- <a href="www.fesai.com.br/home" type="button" class="btn shadow-none">
+          Ver mais sinais
+        </a> -->
+      </div>
+    </div>
+  </div>
+</section>

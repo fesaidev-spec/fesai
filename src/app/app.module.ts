@@ -24,7 +24,7 @@ import { Error404Component } from './components/includes/error404/error404.compo
 import { TypewriterComponent } from './components/includes/typewriter/typewriter.component';
 import { JumbotronComponent } from './components/includes/jumbotron/jumbotron.component';
 import { ErrorGeralComponent } from './components/includes/error-geral/error-geral.component';
-import { ManutencaoComponent } from './components/includes/manutencao/manutencao.component';
+import { ShareComponent } from './components/includes/share/share.component';
 
 @NgModule({
   declarations: [
@@ -44,14 +44,14 @@ import { ManutencaoComponent } from './components/includes/manutencao/manutencao
     TypewriterComponent,
     JumbotronComponent,
     ErrorGeralComponent,
-    ManutencaoComponent
+    ShareComponent
   ],
   imports: [
     BrowserModule,
     AppRoutingModule,
     AmplifyUIAngularModule,
     HttpClientModule,
-    FormsModule,
+    FormsModule
   ],
   providers: [],
   bootstrap: [AppComponent]

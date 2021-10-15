@@ -3,41 +3,6 @@
   .f-modal__tela {
     overflow: unset;
   }
-  .f-modal__video__url {
-    margin-top: 2rem;
-    margin-bottom: 4rem;
-    @include d(s) {
-      padding: 0 16px;
-    }
-    video {
-      max-width: 560px;
-      max-height: 460px;
-      outline: none;
-      @include d(s) {
-        max-width: 100%;
-      }
-    }
-    button {
-      @include f-button;
-      position: relative;
-      top: 2rem;
-      @include f-large;
-      margin-bottom: 2rem;
-    }
-    .card-body {
-      padding: 30px;
-      text-align: left;
-      width: 460px;
-      @include d(s) {
-        @include f-large;
-      }
-    }
-    .f-modal__word {
-      font-weight: $font-weight-bold;
-      font-size: 20px;
-    }
-  }
-
   .modal-dialog {
     margin-top: 2rem;
     padding: 0;

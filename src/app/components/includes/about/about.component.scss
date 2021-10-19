@@ -2,14 +2,13 @@
 
 .f-fesai {
   .f-fesai__text {
-    display: flex;
-    margin-top: 4rem;
+    margin-top: 2rem;
     @include f-text;
     @include d(s) {
       padding: 0 16px;
     }
     .f-fesai__title {
-      padding-bottom: 36px;
+      margin: 2rem;
       @include f-title;
     }
     .f-fesai__span {

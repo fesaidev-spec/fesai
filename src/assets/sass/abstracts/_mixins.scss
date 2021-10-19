@@ -21,7 +21,7 @@
 }
 
 @mixin f-button {
-  background-color: $bg-color-blue;
+  background: $bg-color-blue;
   color: $color-white;
   font-size: 16px;
   text-transform: uppercase;

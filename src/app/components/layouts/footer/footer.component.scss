@@ -1,10 +1,10 @@
 @import "/src/assets/sass/main.scss";
 
 .f-footer {
-  background-color: $color-blue;
+  background: $color-blue;
   color: $color-white;
   width: 100%;
-  height: 14vh;
+  height: 9.6vh;
   transition: height 0.5s;
   @include d(t) {
     padding: 0 16px;

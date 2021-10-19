@@ -41,7 +41,7 @@
               <ol class="f-modal__ind justify-content-center" *ngIf="this.setas">
                 <span *ngFor="let video of videos; let i = index">
                   <li data-target="#indicador" (click)="urlStream(i)"
-                    [ngStyle]="{'background-color': this.indexGlobal === i ? '#0060AC' : '#FFFFFF'}"></li>
+                    [ngStyle]="{'background': this.indexGlobal === i ? '#0060AC' : '#FFFFFF'}"></li>
                 </span>
               </ol>
             </div>

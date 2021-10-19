@@ -54,3 +54,16 @@ p {
 section {
   padding-top: 2rem;
 }
+
+body::-webkit-scrollbar {
+  width: 0.80rem;
+}
+
+body::-webkit-scrollbar-track {
+  background: $color-white;
+}
+
+body::-webkit-scrollbar-thumb {
+  background: $color-blue;
+  border-radius: 20px;
+}

@@ -2,8 +2,6 @@
 
 .f-error {
   @include f-large;
-  padding: 0 16px;
-  margin-top: 4rem;
   @include d(s) {
     margin-bottom: 4rem;
   }

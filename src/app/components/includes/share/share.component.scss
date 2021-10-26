@@ -2,9 +2,6 @@
 
 .f-modal__video__url {
   margin: 2rem 0;
-  @include d(s) {
-    padding: 0 16px;
-  }
   video {
     max-width: 560px;
     max-height: 460px;

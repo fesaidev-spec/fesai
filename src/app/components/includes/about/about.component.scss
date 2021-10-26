@@ -2,11 +2,7 @@
 
 .f-fesai {
   .f-fesai__text {
-    margin-top: 2rem;
     @include f-text;
-    @include d(s) {
-      padding: 0 16px;
-    }
     .f-fesai__title {
       margin: 2rem;
       @include f-title;

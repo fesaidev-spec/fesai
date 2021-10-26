@@ -2,13 +2,16 @@
 
 .f-header {
   box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.15);
-  width: 100%;
-  height: 60px;
+/*   width: 100%;
   position: fixed;
+  top: 0; */
   background: $bg-color-white;
   z-index: 2;
   .f-header__nav {
-    width: 100vw;
+    @include d(s) {
+      transition: 0.2s ease-in-out;
+    }
+    width: 100%;
     height: 60px;
     display: flex;
     justify-content: space-between;
@@ -16,10 +19,11 @@
     transition: 0.2s ease-in-out;
     z-index: 10;
     padding: 0;
-    @include f-geral__hamb {
+/*     @include f-geral__hamb {
       position: fixed;
       z-index: 10;
-    }
+      
+    } */
     .f-header__main {
       height: 60px;
       .f-header__logo {
@@ -44,7 +48,7 @@
         position: absolute;
         cursor: pointer;
         right: 5%;
-        top: 50%;
+        top: 30px;
         transform: translate(-5%, -50%);
         z-index: 11;
         transition: all 0.7s ease;

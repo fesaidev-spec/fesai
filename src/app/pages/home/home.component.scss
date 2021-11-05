@@ -1,1 +1,7 @@
-@import "/src/assets/sass/main.scss";
+@import '/src/assets/sass/main.scss';
+
+.f-tela {
+  @include d(s) {
+    padding: 0 16px;
+  }
+}

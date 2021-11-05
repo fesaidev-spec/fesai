@@ -48,9 +48,6 @@ p {
 
 .f-app {
   min-height: calc(100vh - 90px);
-  @include d(s) {
-    padding: 0 16px;
-  }
 }
 
 section .f-home, .f-card, .f-fesai, .f-contact {

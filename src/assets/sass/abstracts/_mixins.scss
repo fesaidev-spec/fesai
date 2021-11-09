@@ -21,7 +21,7 @@
 }
 
 @mixin f-button {
-  background-color: $bg-color-blue;
+  background: $bg-color-blue;
   color: $color-white;
   font-size: 16px;
   text-transform: uppercase;
@@ -45,10 +45,6 @@
   font-family: $font-family-Mond;
   color: $color-blue;
   font-size: 16px;
-}
-
-@mixin section {
-  margin-top: 4rem;
 }
 
 @mixin separador {

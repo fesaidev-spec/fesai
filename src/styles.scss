@@ -20,7 +20,7 @@ GLOBALMENTE TODO O BODY
 }
 
 body, html{
-  background-color: $bg-color-gray-regular;
+  background: $bg-color-gray-regular;
   font-family: $font-family-Mond;
   font-weight: 20px;
   font-size: 16px;
@@ -29,17 +29,17 @@ body, html{
   }
 }
 
-h1,
-h2,
-h3,
-h4,
-h5,
-h6 {
-  margin: 8px 0;
-  @include d(s) {
-    margin: 0;
-    padding: 0;
-  }
+body::-webkit-scrollbar {
+  width: 0.80rem;
+}
+
+body::-webkit-scrollbar-track {
+  background: $bg-color-gray-regular;
+}
+
+body::-webkit-scrollbar-thumb {
+  background: $color-blue;
+  border-radius: 20px;
 }
 
 p {
@@ -48,9 +48,8 @@ p {
 
 .f-app {
   min-height: calc(100vh - 90px);
-  padding-top: 3rem;
 }
 
-section {
-  padding-top: 2rem;
+section .f-home, .f-card, .f-fesai, .f-contact {
+  padding: 2rem 0;
 }

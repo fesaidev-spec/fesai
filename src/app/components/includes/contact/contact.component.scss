@@ -1,10 +1,7 @@
 @import "src/assets/sass/main.scss";
 
 .f-contact {
-  // padding: 60px 0;
-  margin: 60px 0;
   @include d(s) {
-    padding: 0 16px;
     margin-bottom: 4rem;
   }
   .f-contact__format {
@@ -12,7 +9,7 @@
       color: $color-blue;
       font-weight: $font-weight-bold;
       font-size: 46px;
-      padding: 20px 0;
+      margin-bottom: 2rem;
     }
     .f-contact__grid {
       @include d(s) {
@@ -30,12 +27,15 @@
         padding-top: 10px;
         line-height: 34px;
         @include d(s) {
-          padding-bottom: 40px;
+          padding-bottom: 2rem;
         }
       }
       .email {
         color: $color-black;
         font-weight: $font-weight-bold;
+        a {
+          text-decoration: none;
+        }
       }
     }
     .f-contact__icons {

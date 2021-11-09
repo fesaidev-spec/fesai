@@ -1,24 +1,26 @@
 <section class="f-card">
-    <div class="container">
-        <div class="row ">
-            <div class="col-auto f-card__col" *ngFor="let sinal of sinais">
-                <div class="container f-card__cards">
-                    <a data-toggle="modal" data-target="#videoModal" (click)="videoStream(sinal.videos)">
-                        <div class="row d-flex">
-                            <div class="col f-card__img">
-                                <img alt="{{sinal.avatar}}" [src]="sinal.avatar" />
-                            </div>
-                            <div class="col align-self-center f-card__txt">
-                                <section class="f-card__txt__cds">
-                                    <span class="f-card__title">Sinal</span>
-                                    <span class="f-card__subtitle">{{ sinal.name }}</span>
-                                </section>
-                            </div>
-                        </div>
-                    </a>
-                </div>
+  <div class="container">
+    <div class="row">
+      <div class="col-auto f-card__col" *ngFor="let sinal of sinais">
+        <div class="container f-card__cards">
+          <a
+            data-toggle="modal"
+            data-target="#videoModal"
+            (click)="videoStream(sinal.videos)"
+          >
+            <div class="row d-flex">
+              <div class="col f-card__img">
+                <img alt="{{ sinal.avatar }}" [src]="sinal.avatar" />
+              </div>
+              <div class="col align-self-center f-card__txt">
+                <span class="f-card__title">Sinal</span>
+                <span class="f-card__subtitle">{{ sinal.name }}</span>
+              </div>
             </div>
+          </a>
         </div>
+      </div>
     </div>
+  </div>
 </section>
 <app-modal-sinal [conjUrl]="this.videos"></app-modal-sinal>

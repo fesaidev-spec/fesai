@@ -3,12 +3,14 @@
 .f-header {
   box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.15);
   width: 100%;
-  height: 60px;
-  position: fixed;
-  background-color: $bg-color-white;
+/*   position: fixed;
+  top: 0; */
+  background: $bg-color-white;
   z-index: 2;
   .f-header__nav {
-    width: 100vw;
+    @include d(s) {
+      transition: 0.2s ease-in-out;
+    }
     height: 60px;
     display: flex;
     justify-content: space-between;
@@ -16,10 +18,6 @@
     transition: 0.2s ease-in-out;
     z-index: 10;
     padding: 0;
-    @include f-geral__hamb {
-      position: fixed;
-      z-index: 10;
-    }
     .f-header__main {
       height: 60px;
       .f-header__logo {
@@ -44,7 +42,7 @@
         position: absolute;
         cursor: pointer;
         right: 5%;
-        top: 50%;
+        top: 30px;
         transform: translate(-5%, -50%);
         z-index: 11;
         transition: all 0.7s ease;
@@ -94,7 +92,7 @@
           height: 3px;
           width: 0%;
           top: 25px;
-          background-color: $bg-color-orange;
+          background: $bg-color-orange;
           position: absolute;
           transition: all ease-in-out 250ms;
           margin: 0 0 0 10%;
@@ -122,15 +120,15 @@
   /*Animating Hamburger Icon on Click*/
   .toggle #line1 {
     transform: rotate(-45deg) translate(-5px, 6px);
-    background-color: $bg-color-white;
+    background: $bg-color-white;
   }
   .toggle #line2 {
     transition: all 0.7s ease;
     width: 0;
-    background-color: $bg-color-white;
+    background: $bg-color-white;
   }
   .toggle #line3 {
     transform: rotate(45deg) translate(-5px, -6px);
-    background-color: $bg-color-white;
+    background: $bg-color-white;
   }
 }

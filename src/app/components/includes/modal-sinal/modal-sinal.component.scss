@@ -6,9 +6,6 @@
   .modal-dialog {
     margin-top: 2rem;
     padding: 0;
-    @include d(s) {
-      padding: 0 16px;
-    }
     .modal-content {
       padding: 0;
       .f-modal__close {

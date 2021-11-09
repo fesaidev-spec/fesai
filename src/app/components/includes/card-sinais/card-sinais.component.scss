@@ -20,7 +20,7 @@
     }
     .f-card__cards {
       width: 100%;
-      background-color: $bg-color-white;
+      background: $bg-color-white;
       box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.25);
       padding: 0;
       @include d(m) {
@@ -36,19 +36,15 @@
         }
       }
       .f-card__txt {
-        padding: 0 16px;
-        .f-card__txt__cds {
-          padding-top: 8px;
-          .f-card__title {
-            text-align: left;
-            font-weight: $font-weight-regular;
-            font-size: 16px;
-          }
-          .f-card__subtitle {
-            font-weight: $font-weight-bold;
-            display: block;
-            font-size: 16px;
-          }
+        .f-card__title {
+          text-align: left;
+          font-weight: $font-weight-regular;
+          font-size: 16px;
+        }
+        .f-card__subtitle {
+          font-weight: $font-weight-bold;
+          display: block;
+          font-size: 16px;
         }
       }
     }

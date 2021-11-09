@@ -2,8 +2,6 @@
 
 .f-error {
   @include f-large;
-  padding: 0 16px;
-  margin-top: 4rem;
   @include d(s) {
     margin-bottom: 4rem;
   }
@@ -12,7 +10,7 @@
     font-size: 64px;
   }
   .f-error__card {
-    background-color: transparent;
+    background: transparent;
     border: none;
     .f-error__img {
       width: 60%;

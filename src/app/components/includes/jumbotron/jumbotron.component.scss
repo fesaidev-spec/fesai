@@ -3,9 +3,6 @@
 .f-home {
   .f-home__jumb {
     .f-home__txt {
-      @include d(s) {
-        height: 240px;
-      }
       .f-home__logo__esq {
         max-width: 450px;
         @include d(s) {
@@ -22,7 +19,6 @@
       }
       .f-home__txt__dir {
         max-width: 600px;
-        padding: 0 20px;
         @include d(s) {
           max-width: 320px;
           text-align: center;

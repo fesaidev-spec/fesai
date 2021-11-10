@@ -16,9 +16,9 @@ export class HeaderComponent implements OnInit {
 
   hamb() {
     if (window.innerWidth <= 800) {
-      const hamburger = document.querySelector('.f-header__btn');
-      const navLinks = document.querySelector('.f-header__links');
-      const links = document.querySelectorAll('.f-header__links li');
+      const hamburger = document.querySelector('.f-item');
+      const navLinks = document.querySelector('.f-link');
+      const links = document.querySelectorAll('.f-link li');
 
       navLinks?.classList.toggle('open');
       links.forEach(link => {

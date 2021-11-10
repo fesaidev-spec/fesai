@@ -15,11 +15,6 @@
   text-align: justify;
 }
 
-@mixin f-list {
-  color: $color-blue;
-  font-weight: $font-line-height-bold;
-}
-
 @mixin f-button {
   background: $bg-color-blue;
   color: $color-white;
@@ -34,14 +29,14 @@
   width: 100%;
 }
 
-@mixin f-language__pt-br {
+@mixin f-lang--pt {
   font-family: $font-family-Mond;
   font-weight: $font-weight-bold;
   color: $color-blue;
   font-size: 24px;
 }
 
-@mixin f-language__en {
+@mixin f-lang--en {
   font-family: $font-family-Mond;
   color: $color-blue;
   font-size: 16px;
@@ -94,7 +89,7 @@ $s-device: 767.98px;
   }
 }
 
-@mixin f-geral__hamb {
+@mixin f-hamb {
   @media (max-width: 800px) {
     @content;
     li:nth-child(1) {

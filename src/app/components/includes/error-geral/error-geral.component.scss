@@ -45,14 +45,14 @@
       }
 
       .f-error__txt__pt-br {
-        @include f-language__pt-br;
+        // @include f-language__pt-br;
         font-weight: $font-weight-regular;
         padding: 30px 0;
         line-height: 46px;
       }
 
       .f-error__txt__en {
-        @include f-language__en;
+        // @include f-language__en;
         padding: 30px 0;
       }
     }

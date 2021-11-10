@@ -1,26 +1,26 @@
 @import "src/assets/sass/main.scss";
 
 .f-fesai {
-  .f-fesai__text {
+  .f-content {
     @include f-text;
-    .f-fesai__title {
+    .f-title {
       margin: 2rem;
       @include f-title;
     }
-    .f-fesai__span {
+    .f-span {
       @include f-fesai;
     }
-    .f-fesai__div__ul {
+    .f-content__list {
       max-width: 1200px;
       padding: 24px 0;
     }
   }
-  .f-fesai__ul {
+  .f-list__item {
     list-style: none;
     margin: 0 24px;
     padding: 0;
   }
-  .f-fesai__ul li {
+  .f-list__item li {
     @include separador;
   }
 }

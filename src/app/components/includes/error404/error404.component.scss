@@ -1,24 +1,24 @@
 @import "/src/assets/sass/main.scss";
 
-.f-error {
+.f-error404 {
   @include f-large;
   @include d(s) {
     margin-bottom: 4rem;
   }
-  .f-error__alert {
+  .f-title {
     color: $color-blue;
     font-size: 64px;
   }
-  .f-error__card {
+  .f-geral {
     background: transparent;
     border: none;
-    .f-error__img {
-      width: 60%;
+    img {
+      width: 50%;
       height: 100%;
       display: flex;
       align-self: center;
       @include d(l) {
-        width: 60%;
+        width: 50%;
         height: 100%;
         display: flex;
         align-self: center;
@@ -27,21 +27,18 @@
         height: 50%;
       }
     }
-    .card-body {
-      padding: 0;
-    }
-    .f-error__text {
+    .f-content {
       padding: 24px 0;
-      .f-error__txt__pt-br {
-        @include f-language__pt-br;
+      .f-txt--pt {
+        @include f-lang--pt;
         line-height: 30px;
       }
-      .f-error__txt__en {
-        @include f-language__en;
+      .f-txt--en {
+        @include f-lang--en;
         padding: 30px 0;
       }
     }
-    .f-error__button {
+    .f-btn {
       @include f-button;
       width: 150px;
     }

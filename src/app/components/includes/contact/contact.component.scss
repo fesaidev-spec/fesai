@@ -4,24 +4,24 @@
   @include d(s) {
     margin-bottom: 4rem;
   }
-  .f-contact__format {
-    .f-contact__main {
+  .f-contact--2 {
+    .f-title{
       color: $color-blue;
       font-weight: $font-weight-bold;
       font-size: 46px;
       margin-bottom: 2rem;
     }
-    .f-contact__grid {
+    .f-grid {
       @include d(s) {
         display: grid;
       }
     }
-    .f-contact__title {
+    .f-subtitle {
       color: $color-blue;
       font-weight: $font-weight-bold;
       font-size: 30px;
     }
-    .f-contact__text {
+    .f-txt {
       p {
         color: $color-gray;
         padding-top: 10px;
@@ -30,7 +30,7 @@
           padding-bottom: 2rem;
         }
       }
-      .email {
+      .f-email {
         color: $color-black;
         font-weight: $font-weight-bold;
         a {
@@ -38,13 +38,13 @@
         }
       }
     }
-    .f-contact__icons {
+    .f-social {
       max-width: 100%;
       margin: 10px 0;
       span {
         padding-right: 20px;
       }
-      .f-contact__icons__svg {
+      .f-icon {
         width: 25px;
       }
     }

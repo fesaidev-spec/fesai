@@ -4,7 +4,7 @@
   @include d(s) {
     padding-top: 0;
   }
-  .f-card__col {
+  .f-columns {
     padding: 15px;
     @include d(l) {
       width: 33%;
@@ -18,7 +18,7 @@
     @include d(s) {
       width: 100%;
     }
-    .f-card__cards {
+    .f-sinais {
       width: 100%;
       background: $bg-color-white;
       box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.25);
@@ -27,7 +27,7 @@
         min-width: 330px;
       }
       cursor: pointer;
-      .f-card__img {
+      .f-image {
         padding: 0;
         flex: 0;
         img {
@@ -35,13 +35,13 @@
           height: 144px;
         }
       }
-      .f-card__txt {
-        .f-card__title {
+      .f-content {
+        .f-title {
           text-align: left;
           font-weight: $font-weight-regular;
           font-size: 16px;
         }
-        .f-card__subtitle {
+        .f-subtitle {
           font-weight: $font-weight-bold;
           display: block;
           font-size: 16px;

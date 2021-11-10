@@ -50,6 +50,16 @@ p {
   min-height: calc(100vh - 90px);
 }
 
-section .f-home, .f-card, .f-fesai, .f-contact {
+.f-jumb,
+.f-card, 
+.f-fesai, 
+.f-contact {
   padding: 2rem 0;
+}
+
+.f-fesai,
+.f-contact {
+  @include d(s) {
+    padding: 0 16px;
+  }
 }

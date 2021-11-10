@@ -1,14 +1,12 @@
 @import "/src/assets/sass/main.scss";
 .f-modal {
-  .f-modal__tela {
-    overflow: unset;
-  }
+
   .modal-dialog {
     margin-top: 2rem;
     padding: 0;
     .modal-content {
       padding: 0;
-      .f-modal__close {
+      .f-close {
         @include f-large();
         button {
           padding: 10px 0;
@@ -20,12 +18,12 @@
           height: 24px;
         }
       }
-      .f-modal__video {
+      .f-video {
         padding: 0;
         height: 100%;
         background: $bg-color-black;
         @include f-large();
-        .play {
+        .f-play {
           width: 25%;
           margin: auto;
           position: absolute;
@@ -38,7 +36,7 @@
           z-index: 0;
         }
       }
-      .f-modal__btn {
+      .f-btn {
         position: absolute;
         height: 40px;
         width: 40px;
@@ -46,8 +44,8 @@
         margin: auto;
         outline: none;
       }
-      .f-modal__prev {
-        @extend .f-modal__btn;
+      .f-btn__prev {
+        @extend .f-btn;
         left: -10%;
         padding-left: 8px;
         &:active {
@@ -60,8 +58,8 @@
           left: -10%;
         }
       }
-      .f-modal__next {
-        @extend .f-modal__btn;
+      .f-btn__next {
+        @extend .f-btn;
         right: -10%;
         &:active {
           background: $color-blue;
@@ -73,7 +71,7 @@
           right: -10%;
         }
       }
-      .f-modal__ind {
+      .f-ind {
         @include f-large();
         list-style-type: none;
         width: 95%;
@@ -92,7 +90,7 @@
           }
         }
       }
-      .f-modal__info {
+      .f-share__copy {
         @include f-large();
         margin: auto;
         top: 0px;

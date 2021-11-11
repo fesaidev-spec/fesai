@@ -14,8 +14,7 @@ const routes: Routes = [
   { path: 'contato', component: FesaiComponent },
   { path: 'share', component: ShareComponent },
   { path: 'modal/:id', component: ModalSinalComponent, pathMatch: 'full' },
-  { path: '**', component: Error404Component },
-  { path: 'teste', component: ErrorGeralComponent }
+  { path: '**', component: Error404Component }
 ];
 
 @NgModule({

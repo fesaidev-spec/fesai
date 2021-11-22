@@ -23,7 +23,7 @@ import { SpinnerComponent } from './components/includes/spinner/spinner.componen
 import { Error404Component } from './components/includes/error404/error404.component';
 import { TypewriterComponent } from './components/includes/typewriter/typewriter.component';
 import { JumbotronComponent } from './components/includes/jumbotron/jumbotron.component';
-import { ErrorGeralComponent } from './components/includes/error-geral/error-geral.component';
+import { Error401Component } from './components/includes/error401/error401.component';
 import { ShareComponent } from './components/includes/share/share.component';
 
 @NgModule({
@@ -43,8 +43,8 @@ import { ShareComponent } from './components/includes/share/share.component';
     HeaderComponent,
     TypewriterComponent,
     JumbotronComponent,
-    ErrorGeralComponent,
-    ShareComponent
+    Error401Component,
+    ShareComponent,
   ],
   imports: [
     BrowserModule,

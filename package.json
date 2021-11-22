@@ -21,6 +21,7 @@
     "@aws-amplify/ui-angular": "^1.0.17",
     "aws-amplify": "^4.2.2",
     "bootstrap": "^5.1.0",
+    "jquery": "^3.6.0",
     "rxjs": "~6.6.0",
     "ts-node": "^10.2.1",
     "tslib": "^2.3.0",

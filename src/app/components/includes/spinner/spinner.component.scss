@@ -7,21 +7,21 @@
     top: 0;
     z-index: 20;
     
-    .f-loading__cont {
+    .f-cont {
       width: 100%;
       height: 100%;
-      .f-loading__circle {
+      .f-circle {
         background: $bg-color-white;
         width: 250px;
         height: 250px;
         opacity: none;
-        .f-loading__handRobo {
+        .f-handRobo {
           flex: auto;
           align-self: center;
         }
       }
     }
-    .f-loading__fade {
+    .f-fade {
       opacity: 0.8;
       background: $color-black;
       position: fixed;

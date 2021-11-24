@@ -9,7 +9,7 @@
   @include d(s) {
     height: 20vh;
   }
-  .f-footer__logo {
+  img {
     width: 130px;
     height: 50px;
     @include d(t) {
@@ -19,7 +19,7 @@
       display: none;
     }
   }
-  .f-footer_centro {
+  .f-center {
     text-align: center;
     @include d(t) {
       flex-wrap: wrap;
@@ -28,11 +28,11 @@
     @include d(s) {
       text-align: center;
     }
-    .f-footer__vol {
+    .f-volunteers {
       color: $color-white;
       font-weight: bold;
     }
-    .f-footer__nomes {
+    .f-team {
       position: relative;
       font-size: 14px;
       display: flex;
@@ -45,7 +45,7 @@
         padding-top: 2rem;
         right: 0;
       }
-      .f-footer__devs {
+      .f-devs {
         position: relative;
         left: 20px;
         @include d(s) {

@@ -1,20 +1,20 @@
 <section class="f-card">
   <div class="container">
     <div class="row">
-      <div class="col-auto f-card__col" *ngFor="let sinal of sinais">
-        <div class="container f-card__cards">
+      <div class="col-auto f-columns" *ngFor="let sinal of sinais">
+        <div class="container f-sinais">
           <a
             data-toggle="modal"
             data-target="#videoModal"
             (click)="videoStream(sinal.videos)"
           >
             <div class="row d-flex">
-              <div class="col f-card__img">
+              <div class="col f-image">
                 <img alt="{{ sinal.avatar }}" [src]="sinal.avatar" />
               </div>
-              <div class="col align-self-center f-card__txt">
-                <span class="f-card__title">Sinal</span>
-                <span class="f-card__subtitle">{{ sinal.name }}</span>
+              <div class="col align-self-center f-content">
+                <span class="f-title">Sinal</span>
+                <span class="f-subtitle">{{ sinal.name }}</span>
               </div>
             </div>
           </a>

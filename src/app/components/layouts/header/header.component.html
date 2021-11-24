@@ -1,21 +1,20 @@
 <header class="f-header">
-    <nav class="nav navbar-expand-lg container f-header__nav">
+    <nav class="nav navbar-expand-lg container f-menu">
       <div class="col-auto mr-auto">
-        <a class="nav-link f-header__main" [routerLink]="['home']">
+        <a class="nav-link f-logo" [routerLink]="['home']">
           <img
             src="../assets/images/logo_fesailogo.svg"
             alt="Logo de Fesai"
-            class="f-header__logo"
           />
         </a>
       </div>
-      <article class="f-header__btn" (click)="hamb()">
+      <article class="f-item" (click)="hamb()">
         <div id="line1"></div>
         <div id="line2"></div>
         <div id="line3"></div>
       </article>
-      <ul class="nav-links f-header__links col-auto">
-        <li class="f-header__list" *ngFor="let url of urls">
+      <ul class="nav-links f-link col-auto">
+        <li *ngFor="let url of urls">
           <a (click)="hamb()" [routerLink]="url">{{ url }}</a>
         </li>
       </ul>

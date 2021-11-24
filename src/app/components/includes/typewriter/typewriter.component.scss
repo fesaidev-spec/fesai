@@ -1,10 +1,10 @@
 @import "/src/assets/sass/main.scss";
 
-.f-typewriter {
+.f-writer {
   @include d(s) {
     padding-top: 10px;
   }
-  .f-type__span {
+  .f-content {
     color: $color-blue;
     font-weight: $font-weight-bold;
     font-size: 36px;
@@ -21,7 +21,7 @@
       font-size: 22px;
       line-height: $font-line-height-regular;
     }
-    .f-type__txt__orange {
+    .f-txt__orange {
       color: $color-orange;
       font-weight: $font-weight-bold;
       font-size: 36px;

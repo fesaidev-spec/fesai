@@ -1,7 +1,7 @@
 @import "/src/assets/sass/main.scss";
 
 .f-search {
-  .f-search__group {
+  .f-group {
     max-width: 600px;
     width: 100%;
     margin: auto;
@@ -11,32 +11,14 @@
     @include d(s) {
       max-width: 100%;
     }
-    .f-icon__search {
+    img {
       width: 18px;
       position: absolute;
       z-index: 1;
       margin-top: 25px;
       color: $color-blue;
     }
-    ::-webkit-input-placeholder {
-      color: $color-gray;
-      opacity: 0.5;
-      -webkit-transition: opacity 0.35s ease-in-out;
-      transition: opacity 0.35s ease-in-out;
-    }
-    :hover::-webkit-input-placeholder {
-      color: $color-black;
-      font-weight: $font-weight-bold;
-      opacity: 1;
-      -webkit-transition: opacity 0.35s ease-in-out;
-      transition: opacity 0.35s ease-in-out;
-    }
-    :focus::-webkit-input-placeholder {
-      opacity: 0.75;
-      -webkit-transition: opacity 0.35s ease-in-out;
-      transition: opacity 0.35s ease-in-out;
-    }
-    .f-search__input {
+    .f-input {
       padding-left: 38px;
       font-weight: $font-weight-bold;
       box-shadow: none;
@@ -51,27 +33,46 @@
       }
     }
   }
-  .f-search__back {
+  .f-back {
     margin-top: 2rem;
     @include d(s) {
       margin-top: 2em;
     }
     cursor: pointer;
-    .f-back__texto {
+    .f-txt {
       color: $color-blue;
       font-weight: $font-weight-bold;
       position: relative;
       font-size: 20px;
       left: 10px;
     }
-    .f-search__icon-arrow {
+    .f-arrow {
       width: 17px;
       margin-top: -4px;
     }
   }
-  .f-search__title__main {
+  .f-title{
     color: $color-blue;
     font-weight: $font-weight-bold;
     font-size: 18px;
   }
+}
+
+::-webkit-input-placeholder {
+  color: $color-gray;
+  opacity: 0.5;
+  -webkit-transition: opacity 0.35s ease-in-out;
+  transition: opacity 0.35s ease-in-out;
+}
+:hover::-webkit-input-placeholder {
+  color: $color-black;
+  font-weight: $font-weight-bold;
+  opacity: 1;
+  -webkit-transition: opacity 0.35s ease-in-out;
+  transition: opacity 0.35s ease-in-out;
+}
+:focus::-webkit-input-placeholder {
+  opacity: 0.75;
+  -webkit-transition: opacity 0.35s ease-in-out;
+  transition: opacity 0.35s ease-in-out;
 }

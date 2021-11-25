@@ -13,18 +13,12 @@
     background: transparent;
     border: none;
     img {
-      width: 60%;
+      width: 50%;
       height: 100%;
       display: flex;
       align-self: center;
-      @include d(l) {
-        width: 50%;
-        height: 100%;
-        display: flex;
-        align-self: center;
-      }
       @include d(s) {
-        height: 50%;
+        width: 90%;
       }
     }
     .f-content {
@@ -32,6 +26,9 @@
       .f-txt--pt {
         @include f-lang--pt;
         line-height: 30px;
+        @include d(s) {
+          font-size: 16px;
+        }
       }
       .f-txt--en {
         @include f-lang--en;

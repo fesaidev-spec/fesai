@@ -1,20 +1,14 @@
-<section class="f-modal">
+<section class="f-share">
   <div class="container">
     <div class="row" *ngIf="this.urlSharing">
-      <div class="
-          card
-          align-items-center
-          border-0
-          bg-transparent
-          f-video__url
-        ">
+      <article class="f-share__video d-flex flex-column align-items-center my-5 p-0">
         <video #videoSinal controls autoplay loop>
           <source src="{{ this.urlSharing }}" />
         </video>
         <button (click)="toHome()" type="button" class="btn shadow-none">
           Ver mais sinais
         </button>
-      </div>
+      </article>
     </div>
   </div>
 </section>

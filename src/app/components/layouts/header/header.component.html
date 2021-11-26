@@ -1,11 +1,9 @@
 <header class="f-header">
-    <nav class="nav navbar-expand-lg container f-menu">
+  <div class="container-lg p-0">
+    <nav class="nav navbar-expand-lg f-menu">
       <div class="col-auto mr-auto">
         <a class="nav-link f-logo" [routerLink]="['home']">
-          <img
-            src="../assets/images/logo_fesailogo.svg"
-            alt="Logo de Fesai"
-          />
+          <img src="../assets/images/logo_fesailogo.svg" alt="Logo de Fesai" />
         </a>
       </div>
       <article class="f-item" (click)="hamb()">
@@ -13,10 +11,11 @@
         <div id="line2"></div>
         <div id="line3"></div>
       </article>
-      <ul class="nav-links f-link col-auto">
+      <ul class="nav-links f-link col-auto h-100 p-0 m-0">
         <li *ngFor="let url of urls">
           <a (click)="hamb()" [routerLink]="url">{{ url }}</a>
         </li>
       </ul>
     </nav>
+  </div>
 </header>

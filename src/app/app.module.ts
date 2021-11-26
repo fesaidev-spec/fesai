@@ -21,8 +21,6 @@ import { SearchComponent } from './components/includes/search/search.component';
 import { AlertComponent } from './components/includes/alert/alert.component';
 import { SpinnerComponent } from './components/includes/spinner/spinner.component';
 import { Error404Component } from './components/includes/error404/error404.component';
-import { TypewriterComponent } from './components/includes/typewriter/typewriter.component';
-import { JumbotronComponent } from './components/includes/jumbotron/jumbotron.component';
 import { Error401Component } from './components/includes/error401/error401.component';
 import { ShareComponent } from './components/includes/share/share.component';
 
@@ -41,8 +39,6 @@ import { ShareComponent } from './components/includes/share/share.component';
     SpinnerComponent,
     FesaiComponent,
     HeaderComponent,
-    TypewriterComponent,
-    JumbotronComponent,
     Error401Component,
     ShareComponent,
   ],

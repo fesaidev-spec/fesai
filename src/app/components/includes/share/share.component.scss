@@ -1,11 +1,10 @@
 @import "/src/assets/sass/main.scss";
 
-.f-video__url {
+.f-share {
   margin: 2rem 0;
   video {
     max-width: 560px;
     max-height: 460px;
-    outline: none;
     @include d(s) {
       max-width: 100%;
     }

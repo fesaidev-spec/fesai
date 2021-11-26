@@ -1,10 +1,11 @@
-<section class="f-alert">
-  <div class="container">
+<section class="f-alert mt-4">
+  <div class="container px-0">
     <div class="row">
-      <div
-        [className]="isSuccess ? 'alert alert-success' : 'alert alert-danger'"
+      <div 
+        [className]="isSuccess ? 'alert alert-success mb-0' : 'alert alert-danger'"
         role="alert"
-        *ngIf="isAlert">
+        *ngIf="isAlert"
+      >
         {{ message }}
         <a href="{{ this.url }}" target="_blank" *ngIf="this.url">Formulario</a>
       </div>

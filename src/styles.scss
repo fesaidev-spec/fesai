@@ -50,15 +50,15 @@ p {
   min-height: calc(100vh - 90px);
 }
 
-.f-jumb,
 .f-card, 
 .f-fesai, 
 .f-contact,
 .f-error404,
 .f-error401 {
-  margin: 3rem 0;
+  margin: 2rem 0;
 }
 
+.f-share,
 .f-fesai,
 .f-contact {
   @include d(s) {

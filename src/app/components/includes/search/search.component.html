@@ -1,28 +1,28 @@
 <section id="search" class="f-search">
-    <div class="container">
-        <div class="row">
-            <div class="form-group f-group">
-                <span class="input-group-text border-0 bg-transparent">
-                    <img src="/assets/images/search.svg" alt="Search">
-                </span>
-                <div class="input-group center">
-                    <input [(ngModel)]="typedSinal" (ngModelChange)="searchEvent(typedSinal)" (focus)="onFocus($event)"
-                        type="search" class="form-control f-input" placeholder="Está procurando um sinal?"
-                        aria-describedby="basic-addon1">
-                </div>
-            </div>
-            <article class="f-back">
-                <a (click)="toBack()" *ngIf="hideTitle" style="cursor: pointer;">
-                    <img class="f-arrow" src="/assets/images/arrow-left.svg" alt="Arrow Left" />
-                    <span class="f-txt">VOLTAR</span>
-                </a>
-            </article>
-            <app-alert [paramsAlerta]="this.alert"></app-alert>
-            <span class="f-title" *ngIf="!hideTitle">
-                <span>NOVIDADES DE SINAL</span>
-            </span>
+  <div class="container">
+    <div class="row">
+      <div class="input-group f-group w-100 shadow-none mx-auto p-0">
+        <input
+          [(ngModel)]="typedSinal"
+          (ngModelChange)="searchEvent(typedSinal)"
+          (focus)="onFocus($event)"
+          type="text"
+          class="form-control f-input rounded shadow-none ps-4"
+          placeholder="Está procurando um sinal?"
+        />
+        <div class="input-group-append f-btn__click h-100">
+          <button
+            class="btn shadow-none border-none border-0 h-100"
+            type="button"
+            id="limpar"
+          >
+            X
+          </button>
         </div>
+      </div>
+        <app-alert [paramsAlerta]="this.alert"></app-alert>
     </div>
+  </div>
 </section>
 
 <app-card-sinais [paramsCard]="autoCompleteList"></app-card-sinais>

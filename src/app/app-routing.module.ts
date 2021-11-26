@@ -15,7 +15,7 @@ const routes: Routes = [
   { path: 'share', component: ShareComponent },
   { path: 'modal/:id', component: ModalSinalComponent, pathMatch: 'full' },
   { path: '**', component: Error404Component },
-  { path: 'erro-geral', component: ErrorGeralComponent }
+  { path: 'error401', component: Error401Component }
 ];
 
 @NgModule({

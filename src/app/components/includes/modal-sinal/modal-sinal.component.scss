@@ -3,9 +3,10 @@
   .modal-dialog {
     padding: 0;
     .modal-content {
+      max-width: 380px;
+      margin: auto;
       padding: 0;
       .f-close {
-        @include f-large();
         button {
           padding: 10px 0;
           outline: none;
@@ -41,7 +42,7 @@
       }
       .f-btn__prev {
         @extend .f-btn;
-        left: -10%;
+        left: -14%;
         padding-left: 8px;
         &:active {
           background: $color-blue;
@@ -50,12 +51,12 @@
           left: 0;
         }
         @include d(t) {
-          left: -10%;
+          left: -14%;
         }
       }
       .f-btn__next {
         @extend .f-btn;
-        right: -10%;
+        right: -14%;
         &:active {
           background: $color-blue;
         }
@@ -63,7 +64,7 @@
           right: 0;
         }
         @include d(t) {
-          right: -10%;
+          right: -14%;
         }
       }
       .f-ind {

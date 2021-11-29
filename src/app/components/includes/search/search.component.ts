@@ -26,8 +26,8 @@ export class SearchComponent {
   ngOnInit() {
     $("#limpar").hide();
     $("#limpar").click(() => {
-      $("#f-input_pesquisa").val("");
       this.searchEvent("");
+      $(".ps-4").val("");
       $("#limpar").hide();
   });
  }

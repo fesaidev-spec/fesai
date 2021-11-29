@@ -1,5 +1,4 @@
 import { Component, OnInit } from '@angular/core';
-import { ActivatedRoute, Router } from '@angular/router';
 
 @Component({
   selector: 'app-share',
@@ -8,10 +7,10 @@ import { ActivatedRoute, Router } from '@angular/router';
 })
 export class ShareComponent implements OnInit {
   urlSharing: string | null = null;
-  defaultBucket = "https://fesai-dev-bucket.s3.amazonaws.com/Sinais/";
   nome: string = '';
+  activatedRoute: any;
 
-  constructor(private activatedRoute: ActivatedRoute, private router: Router) { }
+  constructor() { }
 
   ngOnInit(): void {
     this.activatedRoute.queryParams.subscribe(params => {

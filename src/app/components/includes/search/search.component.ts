@@ -1,5 +1,6 @@
 import { Component, EventEmitter, Input, Output } from "@angular/core";
 import { Sinal } from 'src/app/models/sinal';
+declare var $: any;
 
 @Component({
   selector: "app-search",
@@ -22,9 +23,19 @@ export class SearchComponent {
     this.autoCompleteList = this.sinais;
   }
 
+  ngOnInit() {
+    $("#limpar").hide();
+    $("#limpar").click(() => {
+      this.searchEvent("");
+      $(".ps-4").val("");
+      $("#limpar").hide();
+  });
+ }
+
   onFocus(event: any) {
     this.inputEventChange.emit(true);
     this.hideTitle = true;
+    $("#limpar").show();
   }
 
   getSignalsFilters(text: string) {

@@ -1,13 +1,29 @@
 @import "/src/assets/sass/main.scss";
 
-.f-video__url {
-  margin: 2rem 0;
+.f-share {
   video {
     max-width: 560px;
     max-height: 460px;
-    outline: none;
     @include d(s) {
       max-width: 100%;
+    }
+  }
+  .f-share__page {
+    cursor: pointer;
+    .f-page--1 {
+      color: $color-black;
+      &:hover {
+        background: $bg-color-gray;
+        color: $color-white;
+      }
+    }
+    .f-page--hover {
+      &:hover {
+        background: $bg-color-orange;
+      }
+    }
+    .page-item.active .page-link {
+      background: $bg-color-blue;
     }
   }
   button {

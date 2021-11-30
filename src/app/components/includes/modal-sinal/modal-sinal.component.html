@@ -1,22 +1,19 @@
 <section class="f-modal">
   <div class="container">
-
     <div class="row">
-      <div class="modal fade p-0 " id="videoModal" tabindex="-1" role="dialog"
-        aria-labelledby="exampleModalLongTitle" aria-hidden="true">
-        <div class="modal-dialog" role="document">
-
-          <div class="modal-content border-0 bg-transparent justify-content-center">
+      <div class="modal fade p-0" id="videoModal" tabindex="-1" role="dialog" aria-hidden="true">
+        <div class="modal-dialog">
+          <div class="modal-content border-0 bg-transparent justify-content-center p-0">
 
             <!-- CLOSE -->
-            <div class="f-close align-self-center text-end border-0 shadow-none">
+            <div class="f-close text-end">
               <button type="button" class="border-0 bg-transparent shadow-none" data-dismiss="modal" aria-label="Close">
                 <img src="assets/images/close.svg" />
               </button>
             </div>
 
             <!-- TELA DE VIDEO -->
-            <div class="f-video container">
+            <div class="f-video">
               <div class="row justify-content-center align-items-center">
                 <img src="assets/images/play.svg" class="f-play" (click)="onPlay()" *ngIf="this.svgPlay">
 
@@ -24,12 +21,13 @@
                 <video #videoSinal autoplay (click)="onPlay()" (pause)="onPause()">
                   <source *ngIf="videoSource" src="videoSource" type='video/mp4; codecs="avc1.42E01E, mp4a.40.2"'>
                 </video>
-
+                
                 <button class="f-btn__prev justify-content-center f-btn border-0 shadow-none"
                   (click)="urlStream(this.indexGlobal-1)" *ngIf="this.setas" role="button" data-slide="prev"
                   [disabled]="isDisabledPrev">
                   <img src="assets/images/prev.svg">
                 </button>
+
                 <button class="f-btn__next justify-content-center f-btn border-0 shadow-none"
                   (click)="urlStream(this.indexGlobal+1)" *ngIf="this.setas" role="button" data-slide="next"
                   [disabled]="isDisabledNext">
@@ -38,7 +36,7 @@
 
               <!-- INDICADORES -->
               </div>
-              <ol class="f-ind justify-content-center" *ngIf="this.setas">
+              <ol class="f-ind d-flex justify-content-center" *ngIf="this.setas">
                 <span *ngFor="let video of videos; let i = index">
                   <li data-target="#indicador" (click)="urlStream(i)"
                     [ngStyle]="{'background': this.indexGlobal === i ? '#0060AC' : '#FFFFFF'}"></li>
@@ -47,7 +45,7 @@
             </div>
 
             <!-- COMPARTILHAR O LINK DE VÍDEO -->
-            <article class="f-share__copy navbar border-0 d-flex justify-content-center">
+            <article class="f-share__copy border-0 d-flex justify-content-center p-0">
               <button type="button"
                 class="navbar-toggler shadow-none border-0 btn-lg btn-block shadow-none"
                 (click)="copyUrl(this.share)" [ngClass]="{'white': toggle, 'green': !toggle}">

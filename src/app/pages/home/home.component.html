@@ -2,7 +2,6 @@
 
 <div class="f-tela">
   <div *ngIf="!isLoading && !isErrorAPI">
-    <app-jumbotron *ngIf="!hideComponent"></app-jumbotron>
     <app-search
       (inputEventChange)="onInputEvent($event)"
       [sinaisData]="sinais"

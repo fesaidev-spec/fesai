@@ -1,60 +1,29 @@
 @import "/src/assets/sass/main.scss";
 
 .f-search {
+  margin-top: 4rem;
   .f-group {
     max-width: 600px;
-    width: 100%;
-    margin: auto;
-    box-shadow: none;
-    z-index: 0;
-    margin-top: 1rem;
-    @include d(s) {
-      max-width: 100%;
-    }
-    img {
-      width: 18px;
-      position: absolute;
-      z-index: 1;
-      margin-top: 25px;
-      color: $color-blue;
-    }
     .f-input {
-      padding-left: 38px;
       font-weight: $font-weight-bold;
-      box-shadow: none;
       background: $color-white;
       border: 2px solid $color-blue;
-      // transition: border 0 linear;
-      z-index: 0;
+      z-index: 1;
       &:hover {
         border: 2px solid $color-blue;
-        z-index: 0;
-        // opacity: 0.75;
+        z-index: 1;
       }
     }
-  }
-  .f-back {
-    margin: 2rem 0;
-    @include d(s) {
-      margin-top: 2em;
+    .f-btn__click {
+      position: absolute;
+      right: 0;
+      .btn {
+        color: $color-blue;
+        font-weight: $font-weight-bold;
+        position: relative;
+        z-index: 2;
+      }
     }
-    cursor: pointer;
-    .f-txt {
-      color: $color-blue;
-      font-weight: $font-weight-bold;
-      position: relative;
-      font-size: 20px;
-      left: 10px;
-    }
-    .f-arrow {
-      width: 17px;
-      margin-top: -4px;
-    }
-  }
-  .f-title{
-    color: $color-blue;
-    font-weight: $font-weight-bold;
-    font-size: 18px;
   }
 }
 

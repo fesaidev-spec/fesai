@@ -1,5 +1,5 @@
 import { Component, ElementRef, Input, OnInit, ViewChild } from '@angular/core';
-import { Router } from '@angular/router';
+import { APIService } from 'src/app/services/API.service';
 
 @Component({
   selector: 'app-modal-sinal',
@@ -7,10 +7,11 @@ import { Router } from '@angular/router';
   styleUrls: ['./modal-sinal.component.scss'],
 })
 export class ModalSinalComponent implements OnInit {
+  id: String | undefined;
   setas: boolean = false;
   indexGlobal: number = 0;
   share: string = '';
-  videos: string[] = [];
+  videos: string = '';
   videoSource: String | undefined;
   status = 'Compartilhar';
   toggle = true;
@@ -20,15 +21,18 @@ export class ModalSinalComponent implements OnInit {
 
   @ViewChild('videoSinal') videoSinal!: ElementRef;
 
-  @Input() set conjUrl(videos: string[]) {
-    if (videos.length) {
-      this.videos = videos;
-      this.setas = this.videos.length > 1 ? true : false;
+  @Input() set conjUrl(id: string) {
+    this.id = btoa(id);
+    this.api.GetSinal(id).then(event => {
+      this.videos = event.videos;
+      this.setas = event.videos.length > 1 ? true : false;
       this.urlStream(0);
-    }
+    }).catch(error => {
+      console.log('Error');
+    })
   }
 
-  constructor(private router: Router) {}
+  constructor(private api: APIService) {}
 
   ngOnInit(): void {}
 
@@ -49,7 +53,7 @@ export class ModalSinalComponent implements OnInit {
     this.videoElement();
     this.videoNext(n);
     this.videoPrev(n);
-    this.shareLink(n);
+    this.share = document.location.host + '/share?sinalario=' + this.id;
   }
 
   videoElement() {
@@ -58,12 +62,6 @@ export class ModalSinalComponent implements OnInit {
     videoElement.muted = true;
     videoElement.currentTime = 0;
     videoElement.play();
-  }
-
-  shareLink(index: number) {
-    const src = this.videos[index];
-    this.share =
-      document.location.host + '/share?sinalario=' + src.split('/')[4];
   }
   
   videoNext(index: number) {
@@ -95,7 +93,4 @@ export class ModalSinalComponent implements OnInit {
     this.videoSinal.nativeElement.pause();
   }
 
-  toHome() {
-    this.router.navigateByUrl('home');
-  }
 }

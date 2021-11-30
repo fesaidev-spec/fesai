@@ -1,5 +1,4 @@
 import { Component, OnInit } from "@angular/core";
-import base64 from "src/app/utils/base64.utils";
 import { APIService } from "src/app/services/API.service";
 import type { Sinal } from "src/app/models/sinal";
 

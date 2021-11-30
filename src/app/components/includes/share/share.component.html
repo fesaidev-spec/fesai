@@ -2,32 +2,34 @@
   <div class="container" *ngIf="this.sinais!==undefined">
     <div class="row">
       <div class="
-          card
-          align-items-center
-          border-0
-          bg-transparent
-          f-video__url
-        ">
-        <video #videoSinal controls autoplay loop>
-          <source src="{{ this.sinais.videos[0] }}" />
-        </video>
-        <nav aria-label="Page navigation example" *ngIf="totalVideos>1">
-          <ul class="pagination">
+      card
+      align-items-center
+      border-0
+      bg-transparent
+      d-flex flex-column align-items-center p-0
+      ">
+      <video #videoSinal controls autoplay loop>
+        <source src="{{ this.sinais.videos[0] }}" />
+      </video>
+      <article class="f-share__page">
+        <nav aria-label="page navigation" *ngIf="totalVideos>1">
+          <ul class="pagination my-3 box-shadow">
             <li class="page-item" [ngClass]="this.numero==0?'disabled':''">
-              <a class="page-link" (click)="videoStream(0)">Anterior</a>
+              <a class="page-link border-0 f-page--1" (click)="videoStream(0)">Anterior</a>
             </li>
             <span *ngFor="let sinal of sinais.videos; let n = index">
-              <li class="page-item" [ngClass]="this.numero==n?'active':''">
-                <a class="page-link" (click)="videoStream(n)">{{n+1}}</a>
+              <li class="page-item f-page" [ngClass]="this.numero==n?'active':''">
+                <a class="page-link border-0 rounded-0 f-page--hover" (click)="videoStream(n)">{{n+1}}</a>
               </li>
             </span>
             <li class="page-item" [ngClass]="(totalVideos-1)==this.numero?'disabled':''">
-              <a class="page-link" (click)="videoStream(totalVideos-1)">Próximo</a>
+              <a class="page-link border-0 f-page--1" (click)="videoStream(totalVideos-1)">Próximo</a>
             </li>
           </ul>
         </nav>
-        <h3>{{this.sinais.name}}</h3>
-        <button (click)="toHome()" type="button" class="btn shadow-none">
+      </article>
+        <h3 class="mb-0 mt-3">{{this.sinais.name}}</h3>
+        <button (click)="toHome()" type="button" class="btn shadow-none mb-5">
           Ver mais sinais
         </button>
       </div>

@@ -11,20 +11,21 @@
       <video #videoSinal controls autoplay loop>
         <source src="{{ this.sinais.videos[0] }}" />
       </video>
-      <article class="f-share__page">
-        <nav aria-label="page navigation" *ngIf="totalVideos>1">
-          <ul class="pagination my-3 box-shadow">
-            <li class="page-item" [ngClass]="this.numero==0?'disabled':''">
-              <a class="page-link border-0 f-page--1" (click)="videoStream(0)">Anterior</a>
-            </li>
+      <article class="f-page my-3">
+        <nav aria-label="page navigation" *ngIf="indexGlobal>1">
+          <ul class="pagination box-shadow">
+
+            <!-- <span *ngFor="let sinal of sinais.videos; let n = index">
+              <li class="page-item mx-1 f-number" [ngClass]="this.numero==n?'active':''">
+                <a class="page-link border-0 d-flex align-items-center" (click)="videoElement(n)">{{n+1}}</a>
+              </li>
+            </span> -->
             <span *ngFor="let sinal of sinais.videos; let n = index">
-              <li class="page-item f-page" [ngClass]="this.numero==n?'active':''">
-                <a class="page-link border-0 rounded-0 f-page--hover" (click)="videoStream(n)">{{n+1}}</a>
+              <li class="page-item mx-1 f-number" (click)="urlStream(n)">
+                <a class="page-link border-0 d-flex align-items-center" (click)="urlStream(n)" 
+                [ngStyle]="{'background': this.indexGlobal === n ? '#0060AC' : '#FFFFFF'}">{{n+1}}</a>
               </li>
             </span>
-            <li class="page-item" [ngClass]="(totalVideos-1)==this.numero?'disabled':''">
-              <a class="page-link border-0 f-page--1" (click)="videoStream(totalVideos-1)">Próximo</a>
-            </li>
           </ul>
         </nav>
       </article>

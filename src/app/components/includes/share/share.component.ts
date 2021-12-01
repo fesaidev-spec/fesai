@@ -5,30 +5,42 @@ import { APIService, GetSinalQuery } from 'src/app/services/API.service';
 @Component({
   selector: 'app-share',
   templateUrl: './share.component.html',
-  styleUrls: ['./share.component.scss']
+  styleUrls: ['./share.component.scss'],
 })
 export class ShareComponent implements OnInit {
   sinais!: GetSinalQuery;
   numero: Number = 0;
-  totalVideos: number = 0;
+  indexGlobal: number = 0;
+  videoSource: String | undefined;
+  videos: string = '';
+
+
 
   @ViewChild('videoSinal') videoSinal!: ElementRef;
 
-  constructor(private activatedRoute: ActivatedRoute, private router: Router, private api: APIService) { }
+  constructor(
+    private activatedRoute: ActivatedRoute,
+    private router: Router,
+    private api: APIService
+  ) {}
 
   ngOnInit(): void {
-    this.activatedRoute.queryParams.subscribe(params => {
-      this.api.GetSinal(atob(params['sinalario'])).then(event => {
-        this.sinais = event;
-        this.totalVideos = event.videos.length;
-      }).catch((error: any) => {
-        console.log(error);
-      })
-    })
+    this.activatedRoute.queryParams.subscribe((params) => {
+      this.api
+        .GetSinal(atob(params['sinalario']))
+        .then((event) => {
+          this.sinais = event;
+          this.indexGlobal = event.videos.length;
+        })
+        .catch((error: any) => {
+          console.log(error);
+        });
+    });
   }
 
-  videoStream(item: number){
+  videoElement(item: number) {
     this.numero = item;
+    console.log('teste', this.numero);
     const videoElement = this.videoSinal.nativeElement;
     videoElement.src = this.sinais.videos[item.valueOf()];
     videoElement.muted = true;
@@ -36,8 +48,13 @@ export class ShareComponent implements OnInit {
     videoElement.play();
   }
 
+  urlStream(n: number) {
+    this.indexGlobal = n;
+    this.videoSource = this.videos[n];
+    this.videoElement(n);
+  }
+
   toHome() {
     this.router.navigateByUrl('home');
   }
-
 }

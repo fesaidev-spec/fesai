@@ -8,22 +8,11 @@
       max-width: 100%;
     }
   }
-  .f-share__page {
+  .f-page {
     cursor: pointer;
-    .f-page--1 {
-      color: $color-black;
-      &:hover {
-        background: $bg-color-gray;
-        color: $color-white;
-      }
-    }
-    .f-page--hover {
-      &:hover {
+    .f-number.active {
         background: $bg-color-orange;
-      }
-    }
-    .page-item.active .page-link {
-      background: $bg-color-blue;
+      
     }
   }
   button {

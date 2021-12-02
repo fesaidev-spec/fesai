@@ -9,6 +9,7 @@ import { APIService } from 'src/app/services/API.service';
 export class ModalSinalComponent implements OnInit {
   id: String | undefined;
   setas: boolean = false;
+  indexIndicator: number = 0;
   indexGlobal: number = 0;
   share: string = '';
   videos: string = '';
@@ -25,16 +26,18 @@ export class ModalSinalComponent implements OnInit {
     this.id = btoa(id);
     this.api.GetSinal(id).then(event => {
       this.videos = event.videos;
-      this.setas = event.videos.length > 1 ? true : false;
-      this.urlStream(0);
+      this.indexGlobal = event.videos.length;
+      console.log("indexGlobal", this.indexGlobal);
+      // this.setas = event.videos.length > 1 ? true : false;
+      this.videoElement(0);
     }).catch(error => {
-      console.log('Error');
+      console.log(error);
     })
   }
 
-  constructor(private api: APIService) {}
+  constructor(private api: APIService) { }
 
-  ngOnInit(): void {}
+  ngOnInit(): void { }
 
   copyUrl(url: string) {
     this.status = 'Link copiado';
@@ -45,34 +48,29 @@ export class ModalSinalComponent implements OnInit {
       this.status = 'Compartilhar';
     }, 2500);
   }
-
-  urlStream(n: number) {
-    this.indexGlobal = n;
-    this.videoSource = this.videos[n];
+  
+  videoElement(item: number) {
+    this.videoSource = this.videos[item];
     this.svgPlay = false;
-    this.videoElement();
-    this.videoNext(n);
-    this.videoPrev(n);
-    this.share = document.location.host + '/share?sinalario=' + this.id;
-  }
-
-  videoElement() {
+    this.indexIndicator = item;
+    console.log("modal no videoElement", this.indexIndicator);
     const videoElement = this.videoSinal.nativeElement;
     videoElement.src = this.videoSource;
     videoElement.muted = true;
     videoElement.currentTime = 0;
     videoElement.play();
-  }
-  
-  videoNext(index: number) {
-    !this.videos[index + 1]
-      ? (this.isDisabledNext = true)
-      : (this.isDisabledNext = false);
+    this.share = document.location.host + '/share?sinalario=' + this.id;
   }
 
-  videoPrev(index: number) {
-    index <= 0 ? (this.isDisabledPrev = true) : (this.isDisabledPrev = false);
-  }
+  // videoNext(index: number) {
+  //   !this.videos[index + 1]
+  //     ? (this.isDisabledNext = true)
+  //     : (this.isDisabledNext = false);
+  // }
+
+  // videoPrev(index: number) {
+  //   this.indexIndicator === this.indexGlobal-1 ? true : false
+  // }
 
   onPlay() {
     this.svgPlay = false;

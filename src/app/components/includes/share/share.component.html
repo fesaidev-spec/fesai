@@ -21,12 +21,12 @@
           </video>
 
           <button class="f-btn__prev justify-content-center f-btn border-0 shadow-none"
-            (click)="videoElement(this.indexIndicator-1)" *ngIf="indexGlobal > 1" role="button" data-slide="prev">
+            (click)="videoElement(this.indexIndicator-1)" *ngIf="indexGlobal > 1" [disabled]="this.indexIndicator === 0 ? true : false" role="button" data-slide="prev">
             <img src="assets/images/prev.svg">
           </button>
 
           <button class="f-btn__next justify-content-center f-btn border-0 shadow-none"
-            (click)="videoElement(this.indexIndicator+1)" *ngIf="indexGlobal > 1" role="button" data-slide="next">
+            (click)="videoElement(this.indexIndicator+1)" *ngIf="indexGlobal > 1" [disabled]="this.indexIndicator === this.indexGlobal-1 ? true : false" role="button" data-slide="next">
             <img src="assets/images/next.svg">
           </button>
 

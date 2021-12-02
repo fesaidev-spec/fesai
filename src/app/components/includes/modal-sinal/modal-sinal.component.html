@@ -22,24 +22,26 @@
                   <source *ngIf="videoSource" src="videoSource" type='video/mp4; codecs="avc1.42E01E, mp4a.40.2"'>
                 </video>
                 
+                <!-- PREV -->
                 <button class="f-btn__prev justify-content-center f-btn border-0 shadow-none"
-                  (click)="urlStream(this.indexGlobal-1)" *ngIf="this.setas" role="button" data-slide="prev"
-                  [disabled]="isDisabledPrev">
+                  (click)="videoElement(this.indexIndicator-1)" *ngIf="this.indexGlobal > 1" role="button" data-slide="prev"
+                  [disabled]="this.indexIndicator === 0 ? true : false">
                   <img src="assets/images/prev.svg">
                 </button>
 
+                <!-- NEXT -->
                 <button class="f-btn__next justify-content-center f-btn border-0 shadow-none"
-                  (click)="urlStream(this.indexGlobal+1)" *ngIf="this.setas" role="button" data-slide="next"
-                  [disabled]="isDisabledNext">
+                  (click)="videoElement(this.indexIndicator+1)" *ngIf="this.indexGlobal > 1" role="button" data-slide="next"
+                  [disabled]="this.indexIndicator === this.indexGlobal-1 ? true : false">
                   <img src="assets/images/next.svg">
                 </button>
 
               <!-- INDICADORES -->
               </div>
-              <ol class="f-ind d-flex justify-content-center" *ngIf="this.setas">
+              <ol class="f-ind d-flex justify-content-center" *ngIf="this.indexGlobal > 1">
                 <span *ngFor="let video of videos; let i = index">
-                  <li data-target="#indicador" (click)="urlStream(i)"
-                    [ngStyle]="{'background': this.indexGlobal === i ? '#0060AC' : '#FFFFFF'}"></li>
+                  <li data-target="#indicador" (click)="videoElement(i)"
+                    [ngStyle]="{'background': this.indexIndicator === i ? '#0060AC' : '#FFFFFF'}"></li>
                 </span>
               </ol>
             </div>

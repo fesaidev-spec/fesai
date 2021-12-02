@@ -44,12 +44,7 @@ export class ShareComponent implements OnInit {
     videoElement.muted = true;
     videoElement.currentTime = 0;
     videoElement.play();
-  }
-
-  urlStream(n: number) {
-    this.indexGlobal = n;
-    this.videoSource = this.videos[n];
-    this.videoElement(n);
+    this.videoSource = this.videos[item];
   }
 
   toHome() {

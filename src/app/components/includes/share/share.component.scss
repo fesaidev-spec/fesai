@@ -29,6 +29,33 @@
         }
       }
     }
+    .f-btn__prev {
+      //@extend .f-btn;
+      left: -14%;
+      padding-left: 8px;
+      &:active {
+        background: $color-blue;
+      }
+      @include d(s) {
+        left: 0;
+      }
+      @include d(t) {
+        left: -14%;
+      }
+    }
+    .f-btn__next {
+      //@extend .f-btn;
+      right: -14%;
+      &:active {
+        background: $color-blue;
+      }
+      @include d(s) {
+        right: 0;
+      }
+      @include d(t) {
+        right: -14%;
+      }
+    }
   }
   button {
     @include f-button;

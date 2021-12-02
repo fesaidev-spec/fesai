@@ -9,10 +9,11 @@ import { APIService, GetSinalQuery } from 'src/app/services/API.service';
 })
 export class ShareComponent implements OnInit {
   sinais!: GetSinalQuery;
-  indexIndicator: Number = 0;
+  indexIndicator: number = 0;
   indexGlobal: number = 0;
   videoSource: String | undefined;
   videos: string = '';
+  svgPlay = false;
 
   @ViewChild('videoSinal') videoSinal!: ElementRef;
 
@@ -53,5 +54,16 @@ export class ShareComponent implements OnInit {
 
   toHome() {
     this.router.navigateByUrl('home');
+  }
+
+  onPlay() {
+    this.svgPlay = false;
+    this.videoSinal.nativeElement.paused
+      ? this.videoSinal.nativeElement.play()
+      : this.videoSinal.nativeElement.pause();
+  }
+
+  onPause() {
+    this.svgPlay = true;
   }
 }

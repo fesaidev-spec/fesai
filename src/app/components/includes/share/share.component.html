@@ -8,27 +8,41 @@
       bg-transparent
       d-flex flex-column align-items-center p-0
       ">
-      <video #videoSinal controls autoplay loop>
-        <source src="{{ this.sinais.videos[0] }}" />
-      </video>
-      <article class="f-page my-3">
-        <nav aria-label="page navigation" *ngIf="indexGlobal>1">
-          <ul class="pagination box-shadow">
+        <video #videoSinal controls autoplay loop>
+          <source src="{{ this.sinais.videos[0] }}" />
+        </video>
 
-            <!-- <span *ngFor="let sinal of sinais.videos; let n = index">
-              <li class="page-item mx-1 f-number" [ngClass]="this.numero==n?'active':''">
-                <a class="page-link border-0 d-flex align-items-center" (click)="videoElement(n)">{{n+1}}</a>
-              </li>
-            </span> -->
-            <span *ngFor="let sinal of sinais.videos; let n = index">
-              <li class="page-item mx-1 f-number" (click)="urlStream(n)">
-                <a class="page-link border-0 d-flex align-items-center" (click)="urlStream(n)" 
-                [ngStyle]="{'background': this.indexGlobal === n ? '#0060AC' : '#FFFFFF'}">{{n+1}}</a>
-              </li>
+        <article class="f-page my-3" *ngIf="indexGlobal > 1">
+
+          <img src="assets/images/play.svg" class="f-play" (click)="onPlay()" *ngIf="this.svgPlay">
+
+          <img src="assets/images/loading.svg" class="load" />
+          <video #videoSinal autoplay (click)="onPlay()" (pause)="onPause()">
+            <source *ngIf="videoSource" src="videoSource" type='video/mp4; codecs="avc1.42E01E, mp4a.40.2"'>
+          </video>
+
+          <button class="f-btn__prev justify-content-center f-btn border-0 shadow-none"
+            (click)="urlStream(this.indexGlobal-1)" *ngIf="this.setas" role="button" data-slide="prev"
+            [disabled]="isDisabledPrev">
+            <img src="assets/images/prev.svg">
+          </button>
+
+          <button class="f-btn__next justify-content-center f-btn border-0 shadow-none"
+            (click)="urlStream(this.indexGlobal+1)" *ngIf="this.setas" role="button" data-slide="next"
+            [disabled]="isDisabledNext">
+            <img src="assets/images/next.svg">
+          </button>
+
+          <!-- Indicadores -->
+          <ol class="f-ind d-flex justify-content-center">
+            <span *ngFor="let video of sinais.videos; let i = index">
+              <li (click)="videoElement(i)"
+                [ngStyle]="{'background': this.indexIndicator === i ? '#0060AC' : '#FFFFFF'}"></li>
             </span>
-          </ul>
-        </nav>
-      </article>
+          </ol>
+        </article>
+
+        <!-- Nome de Sinal -->
         <h3 class="mb-0 mt-3">{{this.sinais.name}}</h3>
         <button (click)="toHome()" type="button" class="btn shadow-none mb-5">
           Ver mais sinais

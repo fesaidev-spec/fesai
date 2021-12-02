@@ -9,12 +9,10 @@ import { APIService, GetSinalQuery } from 'src/app/services/API.service';
 })
 export class ShareComponent implements OnInit {
   sinais!: GetSinalQuery;
-  numero: Number = 0;
+  indexIndicator: Number = 0;
   indexGlobal: number = 0;
   videoSource: String | undefined;
   videos: string = '';
-
-
 
   @ViewChild('videoSinal') videoSinal!: ElementRef;
 
@@ -39,8 +37,7 @@ export class ShareComponent implements OnInit {
   }
 
   videoElement(item: number) {
-    this.numero = item;
-    console.log('teste', this.numero);
+    this.indexIndicator = item;
     const videoElement = this.videoSinal.nativeElement;
     videoElement.src = this.sinais.videos[item.valueOf()];
     videoElement.muted = true;

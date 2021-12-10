@@ -4,7 +4,6 @@ import { Error404Component } from './components/includes/error404/error404.compo
 import { FesaiComponent } from './pages/fesai/fesai.component';
 import { ModalSinalComponent } from './components/includes/modal-sinal/modal-sinal.component';
 import { HomeComponent } from './pages/home/home.component';
-import { ShareComponent } from './components/includes/share/share.component';
 import { Error401Component } from './components/includes/error401/error401.component';
 
 const routes: Routes = [
@@ -12,7 +11,6 @@ const routes: Routes = [
   { path: 'home', component: HomeComponent },
   { path: 'sobre', component: FesaiComponent },
   { path: 'contato', component: FesaiComponent },
-  { path: 'share', component: ShareComponent },
   { path: 'modal/:id', component: ModalSinalComponent, pathMatch: 'full' },
   { path: '**', component: Error404Component },
   { path: 'error401', component: Error401Component }

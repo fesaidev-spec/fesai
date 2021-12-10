@@ -54,12 +54,10 @@ p {
 .f-fesai, 
 .f-contact,
 .f-error404,
-.f-error401,
-.f-share {
+.f-error401 {
   margin: 2rem 0;
 }
 
-.f-share,
 .f-fesai,
 .f-contact {
   @include d(s) {

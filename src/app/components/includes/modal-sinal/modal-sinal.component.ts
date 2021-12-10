@@ -1,5 +1,7 @@
 import { Component, ElementRef, Input, OnInit, ViewChild } from '@angular/core';
+import { ActivatedRoute } from '@angular/router';
 import { APIService } from 'src/app/services/API.service';
+declare var $: any;
 
 @Component({
   selector: 'app-modal-sinal',
@@ -7,8 +9,10 @@ import { APIService } from 'src/app/services/API.service';
   styleUrls: ['./modal-sinal.component.scss'],
 })
 export class ModalSinalComponent implements OnInit {
+  nome: String | undefined;
   id: String | undefined;
   setas: boolean = false;
+  indexIndicator: number = 0;
   indexGlobal: number = 0;
   share: string = '';
   videos: string = '';
@@ -22,19 +26,34 @@ export class ModalSinalComponent implements OnInit {
   @ViewChild('videoSinal') videoSinal!: ElementRef;
 
   @Input() set conjUrl(id: string) {
-    this.id = btoa(id);
-    this.api.GetSinal(id).then(event => {
-      this.videos = event.videos;
-      this.setas = event.videos.length > 1 ? true : false;
-      this.urlStream(0);
-    }).catch(error => {
-      console.log('Error');
-    })
+    if(id){
+      this.id = btoa(id);
+      this.buscaIdApi(id);
+    }
   }
 
-  constructor(private api: APIService) {}
+  constructor(
+    private api: APIService,
+    private activatedRoute: ActivatedRoute
+  ) { }
 
-  ngOnInit(): void {}
+  ngOnInit(): void {
+    this.activatedRoute.queryParams.subscribe((params) => {
+      if(params['sinalario']){
+        this.buscaIdApi(atob(params['sinalario']));
+        $("#buttonVModal").trigger('click');
+      }
+    });
+  }
+
+  buscaIdApi(id: string){
+    this.api.GetSinal(id).then(event => {
+      this.nome = event.name;
+      this.videos = event.videos;
+      this.indexGlobal = event.videos.length;
+      this.videoElement(0);
+    });
+  }
 
   copyUrl(url: string) {
     this.status = 'Link copiado';
@@ -46,32 +65,16 @@ export class ModalSinalComponent implements OnInit {
     }, 2500);
   }
 
-  urlStream(n: number) {
-    this.indexGlobal = n;
-    this.videoSource = this.videos[n];
+  videoElement(item: number) {
+    this.videoSource = this.videos[item];
     this.svgPlay = false;
-    this.videoElement();
-    this.videoNext(n);
-    this.videoPrev(n);
-    this.share = document.location.host + '/share?sinalario=' + this.id;
-  }
-
-  videoElement() {
+    this.indexIndicator = item;
     const videoElement = this.videoSinal.nativeElement;
     videoElement.src = this.videoSource;
     videoElement.muted = true;
     videoElement.currentTime = 0;
     videoElement.play();
-  }
-  
-  videoNext(index: number) {
-    !this.videos[index + 1]
-      ? (this.isDisabledNext = true)
-      : (this.isDisabledNext = false);
-  }
-
-  videoPrev(index: number) {
-    index <= 0 ? (this.isDisabledPrev = true) : (this.isDisabledPrev = false);
+    this.share = document.location.host + '/home?sinalario=' + this.id;
   }
 
   onPlay() {

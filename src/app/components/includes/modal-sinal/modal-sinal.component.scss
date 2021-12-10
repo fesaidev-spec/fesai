@@ -1,16 +1,10 @@
 @import "/src/assets/sass/main.scss";
 .f-modal {
   .modal-dialog {
-    padding: 0;
     .modal-content {
       max-width: 380px;
       margin: auto;
-      padding: 0;
       .f-close {
-        button {
-          padding: 10px 0;
-          outline: none;
-        }
         img {
           color: $color-white;
           width: 24px;
@@ -18,9 +12,7 @@
         }
       }
       .f-video {
-        height: 100%;
         background: $bg-color-black;
-        padding: 0;
         .f-play {
           width: 25%;
           margin: auto;
@@ -69,10 +61,11 @@
       }
       .f-ind {
         list-style-type: none;
-        width: 90%;
-        height: 0;
-        position: relative;
-        margin-top: -16px;
+        width: 100%;
+        padding: 0;
+        margin: 0;
+        position: absolute;
+        bottom: 5rem;
         li {
           width: 10px;
           height: 10px;
@@ -82,6 +75,9 @@
             background: $bg-color-blue;
           }
         }
+      }
+      .f-sign {
+        background: $bg-color-orange;
       }
       .f-share__copy {
         @include f-large();

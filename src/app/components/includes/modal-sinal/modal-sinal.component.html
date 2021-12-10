@@ -4,57 +4,58 @@
       <div class="modal fade p-0" id="videoModal" tabindex="-1" role="dialog" aria-hidden="true">
         <div class="modal-dialog">
           <div class="modal-content border-0 bg-transparent justify-content-center p-0">
-
+            
             <!-- CLOSE -->
-            <div class="f-close text-end">
+            <article class="f-close py-2 text-end">
               <button type="button" class="border-0 bg-transparent shadow-none" data-dismiss="modal" aria-label="Close">
-                <img src="assets/images/close.svg" />
+                <img src="assets/images/close.svg"/>
               </button>
-            </div>
+            </article>
 
             <!-- TELA DE VIDEO -->
-            <div class="f-video">
+            <article class="f-video">
               <div class="row justify-content-center align-items-center">
-                <img src="assets/images/play.svg" class="f-play" (click)="onPlay()" *ngIf="this.svgPlay">
-
-                <img src="assets/images/loading.svg" class="load" />
-                <video #videoSinal autoplay (click)="onPlay()" (pause)="onPause()">
-                  <source *ngIf="videoSource" src="videoSource" type='video/mp4; codecs="avc1.42E01E, mp4a.40.2"'>
+                <img src="assets/images/play.svg" class="f-play" (click)="onPlay()" *ngIf="this.svgPlay"/>
+                <img src="assets/images/loading.svg" class="load"/>
+                <video class="m-0" #videoSinal autoplay (click)="onPlay()" (pause)="onPause()">
+                  <source *ngIf="videoSource" src="videoSource" type='video/mp4; codecs="avc1.42E01E, mp4a.40.2"'/>
                 </video>
-                
+
                 <!-- PREV -->
-                <button class="f-btn__prev justify-content-center f-btn border-0 shadow-none"
-                  (click)="videoElement(this.indexIndicator-1)" *ngIf="this.indexGlobal > 1" role="button" data-slide="prev"
-                  [disabled]="this.indexIndicator === 0 ? true : false">
-                  <img src="assets/images/prev.svg">
+                <button class=" f-btn__prev justify-content-center f-btn border-0 shadow-none"
+                  (click)="videoElement(this.indexIndicator - 1)" *ngIf="this.indexGlobal > 1" role="button"
+                  data-slide="prev" [disabled]="this.indexIndicator === 0 ? true : false">
+                  <img src="assets/images/prev.svg" />
                 </button>
 
                 <!-- NEXT -->
-                <button class="f-btn__next justify-content-center f-btn border-0 shadow-none"
-                  (click)="videoElement(this.indexIndicator+1)" *ngIf="this.indexGlobal > 1" role="button" data-slide="next"
-                  [disabled]="this.indexIndicator === this.indexGlobal-1 ? true : false">
-                  <img src="assets/images/next.svg">
+                <button class="f-btn__next justify-content-center f-btn border-0 shadow-none" (click)="videoElement(this.indexIndicator + 1)"
+                  *ngIf="this.indexGlobal > 1" role="button" data-slide="next" [disabled]="this.indexIndicator === this.indexGlobal - 1 ? true : false">
+                  <img src="assets/images/next.svg" />
                 </button>
 
-              <!-- INDICADORES -->
+                <!-- INDICADORES -->
               </div>
+              
               <ol class="f-ind d-flex justify-content-center" *ngIf="this.indexGlobal > 1">
                 <span *ngFor="let video of videos; let i = index">
-                  <li data-target="#indicador" (click)="videoElement(i)"
-                    [ngStyle]="{'background': this.indexIndicator === i ? '#0060AC' : '#FFFFFF'}"></li>
+                  <li data-target="#indicador" (click)="videoElement(i)" 
+                    [ngStyle]="{ background: this.indexIndicator === i ? '#0060AC' : '#FFFFFF' }">
+                  </li>
                 </span>
               </ol>
-            </div>
+            </article>
+
+            <!-- SINALÁRIO -->
+            <article class="f-sign d-flex justify-content-center py-1">
+              <h4 class="m-0">{{ this.nome }}</h4>
+            </article>
 
             <!-- COMPARTILHAR O LINK DE VÍDEO -->
-            <article class="f-share__copy border-0 d-flex justify-content-center p-0" style="background-color: #f8ba17;">
-              <h3>{{ this.nome }}</h3>
-            </article>
-            <article class="f-share__copy border-0 d-flex justify-content-center p-0">
-              <button type="button"
-                class="navbar-toggler shadow-none border-0 btn-lg btn-block shadow-none"
-                (click)="copyUrl(this.share)" [ngClass]="{'white': toggle, 'green': !toggle}">
-                <img src="assets/images/share.svg"><span class="share">{{ status }}</span>
+            <article class="f-share__copy border-0 d-flex justify-content-center p-0" >
+              <button type="button" class="navbar-toggler shadow-none border-0 btn-lg btn-block shadow-none"
+                (click)="copyUrl(this.share)" [ngClass]="{ white: toggle, green: !toggle }">
+                <img src="assets/images/share.svg" /><span class="share">{{status}}</span>
               </button>
             </article>
           </div>

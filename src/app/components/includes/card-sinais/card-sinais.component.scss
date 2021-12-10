@@ -25,6 +25,9 @@
       @include d(m) {
         min-width: 330px;
       }
+      button{
+        display: none;
+      }
       cursor: pointer;
       .f-image {
         padding: 0;

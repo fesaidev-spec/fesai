@@ -65,7 +65,7 @@
         padding: 0;
         margin: 0;
         position: absolute;
-        bottom: 5rem;
+        bottom: 3rem;
         li {
           width: 10px;
           height: 10px;
@@ -78,6 +78,10 @@
       }
       .f-sign {
         background: $bg-color-orange;
+        height: 45px;
+        h4 {
+          font-size: 24px;
+        }
       }
       .f-share__copy {
         @include f-large();

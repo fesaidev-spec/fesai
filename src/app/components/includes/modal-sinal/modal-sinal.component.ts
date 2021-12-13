@@ -28,7 +28,7 @@ export class ModalSinalComponent implements OnInit {
   @Input() set conjUrl(id: string) {
     if(id){
       this.id = btoa(id);
-      this.buscaIdApi(id);
+      this.buscaIdApi(id, false);
     }
   }
 
@@ -41,22 +41,24 @@ export class ModalSinalComponent implements OnInit {
   ngOnInit(): void {
     this.activatedRoute.queryParams.subscribe((params) => {
       if(params['sinalario']){
-        this.buscaIdApi(atob(params['sinalario']));
-        $("#buttonVModal").trigger('click');
+        try{
+          this.buscaIdApi(atob(params['sinalario']), true);
+        }catch(e){
+          this.router.navigateByUrl('404');
+        }
       }
     });
   }
 
-  buscaIdApi(id: string){
+  buscaIdApi(id: string, params: Boolean){
     this.api.GetSinal(id).then(event => {
-      if (event) {
-        this.nome = event.name;
-        this.videos = event.videos;
-        this.indexGlobal = event.videos.length;
-        this.videoElement(0);
-      } else {
-        this.router.navigateByUrl('404')
-      }
+      if(params && event) $("#buttonVModal").trigger('click');
+      this.nome = event.name;
+      this.videos = event.videos;
+      this.indexGlobal = event.videos.length;
+      this.videoElement(0);
+    }).catch(e => {
+      this.router.navigateByUrl('404');
     });
   }
 

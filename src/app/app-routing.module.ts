@@ -12,8 +12,9 @@ const routes: Routes = [
   { path: 'sobre', component: FesaiComponent },
   { path: 'contato', component: FesaiComponent },
   { path: 'modal/:id', component: ModalSinalComponent, pathMatch: 'full' },
-  { path: '**', component: Error404Component },
-  { path: 'error401', component: Error401Component }
+  { path: '404', component: Error404Component },
+  { path: 'error401', component: Error401Component },
+  { path: '**', redirectTo: '/404'}
 ];
 
 @NgModule({

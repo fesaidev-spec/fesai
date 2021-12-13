@@ -1,5 +1,5 @@
 import { Component, ElementRef, Input, OnInit, ViewChild } from '@angular/core';
-import { ActivatedRoute } from '@angular/router';
+import { ActivatedRoute, Router } from '@angular/router';
 import { APIService } from 'src/app/services/API.service';
 declare var $: any;
 
@@ -34,7 +34,8 @@ export class ModalSinalComponent implements OnInit {
 
   constructor(
     private api: APIService,
-    private activatedRoute: ActivatedRoute
+    private activatedRoute: ActivatedRoute,
+    private router: Router
   ) { }
 
   ngOnInit(): void {
@@ -48,10 +49,14 @@ export class ModalSinalComponent implements OnInit {
 
   buscaIdApi(id: string){
     this.api.GetSinal(id).then(event => {
-      this.nome = event.name;
-      this.videos = event.videos;
-      this.indexGlobal = event.videos.length;
-      this.videoElement(0);
+      if (event) {
+        this.nome = event.name;
+        this.videos = event.videos;
+        this.indexGlobal = event.videos.length;
+        this.videoElement(0);
+      } else {
+        this.router.navigateByUrl('404')
+      }
     });
   }
 

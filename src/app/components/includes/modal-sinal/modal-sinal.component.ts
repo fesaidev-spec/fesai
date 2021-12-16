@@ -1,5 +1,5 @@
 import { Component, ElementRef, Input, OnInit, ViewChild } from '@angular/core';
-import { ActivatedRoute } from '@angular/router';
+import { ActivatedRoute, Router } from '@angular/router';
 import { APIService } from 'src/app/services/API.service';
 declare var $: any;
 
@@ -28,30 +28,37 @@ export class ModalSinalComponent implements OnInit {
   @Input() set conjUrl(id: string) {
     if(id){
       this.id = btoa(id);
-      this.buscaIdApi(id);
+      this.buscaIdApi(id, false);
     }
   }
 
   constructor(
     private api: APIService,
-    private activatedRoute: ActivatedRoute
+    private activatedRoute: ActivatedRoute,
+    private router: Router
   ) { }
 
   ngOnInit(): void {
     this.activatedRoute.queryParams.subscribe((params) => {
       if(params['sinalario']){
-        this.buscaIdApi(atob(params['sinalario']));
-        $("#buttonVModal").trigger('click');
+        try{
+          this.buscaIdApi(atob(params['sinalario']), true);
+        }catch(e){
+          this.router.navigateByUrl('404');
+        }
       }
     });
   }
 
-  buscaIdApi(id: string){
+  buscaIdApi(id: string, params: Boolean){
     this.api.GetSinal(id).then(event => {
+      if(params && event) $("#buttonVModal").trigger('click');
       this.nome = event.name;
       this.videos = event.videos;
       this.indexGlobal = event.videos.length;
       this.videoElement(0);
+    }).catch(e => {
+      this.router.navigateByUrl('404');
     });
   }
 

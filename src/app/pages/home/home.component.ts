@@ -21,7 +21,7 @@ export class HomeComponent implements OnInit {
 
   private getListSinals(): void {
     this.isLoading = true;
-    this.api.ListSinals(undefined,200,undefined).then(event => {
+    this.api.ListSinals(undefined, 200, undefined).then(event => {
       this.sinais = event.items
     }).catch(error => {
       this.isErrorAPI = error

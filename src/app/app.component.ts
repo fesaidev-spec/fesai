@@ -10,6 +10,6 @@ export class AppComponent implements OnInit {
   constructor() {}
 
   ngOnInit(): void {
-    window.location.href = 'https://fesai.herokuapp.com/';
+    //window.location.href = 'https://fesai.herokuapp.com/';
   }
 }

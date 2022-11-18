@@ -23,6 +23,10 @@ import { SpinnerComponent } from './components/includes/spinner/spinner.componen
 import { Error404Component } from './components/includes/error404/error404.component';
 import { Error401Component } from './components/includes/error401/error401.component';
 
+// Services
+import { PagerService } from './services/pager-services';
+import { SanitizedPipe } from './pipes/sanitized.pipe';
+
 @NgModule({
   declarations: [
     AppComponent,
@@ -38,7 +42,8 @@ import { Error401Component } from './components/includes/error401/error401.compo
     SpinnerComponent,
     FesaiComponent,
     HeaderComponent,
-    Error401Component
+    Error401Component,
+    SanitizedPipe
   ],
   imports: [
     BrowserModule,
@@ -47,7 +52,9 @@ import { Error401Component } from './components/includes/error401/error401.compo
     HttpClientModule,
     FormsModule
   ],
-  providers: [],
+  providers: [
+    PagerService
+  ],
   bootstrap: [AppComponent]
 })
 export class AppModule { }

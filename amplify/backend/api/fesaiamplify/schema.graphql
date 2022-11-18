@@ -1,6 +1,7 @@
-type Sinal @model {
+type Sinal @model @auth(rules: [{allow: public}]) {
   id: ID!
   name: String!
   videos: [String!]
   avatar: String!
 }
+ 

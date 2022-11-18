@@ -1,25 +1,44 @@
 <section class="f-card">
   <div class="container">
     <div class="row justify-content-between">
-      <div class="col-auto f-columns py-3" *ngFor="let sinal of sinais">
+      <div class="col-auto f-columns py-3" *ngFor="let sinal of pagedItems">
         <div class="f-sinais">
           <button type="button" class="btn btn-primary" data-toggle="modal" data-target="#videoModal" id="buttonVModal"></button>
-          <a
-            data-toggle="modal"
-            data-target="#videoModal"
-            (click)="videoStream(sinal.id)"
-          >
-            <div class="row d-flex m-0">
-              <div class="col f-image">
-                <img alt="{{ sinal.avatar }}" [src]="sinal.avatar" />
-              </div>
-              <div class="col align-self-center f-content">
-                <span class="f-title">Sinal</span>
-                <span class="f-subtitle">{{ sinal.name }}</span>
+          <a data-toggle="modal" data-target="#videoModal" (click)="videoStream(sinal.id)">
+            <div class="f-sinais">
+              <div class="row d-flex m-0">
+                <div class="col f-image">
+                  <img alt="{{ sinal.avatar }}" [src]="sinal.avatar" />
+                </div>
+                <div class="col align-self-center f-content">
+                  <span class="f-title">Sinal</span>
+                  <span class="f-subtitle">{{ sinal.name }}</span>
+                </div>
               </div>
             </div>
           </a>
         </div>
+      </div>
+      <div class="row">
+          <nav>
+              <ul class="pagination justify-content-center" *ngIf="pager.pages && pager.pages.length">
+                  <li class="page-item disabled" [ngClass]="{disabled:pager.currentPage === 1}">
+                      <a class="page-link" role="button" (click)="setPage(1)" aria-disabled="true"><<</a>
+                  </li>
+                  <li class="page-item disabled" [ngClass]="{disabled:pager.currentPage === 1}">
+                      <a class="page-link" role="button" (click)="setPage(pager.currentPage-1)" aria-disabled="true"><</a>
+                  </li>
+                  <li class="page-item" *ngFor="let page of pager.pages" [ngClass]="{active:pager.currentPage === page}">
+                      <a class="page-link" role="button" (click)="setPage(page)">{{page}}</a>
+                  </li>
+                  <li class="page-item" [ngClass]="{disabled:pager.currentPage === pager.totalPages}">
+                      <div class="page-link" role="button" (click)="setPage(pager.currentPage + 1)">></div>
+                  </li>
+                  <li class="page-item" [ngClass]="{disabled:pager.currentPage === pager.totalPages}">
+                      <div class="page-link" role="button" (click)="setPage(pager.totalPages)">>></div>
+                  </li>
+              </ul>
+          </nav>
       </div>
     </div>
   </div>

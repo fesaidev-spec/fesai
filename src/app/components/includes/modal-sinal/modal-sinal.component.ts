@@ -23,12 +23,16 @@ export class ModalSinalComponent implements OnInit {
   isDisabledPrev = false;
   isDisabledNext = false;
 
-  @ViewChild('videoSinal') videoSinal!: ElementRef;
+  @ViewChild('videoSinal', {static: true}) videoSinal!: ElementRef;
 
   @Input() set conjUrl(id: string) {
     if(id){
-      this.id = btoa(id);
-      this.buscaIdApi(id, false);
+      try{
+        this.id = btoa(id);
+        this.buscaIdApi(id, false);
+      }catch(e){
+        this.router.navigateByUrl('404');
+      }
     }
   }
 
@@ -57,9 +61,8 @@ export class ModalSinalComponent implements OnInit {
       this.videos = event.videos;
       this.indexGlobal = event.videos.length;
       this.videoElement(0);
-    }).catch(e => {
-      this.router.navigateByUrl('404');
-    });
+      }
+    );
   }
 
   copyUrl(url: string) {
@@ -81,7 +84,7 @@ export class ModalSinalComponent implements OnInit {
     videoElement.muted = true;
     videoElement.currentTime = 0;
     videoElement.play();
-    this.share = document.location.host + '/home?sinalario=' + this.id;
+    this.share = document.location.host + '?sinalario=' + this.id;
   }
 
   onPlay() {

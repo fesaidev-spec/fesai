@@ -1,15 +1,20 @@
 {
   "dev": {
     "awscloudformation": {
-      "AuthRoleName": "amplify-amplifyapp-dev-200036-authRole",
-      "UnauthRoleArn": "arn:aws:iam::345672128516:role/amplify-amplifyapp-dev-200036-unauthRole",
-      "AuthRoleArn": "arn:aws:iam::345672128516:role/amplify-amplifyapp-dev-200036-authRole",
+      "AuthRoleName": "amplify-fesaiamplify-dev-215225-authRole",
+      "UnauthRoleArn": "arn:aws:iam::307386892165:role/amplify-fesaiamplify-dev-215225-unauthRole",
+      "AuthRoleArn": "arn:aws:iam::307386892165:role/amplify-fesaiamplify-dev-215225-authRole",
       "Region": "us-east-1",
-      "DeploymentBucketName": "amplify-amplifyapp-dev-200036-deployment",
-      "UnauthRoleName": "amplify-amplifyapp-dev-200036-unauthRole",
-      "StackName": "amplify-amplifyapp-dev-200036",
-      "StackId": "arn:aws:cloudformation:us-east-1:345672128516:stack/amplify-amplifyapp-dev-200036/9de13f90-f965-11eb-81cc-0efae2996d3d",
-      "AmplifyAppId": "d38l60voebz7tc"
+      "DeploymentBucketName": "amplify-fesaiamplify-dev-215225-deployment",
+      "UnauthRoleName": "amplify-fesaiamplify-dev-215225-unauthRole",
+      "StackName": "amplify-fesaiamplify-dev-215225",
+      "StackId": "arn:aws:cloudformation:us-east-1:307386892165:stack/amplify-fesaiamplify-dev-215225/a25fe6c0-50da-11ed-87cb-0a5d1c5db2e9",
+      "AmplifyAppId": "d13hhcfs1ijzf6"
+    },
+    "categories": {
+      "auth": {
+        "fesaiamplify57d419dc": {}
+      }
     }
   }
 }

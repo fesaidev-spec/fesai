@@ -20,6 +20,7 @@ export class HomeComponent implements OnInit {
   }
 
   private getListSinals(): void {
+    console.log("Sinais API");
     this.isLoading = true;
     this.api.ListSinals(undefined, 200, undefined).then(event => {
       this.sinais = event.items

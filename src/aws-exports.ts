@@ -3,10 +3,12 @@
 
 const awsmobile = {
     "aws_project_region": "us-east-1",
-    "aws_appsync_graphqlEndpoint": "https://foxgzjbxh5fzjp7fkt3znz35pi.appsync-api.us-east-1.amazonaws.com/graphql",
+    //"aws_appsync_graphqlEndpoint": "https://foxgzjbxh5fzjp7fkt3znz35pi.appsync-api.us-east-1.amazonaws.com/graphql",
+    "aws_appsync_graphqlEndpoint": "https://5wlf3cebpnd2zn52osshpmxhdm.appsync-api.us-east-1.amazonaws.com/graphql",
     "aws_appsync_region": "us-east-1",
     "aws_appsync_authenticationType": "API_KEY",
-    "aws_appsync_apiKey": "da2-ikmredrcbzbkzbjwll7ccb5u3a",
+    //"aws_appsync_apiKey": "da2-ikmredrcbzbkzbjwll7ccb5u3a",
+    "aws_appsync_apiKey": "da2-phnxzizsgnaxrigu3nugbjmmle",
     "aws_cognito_identity_pool_id": "us-east-1:9b28fe56-8b4a-45a1-b8f6-9c3e69b93a07",
     "aws_cognito_region": "us-east-1",
     "aws_user_pools_id": "us-east-1_j8tBPb0IU",

@@ -7,8 +7,8 @@ import { HomeComponent } from './pages/home/home.component';
 import { Error401Component } from './components/includes/error401/error401.component';
 
 const routes: Routes = [
-  { path: '', redirectTo: 'home', pathMatch: 'full' },
-  { path: 'home', component: HomeComponent },
+  { path: 'home', redirectTo: '', pathMatch: 'full' },
+  { path: '', component: HomeComponent },
   { path: 'sobre', component: FesaiComponent },
   { path: 'contato', component: FesaiComponent },
   { path: 'modal/:id', component: ModalSinalComponent, pathMatch: 'full' },

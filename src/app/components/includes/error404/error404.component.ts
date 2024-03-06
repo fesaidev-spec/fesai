@@ -14,7 +14,7 @@ export class Error404Component implements OnInit {
   }
 
   toHome() { 
-    this.router.navigateByUrl('home');
+    this.router.navigateByUrl('');
   }
 
 }

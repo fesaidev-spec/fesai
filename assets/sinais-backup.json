@@ -1,0 +1,3149 @@
+﻿{
+    "Items": [
+        {
+            "__typename": {
+                "S": "Sinal"
+            },
+            "_lastChangedAt": {
+                "N": "1630624005191"
+            },
+            "videos": {
+                "SS": [
+                    "https://sinaisbucket.s3.amazonaws.com/Sinais/javascript_01.mp4"
+                ]
+            },
+            "avatar": {
+                "S": "https://sinaisbucket.s3.amazonaws.com/Sinais/javascript.png"
+            },
+            "_version": {
+                "S": "1"
+            },
+            "updatedAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "createdAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "id": {
+                "S": "99"
+            },
+            "name": {
+                "S": "Javascript"
+            }
+        },
+        {
+            "__typename": {
+                "S": "Sinal"
+            },
+            "_lastChangedAt": {
+                "N": "1630624005191"
+            },
+            "videos": {
+                "L": [
+                    {
+                        "S": "https://sinaisbucket.s3.amazonaws.com/Sinais/open_source_01.mp4"
+                    }
+                ]
+            },
+            "avatar": {
+                "S": "https://sinaisbucket.s3.amazonaws.com/Sinais/open_source.png"
+            },
+            "_version": {
+                "S": "1"
+            },
+            "updatedAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "createdAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "id": {
+                "S": "63"
+            },
+            "name": {
+                "S": "Open Source"
+            }
+        },
+        {
+            "__typename": {
+                "S": "Sinal"
+            },
+            "_lastChangedAt": {
+                "N": "1630624005191"
+            },
+            "videos": {
+                "L": [
+                    {
+                        "S": "https://sinaisbucket.s3.amazonaws.com/Sinais/web_crawler.mp4"
+                    }
+                ]
+            },
+            "avatar": {
+                "S": "https://sinaisbucket.s3.amazonaws.com/Sinais/web_crawler.png"
+            },
+            "_version": {
+                "S": "1"
+            },
+            "updatedAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "createdAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "id": {
+                "S": "92"
+            },
+            "name": {
+                "S": "WebCrawler"
+            }
+        },
+        {
+            "__typename": {
+                "S": "Sinal"
+            },
+            "_lastChangedAt": {
+                "N": "1630624005191"
+            },
+            "videos": {
+                "L": [
+                    {
+                        "S": "https://sinaisbucket.s3.amazonaws.com/Sinais/padding_01.mp4"
+                    }
+                ]
+            },
+            "avatar": {
+                "S": "https://sinaisbucket.s3.amazonaws.com/Sinais/padding.png"
+            },
+            "_version": {
+                "S": "1"
+            },
+            "updatedAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "createdAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "id": {
+                "S": "64"
+            },
+            "name": {
+                "S": "Padding"
+            }
+        },
+        {
+            "__typename": {
+                "S": "Sinal"
+            },
+            "_lastChangedAt": {
+                "N": "1630624005191"
+            },
+            "videos": {
+                "SS": [
+                    "https://sinaisbucket.s3.amazonaws.com/Sinais/design_tokens_01.mp4"
+                ]
+            },
+            "avatar": {
+                "S": "https://sinaisbucket.s3.amazonaws.com/Sinais/design_tokens.png"
+            },
+            "_version": {
+                "N": "1"
+            },
+            "updatedAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "createdAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "id": {
+                "S": "36"
+            },
+            "name": {
+                "S": "Design Tokens"
+            }
+        },
+        {
+            "__typename": {
+                "S": "Sinal"
+            },
+            "_lastChangedAt": {
+                "N": "1630624005191"
+            },
+            "videos": {
+                "SS": [
+                    "https://sinaisbucket.s3.amazonaws.com/Sinais/gridtech_01.mp4"
+                ]
+            },
+            "avatar": {
+                "S": "https://sinaisbucket.s3.amazonaws.com/Sinais/gridtech.png"
+            },
+            "_version": {
+                "N": "1"
+            },
+            "updatedAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "createdAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "id": {
+                "S": "49"
+            },
+            "name": {
+                "S": "Gridtech"
+            }
+        },
+        {
+            "__typename": {
+                "S": "Sinal"
+            },
+            "_lastChangedAt": {
+                "N": "1630624005191"
+            },
+            "videos": {
+                "SS": [
+                    "https://sinaisbucket.s3.amazonaws.com/Sinais/data_science_01.mp4"
+                ]
+            },
+            "avatar": {
+                "S": "https://sinaisbucket.s3.amazonaws.com/Sinais/data_science.png"
+            },
+            "_version": {
+                "N": "1"
+            },
+            "updatedAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "createdAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "id": {
+                "S": "33"
+            },
+            "name": {
+                "S": "Data Science"
+            }
+        },
+        {
+            "__typename": {
+                "S": "Sinal"
+            },
+            "_lastChangedAt": {
+                "N": "1630624005191"
+            },
+            "videos": {
+                "SS": [
+                    "https://sinaisbucket.s3.amazonaws.com/Sinais/codar_01.mp4"
+                ]
+            },
+            "avatar": {
+                "S": "https://sinaisbucket.s3.amazonaws.com/Sinais/codar.png"
+            },
+            "_version": {
+                "N": "1"
+            },
+            "updatedAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "createdAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "id": {
+                "S": "22"
+            },
+            "name": {
+                "S": "Codar"
+            }
+        },
+        {
+            "__typename": {
+                "S": "Sinal"
+            },
+            "_lastChangedAt": {
+                "N": "1630624005191"
+            },
+            "videos": {
+                "SS": [
+                    "https://sinaisbucket.s3.amazonaws.com/Sinais/bug_01.mp4"
+                ]
+            },
+            "avatar": {
+                "S": "https://sinaisbucket.s3.amazonaws.com/Sinais/bug.png"
+            },
+            "_version": {
+                "N": "1"
+            },
+            "updatedAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "createdAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "id": {
+                "S": "18"
+            },
+            "name": {
+                "S": "Bug"
+            }
+        },
+        {
+            "__typename": {
+                "S": "Sinal"
+            },
+            "_lastChangedAt": {
+                "N": "1630624005191"
+            },
+            "videos": {
+                "SS": [
+                    "https://sinaisbucket.s3.amazonaws.com/Sinais/hack_01.mp4"
+                ]
+            },
+            "avatar": {
+                "S": "https://sinaisbucket.s3.amazonaws.com/Sinais/hack.png"
+            },
+            "_version": {
+                "N": "1"
+            },
+            "updatedAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "createdAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "id": {
+                "S": "50"
+            },
+            "name": {
+                "S": "Hack"
+            }
+        },
+        {
+            "__typename": {
+                "S": "Sinal"
+            },
+            "_lastChangedAt": {
+                "N": "1630624005191"
+            },
+            "videos": {
+                "SS": [
+                    "https://sinaisbucket.s3.amazonaws.com/Sinais/border_radius_01.mp4"
+                ]
+            },
+            "avatar": {
+                "S": "https://sinaisbucket.s3.amazonaws.com/Sinais/border_radius.png"
+            },
+            "_version": {
+                "N": "1"
+            },
+            "updatedAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "createdAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "id": {
+                "S": "16"
+            },
+            "name": {
+                "S": "Border Radius"
+            }
+        },
+        {
+            "__typename": {
+                "S": "Sinal"
+            },
+            "_lastChangedAt": {
+                "N": "1630624005191"
+            },
+            "videos": {
+                "SS": [
+                    "https://sinaisbucket.s3.amazonaws.com/Sinais/font_size_01.mp4"
+                ]
+            },
+            "avatar": {
+                "S": "https://sinaisbucket.s3.amazonaws.com/Sinais/font_size.png"
+            },
+            "_version": {
+                "N": "1"
+            },
+            "updatedAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "createdAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "id": {
+                "S": "40"
+            },
+            "name": {
+                "S": "Font Size"
+            }
+        },
+        {
+            "__typename": {
+                "S": "Sinal"
+            },
+            "_lastChangedAt": {
+                "N": "1630624005191"
+            },
+            "videos": {
+                "L": [
+                    {
+                        "S": "https://sinaisbucket.s3.amazonaws.com/Sinais/vpn.mp4"
+                    }
+                ]
+            },
+            "avatar": {
+                "S": "https://sinaisbucket.s3.amazonaws.com/Sinais/vpn.png"
+            },
+            "_version": {
+                "S": "1"
+            },
+            "updatedAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "createdAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "id": {
+                "S": "90"
+            },
+            "name": {
+                "S": "Vpn"
+            }
+        },
+        {
+            "__typename": {
+                "S": "Sinal"
+            },
+            "_lastChangedAt": {
+                "N": "1630624005191"
+            },
+            "videos": {
+                "SS": [
+                    "https://sinaisbucket.s3.amazonaws.com/Sinais/adobe.mp4"
+                ]
+            },
+            "avatar": {
+                "S": "https://sinaisbucket.s3.amazonaws.com/Sinais/adobe.svg"
+            },
+            "_version": {
+                "N": "1"
+            },
+            "updatedAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "createdAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "id": {
+                "S": "2"
+            },
+            "name": {
+                "S": "Adobe"
+            }
+        },
+        {
+            "__typename": {
+                "S": "Sinal"
+            },
+            "_lastChangedAt": {
+                "N": "1630624005191"
+            },
+            "videos": {
+                "SS": [
+                    "https://sinaisbucket.s3.amazonaws.com/Sinais/backlog_01.mp4"
+                ]
+            },
+            "avatar": {
+                "S": "https://sinaisbucket.s3.amazonaws.com/Sinais/backlog.png"
+            },
+            "_version": {
+                "N": "1"
+            },
+            "updatedAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "createdAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "id": {
+                "S": "13"
+            },
+            "name": {
+                "S": "Backlog"
+            }
+        },
+        {
+            "__typename": {
+                "S": "Sinal"
+            },
+            "_lastChangedAt": {
+                "N": "1630624005191"
+            },
+            "videos": {
+                "SS": [
+                    "https://sinaisbucket.s3.amazonaws.com/Sinais/json_01.mp4"
+                ]
+            },
+            "avatar": {
+                "S": "https://sinaisbucket.s3.amazonaws.com/Sinais/json.png"
+            },
+            "_version": {
+                "N": "1"
+            },
+            "updatedAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "createdAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "id": {
+                "S": "54"
+            },
+            "name": {
+                "S": "Json"
+            }
+        },
+        {
+            "__typename": {
+                "S": "Sinal"
+            },
+            "_lastChangedAt": {
+                "N": "1630624005191"
+            },
+            "videos": {
+                "L": [
+                    {
+                        "S": "https://sinaisbucket.s3.amazonaws.com/Sinais/streaming.mp4"
+                    }
+                ]
+            },
+            "avatar": {
+                "S": "https://sinaisbucket.s3.amazonaws.com/Sinais/streaming.png"
+            },
+            "_version": {
+                "S": "1"
+            },
+            "updatedAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "createdAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "id": {
+                "S": "79"
+            },
+            "name": {
+                "S": "Streaming"
+            }
+        },
+        {
+            "__typename": {
+                "S": "Sinal"
+            },
+            "_lastChangedAt": {
+                "N": "1630624005191"
+            },
+            "videos": {
+                "SS": [
+                    "https://sinaisbucket.s3.amazonaws.com/Sinais/arduino.mp4"
+                ]
+            },
+            "avatar": {
+                "S": "https://sinaisbucket.s3.amazonaws.com/Sinais/arduino.svg"
+            },
+            "_version": {
+                "N": "1"
+            },
+            "updatedAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "createdAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "id": {
+                "S": "8"
+            },
+            "name": {
+                "S": "Arduino"
+            }
+        },
+        {
+            "__typename": {
+                "S": "Sinal"
+            },
+            "_lastChangedAt": {
+                "N": "1630624005191"
+            },
+            "videos": {
+                "L": [
+                    {
+                        "S": "https://sinaisbucket.s3.amazonaws.com/Sinais/pessoa_desenvolvedora_01.mp4"
+                    }
+                ]
+            },
+            "avatar": {
+                "S": "https://sinaisbucket.s3.amazonaws.com/Sinais/pessoa_desenvolvedora.png"
+            },
+            "_version": {
+                "S": "1"
+            },
+            "updatedAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "createdAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "id": {
+                "S": "66"
+            },
+            "name": {
+                "S": "Pessoa Desenvolvedora"
+            }
+        },
+        {
+            "__typename": {
+                "S": "Sinal"
+            },
+            "_lastChangedAt": {
+                "N": "1630624005191"
+            },
+            "videos": {
+                "SS": [
+                    "https://sinaisbucket.s3.amazonaws.com/Sinais/google_classroom_01.mp4",
+                    "https://sinaisbucket.s3.amazonaws.com/Sinais/google_classroom_02.mp4"
+                ]
+            },
+            "avatar": {
+                "S": "https://sinaisbucket.s3.amazonaws.com/Sinais/google_play.png"
+            },
+            "_version": {
+                "N": "1"
+            },
+            "updatedAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "createdAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "id": {
+                "S": "48"
+            },
+            "name": {
+                "S": "Google Play"
+            }
+        },
+        {
+            "__typename": {
+                "S": "Sinal"
+            },
+            "_lastChangedAt": {
+                "N": "1630624005191"
+            },
+            "videos": {
+                "SS": [
+                    "https://sinaisbucket.s3.amazonaws.com/Sinais/atomic_design_01.mp4"
+                ]
+            },
+            "avatar": {
+                "S": "https://sinaisbucket.s3.amazonaws.com/Sinais/atomic_design.png"
+            },
+            "_version": {
+                "N": "1"
+            },
+            "updatedAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "createdAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "id": {
+                "S": "9"
+            },
+            "name": {
+                "S": "Atomic Design"
+            }
+        },
+        {
+            "__typename": {
+                "S": "Sinal"
+            },
+            "_lastChangedAt": {
+                "N": "1630624005191"
+            },
+            "videos": {
+                "L": [
+                    {
+                        "S": "https://sinaisbucket.s3.amazonaws.com/Sinais/meiuca_01.mp4"
+                    }
+                ]
+            },
+            "avatar": {
+                "S": "https://sinaisbucket.s3.amazonaws.com/Sinais/meiuca.png"
+            },
+            "_version": {
+                "S": "1"
+            },
+            "updatedAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "createdAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "id": {
+                "S": "59"
+            },
+            "name": {
+                "S": "Meiuca"
+            }
+        },
+        {
+            "__typename": {
+                "S": "Sinal"
+            },
+            "_lastChangedAt": {
+                "N": "1630624005191"
+            },
+            "videos": {
+                "SS": [
+                    "https://sinaisbucket.s3.amazonaws.com/Sinais/acessibilidade_01.mp4"
+                ]
+            },
+            "avatar": {
+                "S": "https://sinaisbucket.s3.amazonaws.com/Sinais/acessibilidade.png"
+            },
+            "_version": {
+                "N": "1"
+            },
+            "updatedAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "createdAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "id": {
+                "S": "1"
+            },
+            "name": {
+                "S": "Acessibilidade"
+            }
+        },
+        {
+            "__typename": {
+                "S": "Sinal"
+            },
+            "_lastChangedAt": {
+                "N": "1630624005191"
+            },
+            "videos": {
+                "SS": [
+                    "https://sinaisbucket.s3.amazonaws.com/Sinais/crud_01.mp4"
+                ]
+            },
+            "avatar": {
+                "S": "https://sinaisbucket.s3.amazonaws.com/Sinais/crud.png"
+            },
+            "_version": {
+                "N": "1"
+            },
+            "updatedAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "createdAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "id": {
+                "S": "31"
+            },
+            "name": {
+                "S": "Crud"
+            }
+        },
+        {
+            "__typename": {
+                "S": "Sinal"
+            },
+            "_lastChangedAt": {
+                "N": "1630624005191"
+            },
+            "videos": {
+                "L": [
+                    {
+                        "S": "https://sinaisbucket.s3.amazonaws.com/Sinais/style_guide_01.mp4"
+                    }
+                ]
+            },
+            "avatar": {
+                "S": "https://sinaisbucket.s3.amazonaws.com/Sinais/style_guide.png"
+            },
+            "_version": {
+                "S": "1"
+            },
+            "updatedAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "createdAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "id": {
+                "S": "80"
+            },
+            "name": {
+                "S": "Style Guide"
+            }
+        },
+        {
+            "__typename": {
+                "S": "Sinal"
+            },
+            "_lastChangedAt": {
+                "N": "1630624005191"
+            },
+            "videos": {
+                "SS": [
+                    "https://sinaisbucket.s3.amazonaws.com/Sinais/api.mp4"
+                ]
+            },
+            "avatar": {
+                "S": "https://sinaisbucket.s3.amazonaws.com/Sinais/api.svg"
+            },
+            "_version": {
+                "N": "1"
+            },
+            "updatedAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "createdAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "id": {
+                "S": "6"
+            },
+            "name": {
+                "S": "Api"
+            }
+        },
+        {
+            "__typename": {
+                "S": "Sinal"
+            },
+            "_lastChangedAt": {
+                "N": "1630624005191"
+            },
+            "videos": {
+                "L": [
+                    {
+                        "S": "https://sinaisbucket.s3.amazonaws.com/Sinais/opacity_01.mp4"
+                    }
+                ]
+            },
+            "avatar": {
+                "S": "https://sinaisbucket.s3.amazonaws.com/Sinais/opacity.png"
+            },
+            "_version": {
+                "S": "1"
+            },
+            "updatedAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "createdAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "id": {
+                "S": "62"
+            },
+            "name": {
+                "S": "Opacity"
+            }
+        },
+        {
+            "__typename": {
+                "S": "Sinal"
+            },
+            "_lastChangedAt": {
+                "N": "1630624005191"
+            },
+            "videos": {
+                "L": [
+                    {
+                        "S": "https://sinaisbucket.s3.amazonaws.com/Sinais/variavel.mp4"
+                    }
+                ]
+            },
+            "avatar": {
+                "S": "https://sinaisbucket.s3.amazonaws.com/Sinais/variavel.png"
+            },
+            "_version": {
+                "S": "1"
+            },
+            "updatedAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "createdAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "id": {
+                "S": "87"
+            },
+            "name": {
+                "S": "Variavel"
+            }
+        },
+        {
+            "__typename": {
+                "S": "Sinal"
+            },
+            "_lastChangedAt": {
+                "N": "1630624005191"
+            },
+            "videos": {
+                "L": [
+                    {
+                        "S": "https://sinaisbucket.s3.amazonaws.com/Sinais/squad_01.mp4"
+                    }
+                ]
+            },
+            "avatar": {
+                "S": "https://sinaisbucket.s3.amazonaws.com/Sinais/squad.png"
+            },
+            "_version": {
+                "S": "1"
+            },
+            "updatedAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "createdAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "id": {
+                "S": "75"
+            },
+            "name": {
+                "S": "Squad"
+            }
+        },
+        {
+            "__typename": {
+                "S": "Sinal"
+            },
+            "_lastChangedAt": {
+                "N": "1630624005191"
+            },
+            "videos": {
+                "L": [
+                    {
+                        "S": "https://sinaisbucket.s3.amazonaws.com/Sinais/stack_01.mp4"
+                    }
+                ]
+            },
+            "avatar": {
+                "S": "https://sinaisbucket.s3.amazonaws.com/Sinais/stack.png"
+            },
+            "_version": {
+                "S": "1"
+            },
+            "updatedAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "createdAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "id": {
+                "S": "76"
+            },
+            "name": {
+                "S": "Stack"
+            }
+        },
+        {
+            "__typename": {
+                "S": "Sinal"
+            },
+            "_lastChangedAt": {
+                "N": "1630624005191"
+            },
+            "videos": {
+                "L": [
+                    {
+                        "S": "https://sinaisbucket.s3.amazonaws.com/Sinais/zoom_01.mp4"
+                    },
+                    {
+                        "S": "https://sinaisbucket.s3.amazonaws.com/Sinais/zoom_02.mp4"
+                    }
+                ]
+            },
+            "avatar": {
+                "S": "https://sinaisbucket.s3.amazonaws.com/Sinais/zoom.png"
+            },
+            "_version": {
+                "S": "1"
+            },
+            "updatedAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "createdAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "id": {
+                "S": "97"
+            },
+            "name": {
+                "S": "Zoom"
+            }
+        },
+        {
+            "__typename": {
+                "S": "Sinal"
+            },
+            "_lastChangedAt": {
+                "N": "1630624005191"
+            },
+            "videos": {
+                "L": [
+                    {
+                        "S": "https://sinaisbucket.s3.amazonaws.com/Sinais/tiktok.mp4"
+                    }
+                ]
+            },
+            "avatar": {
+                "S": "https://sinaisbucket.s3.amazonaws.com/Sinais/tiktok.png"
+            },
+            "_version": {
+                "S": "1"
+            },
+            "updatedAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "createdAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "id": {
+                "S": "84"
+            },
+            "name": {
+                "S": "Tiktok"
+            }
+        },
+        {
+            "__typename": {
+                "S": "Sinal"
+            },
+            "_lastChangedAt": {
+                "N": "1630624005191"
+            },
+            "videos": {
+                "L": [
+                    {
+                        "S": "https://sinaisbucket.s3.amazonaws.com/Sinais/metricas_indicador_01.mp4"
+                    }
+                ]
+            },
+            "avatar": {
+                "S": "https://sinaisbucket.s3.amazonaws.com/Sinais/metricas_indicador.png"
+            },
+            "_version": {
+                "S": "1"
+            },
+            "updatedAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "createdAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "id": {
+                "S": "60"
+            },
+            "name": {
+                "S": "Metricas Indicador"
+            }
+        },
+        {
+            "__typename": {
+                "S": "Sinal"
+            },
+            "_lastChangedAt": {
+                "N": "1630624005191"
+            },
+            "videos": {
+                "L": [
+                    {
+                        "S": "https://sinaisbucket.s3.amazonaws.com/Sinais/motion_tokens_01.mp4"
+                    }
+                ]
+            },
+            "avatar": {
+                "S": "https://sinaisbucket.s3.amazonaws.com/Sinais/motion_tokens.png"
+            },
+            "_version": {
+                "S": "1"
+            },
+            "updatedAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "createdAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "id": {
+                "S": "61"
+            },
+            "name": {
+                "S": "Motion Tokens"
+            }
+        },
+        {
+            "__typename": {
+                "S": "Sinal"
+            },
+            "_lastChangedAt": {
+                "N": "1630624005191"
+            },
+            "videos": {
+                "SS": [
+                    "https://sinaisbucket.s3.amazonaws.com/Sinais/figma_01.mp4"
+                ]
+            },
+            "avatar": {
+                "S": "https://sinaisbucket.s3.amazonaws.com/Sinais/figma.png"
+            },
+            "_version": {
+                "N": "1"
+            },
+            "updatedAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "createdAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "id": {
+                "S": "38"
+            },
+            "name": {
+                "S": "Figma"
+            }
+        },
+        {
+            "__typename": {
+                "S": "Sinal"
+            },
+            "_lastChangedAt": {
+                "N": "1630624005191"
+            },
+            "videos": {
+                "SS": [
+                    "https://sinaisbucket.s3.amazonaws.com/Sinais/componentes_01.mp4"
+                ]
+            },
+            "avatar": {
+                "S": "https://sinaisbucket.s3.amazonaws.com/Sinais/componentes.png"
+            },
+            "_version": {
+                "N": "1"
+            },
+            "updatedAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "createdAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "id": {
+                "S": "28"
+            },
+            "name": {
+                "S": "Componentes"
+            }
+        },
+        {
+            "__typename": {
+                "S": "Sinal"
+            },
+            "_lastChangedAt": {
+                "N": "1630624005191"
+            },
+            "videos": {
+                "L": [
+                    {
+                        "S": "https://sinaisbucket.s3.amazonaws.com/Sinais/videoconferencia_01.mp4"
+                    },
+                    {
+                        "S": "https://sinaisbucket.s3.amazonaws.com/Sinais/videoconferencia_02.mp4"
+                    }
+                ]
+            },
+            "avatar": {
+                "S": "https://sinaisbucket.s3.amazonaws.com/Sinais/videoconferencia.png"
+            },
+            "_version": {
+                "S": "1"
+            },
+            "updatedAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "createdAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "id": {
+                "S": "89"
+            },
+            "name": {
+                "S": "Videoconferencia"
+            }
+        },
+        {
+            "__typename": {
+                "S": "Sinal"
+            },
+            "_lastChangedAt": {
+                "N": "1630624005191"
+            },
+            "videos": {
+                "L": [
+                    {
+                        "S": "https://sinaisbucket.s3.amazonaws.com/Sinais/word.mp4"
+                    }
+                ]
+            },
+            "avatar": {
+                "S": "https://sinaisbucket.s3.amazonaws.com/Sinais/word.png"
+            },
+            "_version": {
+                "S": "1"
+            },
+            "updatedAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "createdAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "id": {
+                "S": "94"
+            },
+            "name": {
+                "S": "Word"
+            }
+        },
+        {
+            "videos": {
+                "SS": [
+                    "https://sinaisbucket.s3.amazonaws.com/Sinais/java_01.mp4"
+                ]
+            },
+            "avatar": {
+                "S": "https://sinaisbucket.s3.amazonaws.com/Sinais/java.png"
+            },
+            "id": {
+                "S": "98"
+            },
+            "name": {
+                "S": "Java"
+            },
+            "__typename": {
+                "S": "Sinal"
+            },
+            "_lastChangedAt": {
+                "N": "1630624005191"
+            },
+            "_version": {
+                "N": "1"
+            },
+            "updatedAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "createdAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            }
+        },
+        {
+            "__typename": {
+                "S": "Sinal"
+            },
+            "_lastChangedAt": {
+                "N": "1630624005191"
+            },
+            "videos": {
+                "SS": [
+                    "https://sinaisbucket.s3.amazonaws.com/Sinais/inteligencia_artificial_01.mp4"
+                ]
+            },
+            "avatar": {
+                "S": "https://sinaisbucket.s3.amazonaws.com/Sinais/inteligencia_artificial.png"
+            },
+            "_version": {
+                "N": "1"
+            },
+            "updatedAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "createdAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "id": {
+                "S": "53"
+            },
+            "name": {
+                "S": "Inteligencia Artificial"
+            }
+        },
+        {
+            "__typename": {
+                "S": "Sinal"
+            },
+            "_lastChangedAt": {
+                "N": "1630624005191"
+            },
+            "videos": {
+                "L": [
+                    {
+                        "S": "https://sinaisbucket.s3.amazonaws.com/Sinais/teamlink.mp4"
+                    }
+                ]
+            },
+            "avatar": {
+                "S": "https://sinaisbucket.s3.amazonaws.com/Sinais/teamlink.png"
+            },
+            "_version": {
+                "S": "1"
+            },
+            "updatedAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "createdAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "id": {
+                "S": "82"
+            },
+            "name": {
+                "S": "Teamlink"
+            }
+        },
+        {
+            "__typename": {
+                "S": "Sinal"
+            },
+            "_lastChangedAt": {
+                "N": "1630624005191"
+            },
+            "videos": {
+                "SS": [
+                    "https://sinaisbucket.s3.amazonaws.com/Sinais/corsair.mp4"
+                ]
+            },
+            "avatar": {
+                "S": "https://sinaisbucket.s3.amazonaws.com/Sinais/corsair.png"
+            },
+            "_version": {
+                "N": "1"
+            },
+            "updatedAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "createdAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "id": {
+                "S": "30"
+            },
+            "name": {
+                "S": "Corsair"
+            }
+        },
+        {
+            "__typename": {
+                "S": "Sinal"
+            },
+            "_lastChangedAt": {
+                "N": "1630624005191"
+            },
+            "videos": {
+                "SS": [
+                    "https://sinaisbucket.s3.amazonaws.com/Sinais/design_system_01.mp4"
+                ]
+            },
+            "avatar": {
+                "S": "https://sinaisbucket.s3.amazonaws.com/Sinais/design_system.png"
+            },
+            "_version": {
+                "N": "1"
+            },
+            "updatedAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "createdAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "id": {
+                "S": "35"
+            },
+            "name": {
+                "S": "Design System"
+            }
+        },
+        {
+            "__typename": {
+                "S": "Sinal"
+            },
+            "_lastChangedAt": {
+                "N": "1630624005191"
+            },
+            "videos": {
+                "SS": [
+                    "https://sinaisbucket.s3.amazonaws.com/Sinais/html_01.mp4"
+                ]
+            },
+            "avatar": {
+                "S": "https://sinaisbucket.s3.amazonaws.com/Sinais/html.png"
+            },
+            "_version": {
+                "N": "1"
+            },
+            "updatedAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "createdAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "id": {
+                "S": "52"
+            },
+            "name": {
+                "S": "Html"
+            }
+        },
+        {
+            "__typename": {
+                "S": "Sinal"
+            },
+            "_lastChangedAt": {
+                "N": "1630624005191"
+            },
+            "videos": {
+                "SS": [
+                    "https://sinaisbucket.s3.amazonaws.com/Sinais/color_base_01.mp4"
+                ]
+            },
+            "avatar": {
+                "S": "https://sinaisbucket.s3.amazonaws.com/Sinais/color_base.png"
+            },
+            "_version": {
+                "N": "1"
+            },
+            "updatedAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "createdAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "id": {
+                "S": "24"
+            },
+            "name": {
+                "S": "Color Base"
+            }
+        },
+        {
+            "__typename": {
+                "S": "Sinal"
+            },
+            "_lastChangedAt": {
+                "N": "1630624005191"
+            },
+            "videos": {
+                "L": [
+                    {
+                        "S": "https://sinaisbucket.s3.amazonaws.com/Sinais/stakeholder_01.mp4"
+                    }
+                ]
+            },
+            "avatar": {
+                "S": "https://sinaisbucket.s3.amazonaws.com/Sinais/stakeholder.png"
+            },
+            "_version": {
+                "S": "1"
+            },
+            "updatedAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "createdAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "id": {
+                "S": "77"
+            },
+            "name": {
+                "S": "Stakeholder"
+            }
+        },
+        {
+            "__typename": {
+                "S": "Sinal"
+            },
+            "_lastChangedAt": {
+                "N": "1630624005191"
+            },
+            "videos": {
+                "L": [
+                    {
+                        "S": "https://sinaisbucket.s3.amazonaws.com/Sinais/web_components_01.mp4"
+                    }
+                ]
+            },
+            "avatar": {
+                "S": "https://sinaisbucket.s3.amazonaws.com/Sinais/web_components.png"
+            },
+            "_version": {
+                "S": "1"
+            },
+            "updatedAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "createdAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "id": {
+                "S": "91"
+            },
+            "name": {
+                "S": "Web Components"
+            }
+        },
+        {
+            "__typename": {
+                "S": "Sinal"
+            },
+            "_lastChangedAt": {
+                "N": "1630624005191"
+            },
+            "videos": {
+                "L": [
+                    {
+                        "S": "https://sinaisbucket.s3.amazonaws.com/Sinais/team_components_01.mp4"
+                    }
+                ]
+            },
+            "avatar": {
+                "S": "https://sinaisbucket.s3.amazonaws.com/Sinais/team_components.png"
+            },
+            "_version": {
+                "S": "1"
+            },
+            "updatedAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "createdAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "id": {
+                "S": "81"
+            },
+            "name": {
+                "S": "Team Components"
+            }
+        },
+        {
+            "__typename": {
+                "S": "Sinal"
+            },
+            "_lastChangedAt": {
+                "N": "1630624005191"
+            },
+            "videos": {
+                "L": [
+                    {
+                        "S": "https://sinaisbucket.s3.amazonaws.com/Sinais/versao_01.MOV"
+                    },
+                    {
+                        "S": "https://sinaisbucket.s3.amazonaws.com/Sinais/versao_02.MOV"
+                    },
+                    {
+                        "S": "https://sinaisbucket.s3.amazonaws.com/Sinais/versao_03.MOV"
+                    }
+                ]
+            },
+            "avatar": {
+                "S": "https://sinaisbucket.s3.amazonaws.com/Sinais/versao.png"
+            },
+            "_version": {
+                "S": "1"
+            },
+            "updatedAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "createdAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "id": {
+                "S": "88"
+            },
+            "name": {
+                "S": "Versao"
+            }
+        },
+        {
+            "__typename": {
+                "S": "Sinal"
+            },
+            "_lastChangedAt": {
+                "N": "1630624005191"
+            },
+            "videos": {
+                "SS": [
+                    "https://sinaisbucket.s3.amazonaws.com/Sinais/color_typeface_01.mp4"
+                ]
+            },
+            "avatar": {
+                "S": "https://sinaisbucket.s3.amazonaws.com/Sinais/color_typeface.png"
+            },
+            "_version": {
+                "N": "1"
+            },
+            "updatedAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "createdAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "id": {
+                "S": "27"
+            },
+            "name": {
+                "S": "Color Typeface"
+            }
+        },
+        {
+            "__typename": {
+                "S": "Sinal"
+            },
+            "_lastChangedAt": {
+                "N": "1630624005191"
+            },
+            "videos": {
+                "L": [
+                    {
+                        "S": "https://sinaisbucket.s3.amazonaws.com/Sinais/zero_height_01.mp4"
+                    }
+                ]
+            },
+            "avatar": {
+                "S": "https://sinaisbucket.s3.amazonaws.com/Sinais/zero_height.png"
+            },
+            "_version": {
+                "S": "1"
+            },
+            "updatedAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "createdAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "id": {
+                "S": "96"
+            },
+            "name": {
+                "S": "Zero Height"
+            }
+        },
+        {
+            "__typename": {
+                "S": "Sinal"
+            },
+            "_lastChangedAt": {
+                "N": "1630624005191"
+            },
+            "videos": {
+                "L": [
+                    {
+                        "S": "https://sinaisbucket.s3.amazonaws.com/Sinais/shadows_01.mp4"
+                    }
+                ]
+            },
+            "avatar": {
+                "S": "https://sinaisbucket.s3.amazonaws.com/Sinais/shadows.png"
+            },
+            "_version": {
+                "S": "1"
+            },
+            "updatedAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "createdAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "id": {
+                "S": "71"
+            },
+            "name": {
+                "S": "Shadows"
+            }
+        },
+        {
+            "__typename": {
+                "S": "Sinal"
+            },
+            "_lastChangedAt": {
+                "N": "1630624005191"
+            },
+            "videos": {
+                "SS": [
+                    "https://sinaisbucket.s3.amazonaws.com/Sinais/angular.MOV"
+                ]
+            },
+            "avatar": {
+                "S": "https://sinaisbucket.s3.amazonaws.com/Sinais/angular.svg"
+            },
+            "_version": {
+                "N": "1"
+            },
+            "updatedAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "createdAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "id": {
+                "S": "5"
+            },
+            "name": {
+                "S": "Angular"
+            }
+        },
+        {
+            "__typename": {
+                "S": "Sinal"
+            },
+            "_lastChangedAt": {
+                "N": "1630624005191"
+            },
+            "videos": {
+                "SS": [
+                    "https://sinaisbucket.s3.amazonaws.com/Sinais/amazon_01.mp4",
+                    "https://sinaisbucket.s3.amazonaws.com/Sinais/amazon_02.mp4"
+                ]
+            },
+            "avatar": {
+                "S": "https://sinaisbucket.s3.amazonaws.com/Sinais/amazon.png"
+            },
+            "_version": {
+                "N": "1"
+            },
+            "updatedAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "createdAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "id": {
+                "S": "4"
+            },
+            "name": {
+                "S": "Amazon"
+            }
+        },
+        {
+            "__typename": {
+                "S": "Sinal"
+            },
+            "_lastChangedAt": {
+                "N": "1630624005191"
+            },
+            "videos": {
+                "SS": [
+                    "https://sinaisbucket.s3.amazonaws.com/Sinais/fullstack_01.mp4"
+                ]
+            },
+            "avatar": {
+                "S": "https://sinaisbucket.s3.amazonaws.com/Sinais/fullstack.png"
+            },
+            "_version": {
+                "N": "1"
+            },
+            "updatedAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "createdAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "id": {
+                "S": "44"
+            },
+            "name": {
+                "S": "FullStack"
+            }
+        },
+        {
+            "__typename": {
+                "S": "Sinal"
+            },
+            "_lastChangedAt": {
+                "N": "1630624005191"
+            },
+            "videos": {
+                "L": [
+                    {
+                        "S": "https://sinaisbucket.s3.amazonaws.com/Sinais/youtube_01.mp4"
+                    },
+                    {
+                        "S": "https://sinaisbucket.s3.amazonaws.com/Sinais/youtube_02.mp4"
+                    },
+                    {
+                        "S": "https://sinaisbucket.s3.amazonaws.com/Sinais/youtube_03.mp4"
+                    }
+                ]
+            },
+            "avatar": {
+                "S": "https://sinaisbucket.s3.amazonaws.com/Sinais/youtube.png"
+            },
+            "_version": {
+                "S": "1"
+            },
+            "updatedAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "createdAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "id": {
+                "S": "95"
+            },
+            "name": {
+                "S": "Youtube"
+            }
+        },
+        {
+            "__typename": {
+                "S": "Sinal"
+            },
+            "_lastChangedAt": {
+                "N": "1630624005191"
+            },
+            "videos": {
+                "SS": [
+                    "https://sinaisbucket.s3.amazonaws.com/Sinais/css_01.mp4"
+                ]
+            },
+            "avatar": {
+                "S": "https://sinaisbucket.s3.amazonaws.com/Sinais/css.png"
+            },
+            "_version": {
+                "N": "1"
+            },
+            "updatedAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "createdAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "id": {
+                "S": "32"
+            },
+            "name": {
+                "S": "Css"
+            }
+        },
+        {
+            "__typename": {
+                "S": "Sinal"
+            },
+            "_lastChangedAt": {
+                "N": "1630624005191"
+            },
+            "videos": {
+                "SS": [
+                    "https://sinaisbucket.s3.amazonaws.com/Sinais/font_weight_01.mp4"
+                ]
+            },
+            "avatar": {
+                "S": "https://sinaisbucket.s3.amazonaws.com/Sinais/font_weight.png"
+            },
+            "_version": {
+                "N": "1"
+            },
+            "updatedAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "createdAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "id": {
+                "S": "41"
+            },
+            "name": {
+                "S": "Font Weight"
+            }
+        },
+        {
+            "__typename": {
+                "S": "Sinal"
+            },
+            "_lastChangedAt": {
+                "N": "1630624005191"
+            },
+            "videos": {
+                "SS": [
+                    "https://sinaisbucket.s3.amazonaws.com/Sinais/handoff_01.mp4"
+                ]
+            },
+            "avatar": {
+                "S": "https://sinaisbucket.s3.amazonaws.com/Sinais/handoff.png"
+            },
+            "_version": {
+                "N": "1"
+            },
+            "updatedAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "createdAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "id": {
+                "S": "51"
+            },
+            "name": {
+                "S": "Handoff"
+            }
+        },
+        {
+            "__typename": {
+                "S": "Sinal"
+            },
+            "_lastChangedAt": {
+                "N": "1630624005191"
+            },
+            "videos": {
+                "L": [
+                    {
+                        "S": "https://sinaisbucket.s3.amazonaws.com/Sinais/storybook_01.mp4"
+                    }
+                ]
+            },
+            "avatar": {
+                "S": "https://sinaisbucket.s3.amazonaws.com/Sinais/storybook.png"
+            },
+            "_version": {
+                "S": "1"
+            },
+            "updatedAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "createdAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "id": {
+                "S": "78"
+            },
+            "name": {
+                "S": "Storybook"
+            }
+        },
+        {
+            "__typename": {
+                "S": "Sinal"
+            },
+            "_lastChangedAt": {
+                "N": "1630624005191"
+            },
+            "videos": {
+                "L": [
+                    {
+                        "S": "https://sinaisbucket.s3.amazonaws.com/Sinais/telegram.mp4"
+                    }
+                ]
+            },
+            "avatar": {
+                "S": "https://sinaisbucket.s3.amazonaws.com/Sinais/telegram.png"
+            },
+            "_version": {
+                "S": "1"
+            },
+            "updatedAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "createdAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "id": {
+                "S": "83"
+            },
+            "name": {
+                "S": "Telegram"
+            }
+        },
+        {
+            "__typename": {
+                "S": "Sinal"
+            },
+            "_lastChangedAt": {
+                "N": "1630624005191"
+            },
+            "videos": {
+                "L": [
+                    {
+                        "S": "https://sinaisbucket.s3.amazonaws.com/Sinais/research_reseacher_01.mp4"
+                    }
+                ]
+            },
+            "avatar": {
+                "S": "https://sinaisbucket.s3.amazonaws.com/Sinais/research_reseacher.png"
+            },
+            "_version": {
+                "S": "1"
+            },
+            "updatedAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "createdAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "id": {
+                "S": "68"
+            },
+            "name": {
+                "S": "Research Reseacher"
+            }
+        },
+        {
+            "__typename": {
+                "S": "Sinal"
+            },
+            "_lastChangedAt": {
+                "N": "1630624005191"
+            },
+            "videos": {
+                "L": [
+                    {
+                        "S": "https://sinaisbucket.s3.amazonaws.com/Sinais/pair_programming_01.mp4"
+                    }
+                ]
+            },
+            "avatar": {
+                "S": "https://sinaisbucket.s3.amazonaws.com/Sinais/pair_programming.png"
+            },
+            "_version": {
+                "S": "1"
+            },
+            "updatedAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "createdAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "id": {
+                "S": "65"
+            },
+            "name": {
+                "S": "Pair Programming"
+            }
+        },
+        {
+            "__typename": {
+                "S": "Sinal"
+            },
+            "_lastChangedAt": {
+                "N": "1630624005191"
+            },
+            "videos": {
+                "SS": [
+                    "https://sinaisbucket.s3.amazonaws.com/Sinais/design_ops_01.mp4"
+                ]
+            },
+            "avatar": {
+                "S": "https://sinaisbucket.s3.amazonaws.com/Sinais/design_ops.png"
+            },
+            "_version": {
+                "N": "1"
+            },
+            "updatedAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "createdAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "id": {
+                "S": "34"
+            },
+            "name": {
+                "S": "Design Ops"
+            }
+        },
+        {
+            "__typename": {
+                "S": "Sinal"
+            },
+            "_lastChangedAt": {
+                "N": "1630624005191"
+            },
+            "videos": {
+                "SS": [
+                    "https://sinaisbucket.s3.amazonaws.com/Sinais/codigo_fonte_01.mp4",
+                    "https://sinaisbucket.s3.amazonaws.com/Sinais/codigo_fonte_02.mp4"
+                ]
+            },
+            "avatar": {
+                "S": "https://sinaisbucket.s3.amazonaws.com/Sinais/codar.png"
+            },
+            "_version": {
+                "N": "1"
+            },
+            "updatedAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "createdAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "id": {
+                "S": "23"
+            },
+            "name": {
+                "S": "Codigo Fonte"
+            }
+        },
+        {
+            "__typename": {
+                "S": "Sinal"
+            },
+            "_lastChangedAt": {
+                "N": "1630624005191"
+            },
+            "videos": {
+                "L": [
+                    {
+                        "S": "https://sinaisbucket.s3.amazonaws.com/Sinais/logica_multimarcas_01.mp4"
+                    }
+                ]
+            },
+            "avatar": {
+                "S": "https://sinaisbucket.s3.amazonaws.com/Sinais/logica_multimarcas.png"
+            },
+            "_version": {
+                "S": "1"
+            },
+            "updatedAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "createdAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "id": {
+                "S": "58"
+            },
+            "name": {
+                "S": "Logica Multimarcas"
+            }
+        },
+        {
+            "__typename": {
+                "S": "Sinal"
+            },
+            "_lastChangedAt": {
+                "N": "1630624005191"
+            },
+            "videos": {
+                "SS": [
+                    "https://sinaisbucket.s3.amazonaws.com/Sinais/google_chrome_01.mp4"
+                ]
+            },
+            "avatar": {
+                "S": "https://sinaisbucket.s3.amazonaws.com/Sinais/google_chrome.png"
+            },
+            "_version": {
+                "N": "1"
+            },
+            "updatedAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "createdAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "id": {
+                "S": "46"
+            },
+            "name": {
+                "S": "Google Chrome"
+            }
+        },
+        {
+            "__typename": {
+                "S": "Sinal"
+            },
+            "_lastChangedAt": {
+                "N": "1630624005191"
+            },
+            "videos": {
+                "SS": [
+                    "https://sinaisbucket.s3.amazonaws.com/Sinais/c_sharp_01.mp4"
+                ]
+            },
+            "avatar": {
+                "S": "https://sinaisbucket.s3.amazonaws.com/Sinais/c_sharp.png"
+            },
+            "_version": {
+                "N": "1"
+            },
+            "updatedAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "createdAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "id": {
+                "S": "19"
+            },
+            "name": {
+                "S": "C#"
+            }
+        },
+        {
+            "__typename": {
+                "S": "Sinal"
+            },
+            "_lastChangedAt": {
+                "N": "1630624005191"
+            },
+            "videos": {
+                "SS": [
+                    "https://sinaisbucket.s3.amazonaws.com/Sinais/color_palette_01.mp4"
+                ]
+            },
+            "avatar": {
+                "S": "https://sinaisbucket.s3.amazonaws.com/Sinais/color_palette.png"
+            },
+            "_version": {
+                "N": "1"
+            },
+            "updatedAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "createdAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "id": {
+                "S": "26"
+            },
+            "name": {
+                "S": "Color Palette"
+            }
+        },
+        {
+            "__typename": {
+                "S": "Sinal"
+            },
+            "_lastChangedAt": {
+                "N": "1630624005191"
+            },
+            "videos": {
+                "SS": [
+                    "https://sinaisbucket.s3.amazonaws.com/Sinais/label_01.mp4"
+                ]
+            },
+            "avatar": {
+                "S": "https://sinaisbucket.s3.amazonaws.com/Sinais/label.png"
+            },
+            "_version": {
+                "N": "1"
+            },
+            "createdAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "id": {
+                "S": "55"
+            },
+            "name": {
+                "S": "Label"
+            },
+            "updatedAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            }
+        },
+        {
+            "__typename": {
+                "S": "Sinal"
+            },
+            "_lastChangedAt": {
+                "N": "1630624005191"
+            },
+            "videos": {
+                "SS": [
+                    "https://sinaisbucket.s3.amazonaws.com/Sinais/apple_01.mp4",
+                    "https://sinaisbucket.s3.amazonaws.com/Sinais/apple_02.mp4"
+                ]
+            },
+            "avatar": {
+                "S": "https://sinaisbucket.s3.amazonaws.com/Sinais/apple.svg"
+            },
+            "_version": {
+                "N": "1"
+            },
+            "updatedAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "createdAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "id": {
+                "S": "7"
+            },
+            "name": {
+                "S": "Apple"
+            }
+        },
+        {
+            "__typename": {
+                "S": "Sinal"
+            },
+            "_lastChangedAt": {
+                "N": "1630624005191"
+            },
+            "videos": {
+                "SS": [
+                    "https://sinaisbucket.s3.amazonaws.com/Sinais/letter_spacing_01.mp4"
+                ]
+            },
+            "avatar": {
+                "S": "https://sinaisbucket.s3.amazonaws.com/Sinais/letter_spacing.png"
+            },
+            "_version": {
+                "N": "1"
+            },
+            "updatedAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "createdAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "id": {
+                "S": "56"
+            },
+            "name": {
+                "S": "Letter Spacing"
+            }
+        },
+        {
+            "__typename": {
+                "S": "Sinal"
+            },
+            "_lastChangedAt": {
+                "N": "1630624005191"
+            },
+            "videos": {
+                "SS": [
+                    "https://sinaisbucket.s3.amazonaws.com/Sinais/azure_01.mp4",
+                    "https://sinaisbucket.s3.amazonaws.com/Sinais/azure_02.mp4"
+                ]
+            },
+            "avatar": {
+                "S": "https://sinaisbucket.s3.amazonaws.com/Sinais/azure.png"
+            },
+            "_version": {
+                "N": "1"
+            },
+            "updatedAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "createdAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "id": {
+                "S": "11"
+            },
+            "name": {
+                "S": "Azure"
+            }
+        },
+        {
+            "__typename": {
+                "S": "Sinal"
+            },
+            "_lastChangedAt": {
+                "N": "1630624005191"
+            },
+            "videos": {
+                "SS": [
+                    "https://sinaisbucket.s3.amazonaws.com/Sinais/algoritmo.mp4"
+                ]
+            },
+            "avatar": {
+                "S": "https://sinaisbucket.s3.amazonaws.com/Sinais/algoritmo.svg"
+            },
+            "_version": {
+                "N": "1"
+            },
+            "updatedAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "createdAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "id": {
+                "S": "3"
+            },
+            "name": {
+                "S": "Algoritmo"
+            }
+        },
+        {
+            "__typename": {
+                "S": "Sinal"
+            },
+            "_lastChangedAt": {
+                "N": "1630624005191"
+            },
+            "videos": {
+                "L": [
+                    {
+                        "S": "https://sinaisbucket.s3.amazonaws.com/Sinais/scrum_01.mp4"
+                    }
+                ]
+            },
+            "avatar": {
+                "S": "https://sinaisbucket.s3.amazonaws.com/Sinais/scrum.png"
+            },
+            "_version": {
+                "S": "1"
+            },
+            "updatedAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "createdAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "id": {
+                "S": "70"
+            },
+            "name": {
+                "S": "Scrum"
+            }
+        },
+        {
+            "__typename": {
+                "S": "Sinal"
+            },
+            "_lastChangedAt": {
+                "N": "1630624005191"
+            },
+            "videos": {
+                "L": [
+                    {
+                        "S": "https://sinaisbucket.s3.amazonaws.com/Sinais/tipografia_font_01.mp4"
+                    }
+                ]
+            },
+            "avatar": {
+                "S": "https://sinaisbucket.s3.amazonaws.com/Sinais/tipografia_font.png"
+            },
+            "_version": {
+                "S": "1"
+            },
+            "updatedAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "createdAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "id": {
+                "S": "85"
+            },
+            "name": {
+                "S": "Tipografia Font"
+            }
+        },
+        {
+            "__typename": {
+                "S": "Sinal"
+            },
+            "_lastChangedAt": {
+                "N": "1630624005191"
+            },
+            "videos": {
+                "L": [
+                    {
+                        "S": "https://sinaisbucket.s3.amazonaws.com/Sinais/roadmap_01.mp4"
+                    }
+                ]
+            },
+            "avatar": {
+                "S": "https://sinaisbucket.s3.amazonaws.com/Sinais/roadmap.png"
+            },
+            "_version": {
+                "S": "1"
+            },
+            "updatedAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "createdAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "id": {
+                "S": "69"
+            },
+            "name": {
+                "S": "Roadmap"
+            }
+        },
+        {
+            "__typename": {
+                "S": "Sinal"
+            },
+            "_lastChangedAt": {
+                "N": "1630624005191"
+            },
+            "videos": {
+                "SS": [
+                    "https://sinaisbucket.s3.amazonaws.com/Sinais/chatbot_01.mp4"
+                ]
+            },
+            "avatar": {
+                "S": "https://sinaisbucket.s3.amazonaws.com/Sinais/chatbot.png"
+            },
+            "_version": {
+                "N": "1"
+            },
+            "updatedAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "createdAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "id": {
+                "S": "20"
+            },
+            "name": {
+                "S": "Chatbot"
+            }
+        },
+        {
+            "__typename": {
+                "S": "Sinal"
+            },
+            "_lastChangedAt": {
+                "N": "1630624005191"
+            },
+            "videos": {
+                "SS": [
+                    "https://sinaisbucket.s3.amazonaws.com/Sinais/font_family_01.mp4"
+                ]
+            },
+            "avatar": {
+                "S": "https://sinaisbucket.s3.amazonaws.com/Sinais/font_family.png"
+            },
+            "_version": {
+                "N": "1"
+            },
+            "updatedAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "createdAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "id": {
+                "S": "39"
+            },
+            "name": {
+                "S": "Font Family"
+            }
+        },
+        {
+            "__typename": {
+                "S": "Sinal"
+            },
+            "_lastChangedAt": {
+                "N": "1630624005191"
+            },
+            "videos": {
+                "SS": [
+                    "https://sinaisbucket.s3.amazonaws.com/Sinais/google_analytics_01.mp4"
+                ]
+            },
+            "avatar": {
+                "S": "https://sinaisbucket.s3.amazonaws.com/Sinais/google_analytics.png"
+            },
+            "_version": {
+                "N": "1"
+            },
+            "updatedAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "createdAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "id": {
+                "S": "45"
+            },
+            "name": {
+                "S": "Framework"
+            }
+        },
+        {
+            "__typename": {
+                "S": "Sinal"
+            },
+            "_lastChangedAt": {
+                "N": "1630624005191"
+            },
+            "videos": {
+                "L": [
+                    {
+                        "S": "https://sinaisbucket.s3.amazonaws.com/Sinais/sprint_01.mp4"
+                    }
+                ]
+            },
+            "avatar": {
+                "S": "https://sinaisbucket.s3.amazonaws.com/Sinais/sprint.png"
+            },
+            "_version": {
+                "S": "1"
+            },
+            "updatedAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "createdAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "id": {
+                "S": "74"
+            },
+            "name": {
+                "S": "Sprint"
+            }
+        },
+        {
+            "__typename": {
+                "S": "Sinal"
+            },
+            "_lastChangedAt": {
+                "N": "1630624005191"
+            },
+            "videos": {
+                "SS": [
+                    "https://sinaisbucket.s3.amazonaws.com/Sinais/designer_01.mp4"
+                ]
+            },
+            "avatar": {
+                "S": "https://sinaisbucket.s3.amazonaws.com/Sinais/designer.png"
+            },
+            "_version": {
+                "N": "1"
+            },
+            "updatedAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "createdAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "id": {
+                "S": "37"
+            },
+            "name": {
+                "S": "Designer"
+            }
+        },
+        {
+            "__typename": {
+                "S": "Sinal"
+            },
+            "_lastChangedAt": {
+                "N": "1630624005191"
+            },
+            "videos": {
+                "L": [
+                    {
+                        "S": "https://sinaisbucket.s3.amazonaws.com/Sinais/wireframe_01.mp4"
+                    }
+                ]
+            },
+            "avatar": {
+                "S": "https://sinaisbucket.s3.amazonaws.com/Sinais/wireframe.png"
+            },
+            "_version": {
+                "S": "1"
+            },
+            "updatedAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "createdAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "id": {
+                "S": "93"
+            },
+            "name": {
+                "S": "Wireframe"
+            }
+        },
+        {
+            "__typename": {
+                "S": "Sinal"
+            },
+            "_lastChangedAt": {
+                "N": "1630624005191"
+            },
+            "videos": {
+                "SS": [
+                    "https://sinaisbucket.s3.amazonaws.com/Sinais/corel.mp4"
+                ]
+            },
+            "avatar": {
+                "S": "https://sinaisbucket.s3.amazonaws.com/Sinais/corel.png"
+            },
+            "_version": {
+                "N": "1"
+            },
+            "updatedAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "createdAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "id": {
+                "S": "29"
+            },
+            "name": {
+                "S": "Corel"
+            }
+        },
+        {
+            "__typename": {
+                "S": "Sinal"
+            },
+            "_lastChangedAt": {
+                "N": "1630624005191"
+            },
+            "videos": {
+                "L": [
+                    {
+                        "S": "https://sinaisbucket.s3.amazonaws.com/Sinais/twitch.mp4"
+                    }
+                ]
+            },
+            "avatar": {
+                "S": "https://sinaisbucket.s3.amazonaws.com/Sinais/twitch.png"
+            },
+            "_version": {
+                "S": "1"
+            },
+            "updatedAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "createdAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "id": {
+                "S": "86"
+            },
+            "name": {
+                "S": "Twitch"
+            }
+        },
+        {
+            "__typename": {
+                "S": "Sinal"
+            },
+            "_lastChangedAt": {
+                "N": "1630624005191"
+            },
+            "videos": {
+                "SS": [
+                    "https://sinaisbucket.s3.amazonaws.com/Sinais/cobol_01.mp4"
+                ]
+            },
+            "avatar": {
+                "S": "https://sinaisbucket.s3.amazonaws.com/Sinais/cobol.png"
+            },
+            "_version": {
+                "N": "1"
+            },
+            "updatedAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "createdAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "id": {
+                "S": "21"
+            },
+            "name": {
+                "S": "Cobol"
+            }
+        },
+        {
+            "__typename": {
+                "S": "Sinal"
+            },
+            "_lastChangedAt": {
+                "N": "1630624005191"
+            },
+            "videos": {
+                "SS": [
+                    "https://sinaisbucket.s3.amazonaws.com/Sinais/color_feedback_01.mp4"
+                ]
+            },
+            "avatar": {
+                "S": "https://sinaisbucket.s3.amazonaws.com/Sinais/color_feedback.png"
+            },
+            "_version": {
+                "N": "1"
+            },
+            "updatedAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "createdAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "id": {
+                "S": "25"
+            },
+            "name": {
+                "S": "Color Feedback"
+            }
+        },
+        {
+            "__typename": {
+                "S": "Sinal"
+            },
+            "_lastChangedAt": {
+                "N": "1630624005191"
+            },
+            "videos": {
+                "SS": [
+                    "https://sinaisbucket.s3.amazonaws.com/Sinais/backend_01.mp4"
+                ]
+            },
+            "avatar": {
+                "S": "https://sinaisbucket.s3.amazonaws.com/Sinais/backend.png"
+            },
+            "_version": {
+                "N": "1"
+            },
+            "updatedAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "createdAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "id": {
+                "S": "12"
+            },
+            "name": {
+                "S": "Backend"
+            }
+        },
+        {
+            "__typename": {
+                "S": "Sinal"
+            },
+            "_lastChangedAt": {
+                "N": "1630624005191"
+            },
+            "videos": {
+                "SS": [
+                    "https://sinaisbucket.s3.amazonaws.com/Sinais/breakpoint_01.mp4"
+                ]
+            },
+            "avatar": {
+                "S": "https://sinaisbucket.s3.amazonaws.com/Sinais/breakpoint.png"
+            },
+            "_version": {
+                "N": "1"
+            },
+            "updatedAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "createdAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "id": {
+                "S": "17"
+            },
+            "name": {
+                "S": "Breakpoint"
+            }
+        },
+        {
+            "__typename": {
+                "S": "Sinal"
+            },
+            "_lastChangedAt": {
+                "N": "1630624005191"
+            },
+            "videos": {
+                "L": [
+                    {
+                        "S": "https://sinaisbucket.s3.amazonaws.com/Sinais/react_01.mp4"
+                    }
+                ]
+            },
+            "avatar": {
+                "S": "https://sinaisbucket.s3.amazonaws.com/Sinais/react.png"
+            },
+            "_version": {
+                "S": "1"
+            },
+            "updatedAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "createdAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "id": {
+                "S": "67"
+            },
+            "name": {
+                "S": "React"
+            }
+        },
+        {
+            "__typename": {
+                "S": "Sinal"
+            },
+            "_lastChangedAt": {
+                "N": "1630624005191"
+            },
+            "videos": {
+                "SS": [
+                    "https://sinaisbucket.s3.amazonaws.com/Sinais/autocad.mp4"
+                ]
+            },
+            "avatar": {
+                "S": "https://sinaisbucket.s3.amazonaws.com/Sinais/autocad.png"
+            },
+            "_version": {
+                "N": "1"
+            },
+            "updatedAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "createdAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "id": {
+                "S": "10"
+            },
+            "name": {
+                "S": "Autocad"
+            }
+        },
+        {
+            "__typename": {
+                "S": "Sinal"
+            },
+            "_lastChangedAt": {
+                "N": "1630624005191"
+            },
+            "videos": {
+                "SS": [
+                    "https://sinaisbucket.s3.amazonaws.com/Sinais/googleclassroom_01.mp4",
+                    "https://sinaisbucket.s3.amazonaws.com/Sinais/googleclassroom_02.mp4"
+                ]
+            },
+            "avatar": {
+                "S": "https://sinaisbucket.s3.amazonaws.com/Sinais/googleclassroom.svg"
+            },
+            "_version": {
+                "N": "1"
+            },
+            "updatedAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "createdAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "id": {
+                "S": "47"
+            },
+            "name": {
+                "S": "Google Classroom"
+            }
+        },
+        {
+            "__typename": {
+                "S": "Sinal"
+            },
+            "_lastChangedAt": {
+                "N": "1630624005191"
+            },
+            "videos": {
+                "SS": [
+                    "https://sinaisbucket.s3.amazonaws.com/Sinais/bootstrap_01.mp4"
+                ]
+            },
+            "avatar": {
+                "S": "https://sinaisbucket.s3.amazonaws.com/Sinais/bootstrap.png"
+            },
+            "_version": {
+                "N": "1"
+            },
+            "updatedAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "createdAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "id": {
+                "S": "15"
+            },
+            "name": {
+                "S": "Bootstrap"
+            }
+        },
+        {
+            "__typename": {
+                "S": "Sinal"
+            },
+            "_lastChangedAt": {
+                "N": "1630624005191"
+            },
+            "videos": {
+                "SS": [
+                    "https://sinaisbucket.s3.amazonaws.com/Sinais/framework_01.mp4"
+                ]
+            },
+            "avatar": {
+                "S": "https://sinaisbucket.s3.amazonaws.com/Sinais/framework.png"
+            },
+            "_version": {
+                "N": "1"
+            },
+            "updatedAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "createdAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "id": {
+                "S": "42"
+            },
+            "name": {
+                "S": "Framework"
+            }
+        },
+        {
+            "__typename": {
+                "S": "Sinal"
+            },
+            "_lastChangedAt": {
+                "N": "1630624005191"
+            },
+            "videos": {
+                "SS": [
+                    "https://sinaisbucket.s3.amazonaws.com/Sinais/frontend_01.mp4"
+                ]
+            },
+            "avatar": {
+                "S": "https://sinaisbucket.s3.amazonaws.com/Sinais/frontend.png"
+            },
+            "_version": {
+                "N": "1"
+            },
+            "updatedAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "createdAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "id": {
+                "S": "43"
+            },
+            "name": {
+                "S": "Front End"
+            }
+        },
+        {
+            "__typename": {
+                "S": "Sinal"
+            },
+            "_lastChangedAt": {
+                "N": "1630624005191"
+            },
+            "videos": {
+                "SS": [
+                    "https://sinaisbucket.s3.amazonaws.com/Sinais/base_components_01.mp4"
+                ]
+            },
+            "avatar": {
+                "S": "https://sinaisbucket.s3.amazonaws.com/Sinais/base_components.png"
+            },
+            "_version": {
+                "N": "1"
+            },
+            "updatedAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "createdAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "id": {
+                "S": "14"
+            },
+            "name": {
+                "S": "Base Components"
+            }
+        },
+        {
+            "__typename": {
+                "S": "Sinal"
+            },
+            "_lastChangedAt": {
+                "N": "1630624005191"
+            },
+            "videos": {
+                "L": [
+                    {
+                        "S": "https://sinaisbucket.s3.amazonaws.com/Sinais/sketch_01.mp4"
+                    }
+                ]
+            },
+            "avatar": {
+                "S": "https://sinaisbucket.s3.amazonaws.com/Sinais/sketch.png"
+            },
+            "_version": {
+                "S": "1"
+            },
+            "updatedAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "createdAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "id": {
+                "S": "72"
+            },
+            "name": {
+                "S": "Sketch"
+            }
+        },
+        {
+            "__typename": {
+                "S": "Sinal"
+            },
+            "_lastChangedAt": {
+                "N": "1630624005191"
+            },
+            "videos": {
+                "L": [
+                    {
+                        "S": "https://sinaisbucket.s3.amazonaws.com/Sinais/spacing_01.mp4"
+                    }
+                ]
+            },
+            "avatar": {
+                "S": "https://sinaisbucket.s3.amazonaws.com/Sinais/spacing.png"
+            },
+            "_version": {
+                "S": "1"
+            },
+            "updatedAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "createdAt": {
+                "S": "2021-09-16T23:10:36.190Z"
+            },
+            "id": {
+                "S": "73"
+            },
+            "name": {
+                "S": "Spacing"
+            }
+        }
+    ],
+    "Count": 98,
+    "ScannedCount": 98,
+    "ConsumedCapacity": null
+}

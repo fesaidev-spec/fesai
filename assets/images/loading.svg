@@ -1,0 +1,38 @@
+      <svg id="handRobo" class="f-loading__handRobo" data-name="handRobo" xmlns="http://www.w3.org/2000/svg"
+        viewBox="0 0 450 450" width="400px" height="450px" style="padding: 5em">
+        <defs>
+          <style>
+          .f-circle__blue {
+              fill: #0060ac;
+            }
+            .f-circle__orange {
+              fill: #fcbc03;
+            }
+          </style>
+        </defs>
+
+        <g>
+          <circle class="f-circle__orange" cx="79.04" cy="160" r="12.05" />
+          <animate attributeName="opacity" values="0.5; 1; 0.5" begin="0.1" dur="1s" repeatCount="indefinite" />
+          <animateTransform attributeName="transform" dur="1s" begin="0.1" type="translate" values="0 15 ; 0 -20; 0 10"
+            repeatCount="indefinite" />
+        </g>
+        <g>
+          <circle class="f-circle__blue" cx="129.77" cy="160" r="12.05" />
+          <animate attributeName="opacity" values="0.5; 1; 0.5" begin="0.2" dur="1s" repeatCount="indefinite" />
+          <animateTransform attributeName="transform" dur="1s" begin="0.2" type="translate" values="0 15 ; 0 -25; 0 10"
+            repeatCount="indefinite" />
+        </g>
+        <g>
+          <circle class="f-circle__orange" cx="180.49" cy="160" r="12.05" />
+          <animate attributeName="opacity" values="0.5; 1; 0.5" begin="0.3" dur="1s" repeatCount="indefinite" />
+          <animateTransform attributeName="transform" dur="1s" begin="0.3" type="translate" values="0 15 ; 0 -30; 0 10"
+            repeatCount="indefinite" />
+        </g>
+        <g>
+          <circle class="f-circle__blue" cx="231.22" cy="160" r="12.05" />
+          <animate attributeName="opacity" values="0.5; 1; 0.5" begin="0.4" dur="1s" repeatCount="indefinite" />
+          <animateTransform attributeName="transform" dur="1s" begin="0.4" type="translate" values="0 15 ; 0 -35; 0 10"
+            repeatCount="indefinite" />
+        </g>
+      </svg>

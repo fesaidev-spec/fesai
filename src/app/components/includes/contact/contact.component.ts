@@ -10,7 +10,7 @@ export class ContactComponent implements OnInit {
   constructor() { }
 
   ngOnInit(): void {
-    const element = document.getElementById(document.location.pathname.replace('/',''));
+    const element = document.getElementById(document.location.hash.replace(/^#\//, '').split('?')[0]);
     if (element) setTimeout(() => { element.scrollIntoView(); }, 0.1);
   }
 

@@ -15,7 +15,7 @@ export class ModalSinalComponent implements OnInit {
   indexIndicator: number = 0;
   indexGlobal: number = 0;
   share: string = '';
-  videos: string = '';
+  videos: string[] = [];
   videoSource: String | undefined;
   status = 'Compartilhar';
   toggle = true;
@@ -56,13 +56,15 @@ export class ModalSinalComponent implements OnInit {
 
   buscaIdApi(id: string, params: Boolean){
     this.api.GetSinal(id).then(event => {
-      if(params && event) $("#buttonVModal").trigger('click');
+      if (!event) { this.router.navigateByUrl('404'); return; }
+      this.id = btoa(id);
+      if(params) $("#buttonVModal").first().trigger('click');
       this.nome = event.name;
       this.videos = event.videos;
       this.indexGlobal = event.videos.length;
       this.videoElement(0);
       }
-    );
+    ).catch(() => this.router.navigateByUrl('error401'));
   }
 
   copyUrl(url: string) {
@@ -76,6 +78,7 @@ export class ModalSinalComponent implements OnInit {
   }
 
   videoElement(item: number) {
+    if (item < 0 || item >= this.videos.length) return;
     this.videoSource = this.videos[item];
     this.svgPlay = false;
     this.indexIndicator = item;
@@ -83,8 +86,8 @@ export class ModalSinalComponent implements OnInit {
     videoElement.src = this.videoSource;
     videoElement.muted = true;
     videoElement.currentTime = 0;
-    videoElement.play();
-    this.share = document.location.host + '?sinalario=' + this.id;
+    videoElement.play().catch(() => { this.svgPlay = true; });
+    this.share = new URL('#/?sinalario=' + encodeURIComponent(String(this.id)), document.baseURI).href;
   }
 
   onPlay() {

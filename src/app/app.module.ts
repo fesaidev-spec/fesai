@@ -4,8 +4,6 @@ import { FormsModule } from '@angular/forms';
 import { HttpClientModule } from '@angular/common/http';
 import { AppRoutingModule } from './app-routing.module';
 import { AppComponent } from './app.component';
-// Amplify UI
-import { AmplifyUIAngularModule } from '@aws-amplify/ui-angular';
 // Pages
 import { HomeComponent } from './pages/home/home.component';
 import { FesaiComponent } from './pages/fesai/fesai.component';
@@ -48,7 +46,6 @@ import { SanitizedPipe } from './pipes/sanitized.pipe';
   imports: [
     BrowserModule,
     AppRoutingModule,
-    AmplifyUIAngularModule,
     HttpClientModule,
     FormsModule
   ],

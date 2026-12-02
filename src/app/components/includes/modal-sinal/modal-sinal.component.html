@@ -23,7 +23,7 @@
                 <img src="assets/images/play.svg" class="f-play" (click)="onPlay()" *ngIf="this.svgPlay"/>
                 <img src="assets/images/loading.svg" class="load"/>
                 <video class="m-0" #videoSinal autoplay (click)="onPlay()" (pause)="onPause()">
-                  <source *ngIf="videoSource" src="videoSource" type='video/mp4; codecs="avc1.42E01E, mp4a.40.2"'/>
+                  <source *ngIf="videoSource" [src]="videoSource" type='video/mp4; codecs="avc1.42E01E, mp4a.40.2"'/>
                 </video>
 
                 <!-- PREV -->

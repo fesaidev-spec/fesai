@@ -22,7 +22,7 @@ export class HomeComponent implements OnInit {
   private getListSinals(): void {
     console.log("Sinais API");
     this.isLoading = true;
-    this.api.ListSinals(undefined, 200, undefined).then(event => {
+    this.api.ListSinals().then(event => {
       this.sinais = event.items
     }).catch(error => {
       this.isErrorAPI = error
